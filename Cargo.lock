@@ -1662,7 +1662,7 @@ dependencies = [
 
 [[package]]
 name = "typos"
-version = "0.10.44"
+version = "0.10.45"
 dependencies = [
  "bstr",
  "itertools",
@@ -1725,7 +1725,7 @@ dependencies = [
 
 [[package]]
 name = "typos-dict"
-version = "0.14.5"
+version = "0.14.6"
 dependencies = [
  "codegenrs",
  "csv",
@@ -1811,7 +1811,7 @@ dependencies = [
 
 [[package]]
 name = "varcon"
-version = "1.0.5"
+version = "1.0.6"
 dependencies = [
  "codegenrs",
  "snapbox",
@@ -1820,7 +1820,7 @@ dependencies = [
 
 [[package]]
 name = "varcon-core"
-version = "5.0.7"
+version = "5.0.8"
 dependencies = [
  "enumflags2",
  "snapbox",
