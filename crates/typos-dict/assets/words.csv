@@ -977,6 +977,7 @@ accommidates,accommodates
 accommidating,accommodating
 accommidation,accommodation
 accommodatin,accommodating,accommodation
+accommotation,accommodation
 accomodata,accommodate
 accomodate,accommodate
 accomodated,accommodated
@@ -4590,6 +4591,7 @@ analoge,analogue
 analogeous,analogous
 analoges,analogues
 analogicaly,analogically
+analogouos,analogous
 analogout,analogous
 analoguous,analogous
 analoguously,analogously
@@ -8170,6 +8172,7 @@ assoiciation,association
 assoiciations,associations
 assoiciative,associative
 assomption,assumption
+assoociated,associated
 assosciate,associate
 assosciated,associated
 assosciates,associates
@@ -10485,6 +10488,7 @@ beacsue,because
 beacuase,because
 beacuoup,beaucoup
 beacuse,because
+beahved,behaved
 beahvior,behavior
 beahvioral,behavioral
 beahviors,behaviors
@@ -11170,6 +11174,7 @@ binay,binary
 bindins,bindings
 bindng,binding
 binidng,binding
+binidngs,bindings
 binlinear,bilinear
 binnaries,binaries
 binnary,binary
@@ -11380,6 +11385,7 @@ blittting,blitting
 blitzkreig,blitzkrieg
 blizzad,blizzard
 blizzcoin,blizzcon
+bloackage,blockage
 bload,bloat
 bloaded,bloated
 blobal,global
@@ -13652,6 +13658,7 @@ cappacitance,capacitance
 cappacitor,capacitor
 cappacitors,capacitors
 cappacity,capacity
+cappturing,capturing
 caprenter,carpenter
 capsuels,capsules
 capsulers,capsules
@@ -16404,6 +16411,7 @@ classure,classier
 clasues,clauses
 clatified,clarified
 claues,clause,clauses
+claught,caught
 claus,clause
 clausens,clauses
 claymer,claymore
@@ -16878,6 +16886,7 @@ coalsece,coalesce
 coalseced,coalesced
 coalsecense,coalescence
 coalsence,coalescence
+coarsend,coarsened
 coaslescing,coalescing
 cobination,combination
 cobinations,combinations
@@ -19752,6 +19761,7 @@ conductrs,conductors
 conductuctance,conductance
 conductuctances,conductances
 conductuve,conductive,conducive
+conducut,conduct
 conduict,conduit
 conduiting,conducting
 condulences,condolences
@@ -20908,6 +20918,8 @@ consequnce,consequence
 consequneces,consequences
 consequtive,consecutive
 consequtively,consecutively
+conserative,conservative
+conseravtive,conservative
 consern,concern
 conserned,concerned
 conserning,concerning
@@ -22535,6 +22547,7 @@ convrt,convert
 convsation,conversation
 convseration,conservation
 convserion,conversion
+convservative,conservative
 convulated,convoluted
 convulute,convolute
 convuluted,convoluted
@@ -25277,6 +25290,7 @@ daugtherboard,daughterboard
 daugthers,daughters
 daulity,duality
 davantage,advantage
+daviations,deviations
 dawrves,dwarves
 daybue,debut
 dayly,daily
@@ -29435,6 +29449,7 @@ dingees,dinghies
 dinghys,dinghies
 dingity,dignity
 dinmaic,dynamic
+dinmensional,dimensional
 dinominator,denominator
 dinosar,dinosaur
 dinosaures,dinosaurs
@@ -30082,6 +30097,7 @@ discresion,discretion
 discret,discrete,discreet
 discretation,discretization
 discretiation,discretization
+discretiations,discretizations
 discreting,discretion
 discretited,discredited
 discretiztion,discretization
@@ -30905,6 +30921,7 @@ distrcits,districts
 distrct,district
 distrcts,districts
 distrebuted,distributed
+distretize,discretize
 distribative,distributive
 distribition,distribution
 distribitions,distributions
@@ -32829,6 +32846,7 @@ eleents,elements
 elegently,elegantly
 elegibility,eligibility,illegibility,legibility
 elegible,eligible,illegible,legible
+eleigible,eligible
 eleiminate,eliminate
 eleiminated,eliminated
 eleiminates,eliminates
@@ -35414,6 +35432,7 @@ evluators,evaluators
 evn,even
 evnet,event
 evning,evening
+evnt,event
 evnts,events
 evokin,evoking
 evoluate,evaluate
@@ -40312,7 +40331,7 @@ frontlinies,frontlines
 frontlinjen,frontline
 frooze,froze
 froozen,frozen
-frop,drop
+frop,drop,from
 fropm,from
 frops,drops
 frosaken,forsaken
@@ -43011,6 +43030,7 @@ hiarchy,hierarchy
 hich,which
 hiddden,hidden
 hidded,hidden
+hiddend,hidden
 hiddent,hidden
 hiddin,hidden,hiding
 hidding,hiding,hidden
@@ -44189,6 +44209,7 @@ idirectly,indirectly
 idividual,individual
 idividually,individually
 idividuals,individuals
+idomatic,idiomatic
 idons,icons
 iechart,piechart
 ierland,ireland
@@ -45838,6 +45859,7 @@ incrase,increase
 incrased,increased
 incrases,increases
 incrasing,increasing
+increace,increase
 increade,increase,increased
 increaded,increased
 increades,increased,increases
@@ -46247,6 +46269,8 @@ indictes,indicates
 indictor,indicator
 indictrinated,indoctrinated
 indide,inside,indeed
+indididual,individual
+indidvidual,individual
 indien,indian,endian
 indiens,indians,endians
 indifferance,indifference
@@ -46375,6 +46399,7 @@ indonesion,indonesian
 indonisian,indonesian
 indonistan,indonesian
 indoro,indoor
+indpedenent,independent
 indpendence,independence
 indpendent,independent
 indpendently,independently
@@ -50427,6 +50452,7 @@ invovled,involved
 invovlement,involvement
 invovles,involves
 invovling,involving
+invscid,inviscid
 invulenrable,invulnerable
 invulernable,invulnerable
 invulnarable,invulnerable
@@ -51142,6 +51168,7 @@ juggurnaut,juggernaut
 jugnling,jungling
 juipter,jupiter
 juli,july
+julua,julia
 juming,jumping
 jumo,jump
 jumoed,jumped
@@ -53335,6 +53362,7 @@ magled,mangled
 magnatiude,magnitude
 magnatude,magnitude
 magnatudes,magnitudes
+magnectic,magnetic
 magneficent,magnificent
 magneisum,magnesium
 magnesuim,magnesium
@@ -53927,6 +53955,7 @@ manufactorer,manufacturer
 manufactorers,manufacturers
 manufactores,manufactures
 manufactoring,manufacturing
+manufactoruing,manufacturing
 manufactued,manufactured
 manufactuer,manufacture,manufacturer
 manufactuerd,manufactured
@@ -55498,6 +55527,7 @@ midifies,modifies
 midify,modify
 midifying,modifying
 midigate,mitigate
+midium,medium
 midle,middle
 midleware,middleware
 midlleware,middleware
@@ -55791,6 +55821,7 @@ mininize,minimize
 mininized,minimized
 mininizes,minimizes
 mininizing,minimizing
+mininmal,minimal
 mininos,minions
 mininterpret,misinterpret
 mininterpreting,misinterpreting
@@ -59197,6 +59228,7 @@ nomralizing,normalizing
 nomrally,normally
 nomrals,normals
 noncombatents,noncombatants
+nonconseravtive,nonconservative
 nondeteministic,nondeterministic
 nonesense,nonsense
 nonesensical,nonsensical
@@ -59217,6 +59249,7 @@ nonsenscial,nonsensical
 nonsensicle,nonsensical
 nonsesne,nonsense
 nonsignificant,insignificant
+nonsymmmetric,nonsymmetric
 nonte,note
 nontheless,nonetheless
 nonthing,nothing
@@ -66886,6 +66919,7 @@ prededence,precedence
 predefiend,predefined
 predefiened,predefined
 predefiined,predefined
+predefinded,predefined
 predefineds,predefined
 predeine,predefine
 predeined,predefined
@@ -67172,6 +67206,7 @@ prelimanary,preliminary
 prelimary,preliminary
 prelimenary,preliminary
 prelimiary,preliminary
+preliminaray,preliminary
 preliminarly,preliminary
 prelimitary,preliminary
 prellocate,preallocate
@@ -70108,6 +70143,7 @@ pyton,python
 pytyon,python
 qalified,qualified
 qantized,quantized
+qaudrant,quadrant
 qaulification,qualification
 qaulifications,qualifications
 qaulifiers,qualifiers
@@ -70341,6 +70377,7 @@ qucikest,quickest
 quckly,quickly
 quckstarter,quickstarter
 qudrangles,quadrangles
+qudrants,quadrants
 qudratic,quadratic
 queation,equation
 queations,equations
@@ -71110,6 +71147,7 @@ reather,feather,rather
 reatil,retail
 reatiler,retailer
 reatime,realtime
+reatively,relatively
 reattache,reattach,reattached
 reattachement,reattachment
 reauire,require
@@ -71721,6 +71759,7 @@ reconstrucion,reconstruction
 reconstruciton,reconstruction
 reconstructer,reconstructor,reconstruct
 reconstructers,reconstructors,reconstructs
+reconstructured,reconstructed
 reconstruncted,reconstructed
 reconstrution,reconstruction
 reconstrutions,reconstructions
@@ -71841,6 +71880,7 @@ rectanfles,rectangles
 rectange,rectangle
 rectangel,rectangle
 rectanges,rectangles
+rectangl,rectangle
 rectanglar,rectangular
 rectangluar,rectangular
 rectangual,rectangular,rectangle
@@ -71855,6 +71895,7 @@ rectengularity,rectangularity
 rectifiy,rectify
 rectifiying,rectifying
 rectiinear,rectilinear
+rectngle,rectangle
 rectrangle,rectangle
 recuces,reduces
 recude,reduce
@@ -74728,6 +74769,7 @@ rerurn,return,rerun
 rerwite,rewrite
 resaerch,research
 resaon,reason
+resaonable,reasonable
 resaons,reasons
 resapwn,respawn
 resarch,research
@@ -75877,6 +75919,7 @@ reuslted,resulted
 reuslting,resulting
 reuslts,results
 reussing,reusing
+reusues,reuses
 reutnr,return
 reutnred,returned
 reutnring,returning
@@ -78104,6 +78147,7 @@ sematnics,semantics
 semblence,semblance
 semconductor,semiconductor
 semding,sending
+semdiscretization,semidiscretization
 sement,cement,segment
 sementation,segmentation
 semented,cemented,segmented
@@ -78131,6 +78175,9 @@ semicondictor,semiconductor
 semiconducter,semiconductor
 semiconducters,semiconductors
 semicondutor,semiconductor
+semidiscretiation,semidiscretization
+semidiscretiations,semidiscretizations
+semidiscretizaion,semidiscretization
 semiphores,semaphores
 semnatics,semantics
 sempahore,semaphore
@@ -79554,6 +79601,7 @@ signles,singles,signals
 signleton,singleton
 signletons,singletons
 signnals,signals
+signnedness,signedness
 signoatures,signatures
 signol,signal
 signtaure,signature
@@ -79747,6 +79795,7 @@ simimlarly,similarly
 simiple,simple
 simipler,simpler
 simiplest,simplest
+simiplifies,simplifies
 simiply,simply
 simiulated,simulated
 simlar,similar
@@ -82785,6 +82834,7 @@ steamline,streamline
 steamlined,streamlined
 steamlines,streamlines
 steapness,steepness
+steate,state
 steathly,stealthy
 stechiometric,stoichiometric
 steeleries,steelers
@@ -85826,6 +85876,7 @@ sysyem,system
 sysyems,systems
 sysytem,system
 sytactical,syntactical
+sytanx,syntax
 sytax,syntax
 sytem,system
 sytematic,systematic
@@ -85902,6 +85953,8 @@ tablesppons,tablespoons
 tablle,table
 tablles,tables
 tabls,tables
+tablspoon,tablespoon
+tablspoons,tablespoons
 tabluar,tabular
 tabluate,tabulate
 tabluated,tabulated
@@ -86524,6 +86577,7 @@ temporarilu,temporary
 temporarirly,temporarily
 temporarity,temporarily
 temporarly,temporary,temporarily
+temporart,temporary
 temporay,temporary
 tempories,temporaries
 temporily,temporarily
@@ -86689,6 +86743,7 @@ teraforms,terraforms
 terain,terrain,train
 terains,terrains,trains
 terarform,terraform
+teration,iteration
 terator,iterator
 terators,iterators
 tere,there,here
@@ -88629,6 +88684,7 @@ transfferable,transferable
 transffered,transferred
 transfferred,transferred
 transffers,transfers
+transfitie,transfinite
 transfmrom,transform
 transfmromation,transformation
 transfmromations,transformations
@@ -89775,6 +89831,7 @@ turain,terrain
 turains,terrains
 turaround,turnaround
 turbins,turbines
+turbolent,turbulent
 turcoise,turquoise
 ture,true,pure
 turkisch,turkish
@@ -92547,6 +92604,7 @@ utilses,utilises
 utilsing,utilising
 utiltiarian,utilitarian
 utilties,utilities
+utiltiies,utilities
 utiltities,utilities
 utiltity,utility
 utiltiy,utility
@@ -93234,6 +93292,7 @@ velidate,validate
 vell,well
 velociries,velocities
 velociry,velocity
+velocites,velocities
 veloicity,velocity
 velolcity,velocity
 velue,value
@@ -93886,9 +93945,11 @@ visist,visit
 visiter,visitor,visit
 visiters,visitors,visits
 visitign,visiting
+visititation,visitation
 visitng,visiting
 visiuble,visible
 visivble,visible
+visocsity,viscosity
 visonary,visionary
 vissible,visible
 vissual,visual
