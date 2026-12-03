@@ -27,14 +27,14 @@ jobs:
       run: echo "Finallizes" > file.txt
     - name: Test force pass with mistakes
       continue-on-error: true
-      uses: ./
+      uses: $/
       with:
         files: ./file.txt
 
     - name: Prepare file with no mistakes.
       run: echo "Finalizes" > file.txt
     - name: Test pass with no mistakes
-      uses: ./
+      uses: $/
       with:
         files: ./file.txt
 
@@ -59,13 +59,13 @@ jobs:
       run: echo "Finallizes" > file.txt
     - name: Test force pass with mistakes
       continue-on-error: true
-      uses: ./
+      uses: $/
       with:
         files: ./file.txt
 
     - name: Prepare file with no mistakes.
       run: echo "Finalizes" > file.txt
     - name: Test pass with no mistakes
-      uses: ./
+      uses: $/
       with:
         files: ./file.txt
