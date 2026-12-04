@@ -1,0 +1,8 @@
+bin.name = "typos"
+args = "--format brief a/x/file b/file a/y/file"
+status.code = 2
+stdin = ""
+stdout = """
+b/file:1:1: error: `teh` should be `the`
+"""
+stderr = ""

@@ -40,7 +40,9 @@ pub struct ConfigEngine<'s> {
     overrides: Option<crate::config::Config>,
     isolated: bool,
 
-    configs: std::collections::HashMap<std::path::PathBuf, DirConfig>,
+    configs: std::collections::HashMap<std::path::PathBuf, std::sync::Arc<DirConfig>>,
+    configs_by_source:
+        std::collections::HashMap<Option<std::path::PathBuf>, std::sync::Arc<DirConfig>>,
     walk: Intern<crate::config::Walk>,
     tokenizer: Intern<typos::tokens::Tokenizer>,
     dict: Intern<crate::dict::Override<'s, 's, crate::dict::BuiltIn>>,
@@ -53,6 +55,7 @@ impl<'s> ConfigEngine<'s> {
             storage,
             overrides: Default::default(),
             configs: Default::default(),
+            configs_by_source: Default::default(),
             isolated: false,
             walk: Default::default(),
             tokenizer: Default::default(),
@@ -136,13 +139,23 @@ impl<'s> ConfigEngine<'s> {
         &self,
         cwd: &std::path::Path,
     ) -> Result<crate::config::Config, anyhow::Error> {
+        let (_, config) = self.load_config_with_source(cwd)?;
+        Ok(config)
+    }
+
+    fn load_config_with_source(
+        &self,
+        cwd: &std::path::Path,
+    ) -> Result<(Option<std::path::PathBuf>, crate::config::Config), anyhow::Error> {
         debug_assert!(cwd.is_absolute(), "{} is not absolute", cwd.display());
         let mut config = crate::config::Config::default();
+        let mut source = None;
 
         if !self.isolated {
             for ancestor in cwd.ancestors() {
                 if let Some(derived) = crate::config::Config::from_dir(ancestor)? {
                     config.update(&derived);
+                    source = Some(ancestor.to_owned());
                     break;
                 }
             }
@@ -170,7 +183,7 @@ impl<'s> ConfigEngine<'s> {
 
         config.default.update(&config.overrides);
 
-        Ok(config)
+        Ok((source, config))
     }
 
     pub fn init_dir(&mut self, cwd: &std::path::Path) -> Result<(), anyhow::Error> {
@@ -179,7 +192,12 @@ impl<'s> ConfigEngine<'s> {
             return Ok(());
         }
 
-        let config = self.load_config(cwd)?;
+        let (source, config) = self.load_config_with_source(cwd)?;
+        if let Some(dir) = self.configs_by_source.get(&source) {
+            let dir = dir.clone();
+            self.configs.insert(cwd.to_owned(), dir);
+            return Ok(());
+        }
         let crate::config::Config {
             files,
             mut default,
@@ -222,6 +240,8 @@ impl<'s> ConfigEngine<'s> {
             type_matcher: type_matcher.build()?,
         };
 
+        let dir = std::sync::Arc::new(dir);
+        self.configs_by_source.insert(source, dir.clone());
         self.configs.insert(cwd.to_owned(), dir);
         Ok(())
     }
