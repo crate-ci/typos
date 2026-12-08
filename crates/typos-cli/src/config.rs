@@ -10,6 +10,7 @@ pub const SUPPORTED_FILE_NAMES: &[&str] = &[
     "typos.toml",
     "_typos.toml",
     ".typos.toml",
+    ".config/typos.toml",
     CARGO_TOML,
     PYPROJECT_TOML,
 ];
