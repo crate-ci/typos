@@ -1,0 +1,12 @@
+bin.name = "typos"
+args = ""
+status.code = 2
+stdin = ""
+stdout = """
+error: `wrold` should be `world`
+  ╭▸ ./file.txt:1:7
+  │
+1 │ hello wrold
+  ╰╴      ━━━━━
+"""
+stderr = ""
