@@ -192,6 +192,7 @@ impl<'s> ConfigEngine<'s> {
         let mut type_matcher = crate::file_type::TypesBuilder::new();
         type_matcher.add_defaults();
         let mut types: std::collections::HashMap<_, _> = Default::default();
+        let mut glob_owners = std::collections::HashMap::new();
         for (type_name, type_engine) in type_.patterns() {
             if type_engine.extend_glob.is_empty() {
                 if !type_matcher.contains_name(&type_name) {
@@ -201,6 +202,19 @@ impl<'s> ConfigEngine<'s> {
                 }
             } else {
                 for glob in type_engine.extend_glob.iter() {
+                    let owner = glob_owners
+                        .entry(glob.clone())
+                        .or_insert_with(|| type_name.clone());
+                    if *owner != type_name {
+                        let (first, second) = if *owner < type_name {
+                            (owner.as_str(), type_name.as_str())
+                        } else {
+                            (type_name.as_str(), owner.as_str())
+                        };
+                        anyhow::bail!(
+                            "Glob `{glob}` is in the `extend-glob` of both `type.{first}` and `type.{second}`, a glob can only belong to one type"
+                        );
+                    }
                     type_matcher.add(type_name.clone(), glob.clone());
                 }
             }
@@ -500,8 +514,10 @@ mod test {
         engine.set_overrides(config);
 
         let cwd = std::path::Path::new(".").canonicalize().unwrap();
-        let result = engine.init_dir(&cwd);
-        assert!(result.is_ok());
+        let err = engine.init_dir(&cwd).unwrap_err().to_string();
+        assert!(err.contains(glob.as_str()), "{err}");
+        assert!(err.contains("type.first-type"), "{err}");
+        assert!(err.contains("type.second-type"), "{err}");
     }
 
     #[test]
