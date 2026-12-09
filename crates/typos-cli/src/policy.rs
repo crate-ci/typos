@@ -475,6 +475,36 @@ mod test {
     }
 
     #[test]
+    fn test_init_glob_in_two_types() {
+        let storage = ConfigStorage::new();
+        let mut engine = ConfigEngine::new(&storage);
+        engine.set_isolated(true);
+
+        let glob = CompactString::const_new("*.THISyGLOBySHOULDyNEVERyEXIST");
+
+        let config = crate::config::Config {
+            type_: crate::config::TypeEngineConfig {
+                patterns: maplit::hashmap! {
+                    CompactString::const_new("first-type") => crate::config::GlobEngineConfig {
+                        extend_glob: vec![glob.clone()],
+                        ..Default::default()
+                    },
+                    CompactString::const_new("second-type") => crate::config::GlobEngineConfig {
+                        extend_glob: vec![glob.clone()],
+                        ..Default::default()
+                    },
+                },
+            },
+            ..Default::default()
+        };
+        engine.set_overrides(config);
+
+        let cwd = std::path::Path::new(".").canonicalize().unwrap();
+        let result = engine.init_dir(&cwd);
+        assert!(result.is_ok());
+    }
+
+    #[test]
     fn test_policy_default() {
         let storage = ConfigStorage::new();
         let mut engine = ConfigEngine::new(&storage);
