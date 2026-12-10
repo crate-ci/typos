@@ -164,11 +164,19 @@ fn is_always_invalid(data: &[(&str, varcon::CategorySet)]) -> bool {
     false
 }
 
+// Unverified clusters are only trusted when `VarCon`'s own SCOWL level says the
+// headword is in a dictionary (level <= 60; see `crates/varcon/assets/README`).
+// Higher levels (80+) include mechanically derived forms that may not be real
+// words. This recovers pairs like `mislabel`/`relabel` (levels 60/50) that the
+// verified-only filter dropped (#1662).
+const MAX_UNVERIFIED_LEVEL: usize = 60;
+
 fn entries() -> BTreeMap<String, varcon_core::Entry> {
     varcon::VARCON
         .iter()
-        .filter(|c| c.verified)
+        .filter(|c| c.verified || c.level <= MAX_UNVERIFIED_LEVEL)
         .flat_map(|c| c.entries.iter())
+        .filter(|e| !is_excluded_entry(e))
         .filter(|e| {
             e.variants
                 .iter()
@@ -263,6 +271,15 @@ fn ignore_variant(variant: &varcon_core::Variant) -> bool {
         && variant.types[0].category == varcon::Category::Australian
         && (variant.types[0].tag == Some(varcon::Tag::Variant)
             || variant.types[0].tag == Some(varcon::Tag::Seldom))
+}
+
+fn is_excluded_entry(entry: &varcon::Entry) -> bool {
+    // `prev` is overwhelmingly the everyday English word (previous), far more
+    // common than the British-ism `perv`. The unverified `perv` cluster
+    // (level 55) would otherwise make `locale = "en-us"` flag `prev`; the
+    // en-us fixture asserts `prev` must not be corrected. `perv` as a typo
+    // is already handled by the main dictionary.
+    entry.variants.iter().any(|v| v.word == "perv")
 }
 
 // dict needs

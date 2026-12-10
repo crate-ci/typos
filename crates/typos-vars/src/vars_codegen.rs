@@ -310,20 +310,52 @@ pub static VARS_WE_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("aseling"),
         dictgen::InsensitiveAscii("aselled"),
         dictgen::InsensitiveAscii("aselling"),
+        dictgen::InsensitiveAscii("atherise"),
+        dictgen::InsensitiveAscii("atherised"),
+        dictgen::InsensitiveAscii("atherises"),
+        dictgen::InsensitiveAscii("atherising"),
+        dictgen::InsensitiveAscii("atherize"),
+        dictgen::InsensitiveAscii("atherized"),
+        dictgen::InsensitiveAscii("atherizes"),
+        dictgen::InsensitiveAscii("atherizing"),
         dictgen::InsensitiveAscii("sternisation"),
         dictgen::InsensitiveAscii("sternisations"),
+        dictgen::InsensitiveAscii("sternise"),
+        dictgen::InsensitiveAscii("sternised"),
+        dictgen::InsensitiveAscii("sternises"),
+        dictgen::InsensitiveAscii("sternising"),
         dictgen::InsensitiveAscii("sternization"),
         dictgen::InsensitiveAscii("sternizations"),
+        dictgen::InsensitiveAscii("sternize"),
+        dictgen::InsensitiveAscii("sternized"),
+        dictgen::InsensitiveAscii("sternizes"),
+        dictgen::InsensitiveAscii("sternizing"),
     ],
     values: &[
         &[(0b01001, &ENTRY_WEASELED_7269396054259240547)],
         &[(0b01001, &ENTRY_WEASELING_2632216130329270938)],
         &[(0b10010, &ENTRY_WEASELED_7269396054259240547)],
         &[(0b10010, &ENTRY_WEASELING_2632216130329270938)],
+        &[(0b10010, &ENTRY_WEATHERIZE_4961563587908804252)],
+        &[(0b10010, &ENTRY_WEATHERIZED_18030948967314137256)],
+        &[(0b10010, &ENTRY_WEATHERIZES_761792162885352580)],
+        &[(0b10010, &ENTRY_WEATHERIZING_10998488814413655578)],
+        &[(0b01001, &ENTRY_WEATHERIZE_4961563587908804252)],
+        &[(0b01001, &ENTRY_WEATHERIZED_18030948967314137256)],
+        &[(0b01001, &ENTRY_WEATHERIZES_761792162885352580)],
+        &[(0b01001, &ENTRY_WEATHERIZING_10998488814413655578)],
         &[(0b10010, &ENTRY_WESTERNIZATION_10693435618580655065)],
         &[(0b10010, &ENTRY_WESTERNIZATIONS_17887310843739967172)],
+        &[(0b10010, &ENTRY_WESTERNIZE_11346667543067253389)],
+        &[(0b10010, &ENTRY_WESTERNIZED_17634020200167691104)],
+        &[(0b10010, &ENTRY_WESTERNIZES_4968126506243709279)],
+        &[(0b10010, &ENTRY_WESTERNIZING_14820707154271141813)],
         &[(0b01001, &ENTRY_WESTERNIZATION_10693435618580655065)],
         &[(0b01001, &ENTRY_WESTERNIZATIONS_17887310843739967172)],
+        &[(0b01001, &ENTRY_WESTERNIZE_11346667543067253389)],
+        &[(0b01001, &ENTRY_WESTERNIZED_17634020200167691104)],
+        &[(0b01001, &ENTRY_WESTERNIZES_4968126506243709279)],
+        &[(0b01001, &ENTRY_WESTERNIZING_14820707154271141813)],
     ],
     range: 6..=13,
 };
@@ -338,6 +370,8 @@ pub static VARS_WA_CHILDREN: dictgen::OrderedMap<
     &[(u8, &VariantsMap)],
 > = dictgen::OrderedMap {
     keys: &[
+        dictgen::InsensitiveAscii("ckes"),
+        dictgen::InsensitiveAscii("ckoes"),
         dictgen::InsensitiveAscii("ggon"),
         dictgen::InsensitiveAscii("ggoned"),
         dictgen::InsensitiveAscii("ggoner"),
@@ -360,6 +394,8 @@ pub static VARS_WA_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("tercolours"),
     ],
     values: &[
+        &[(0b00001, &ENTRY_WACKES_510047826766852133)],
+        &[(0b11010, &ENTRY_WACKES_510047826766852133)],
         &[(0b10010, &ENTRY_WAGON_5335298714004042393)],
         &[(0b10010, &ENTRY_WAGONED_18404896035191047132)],
         &[(0b10010, &ENTRY_WAGONER_11432045632874199662)],
@@ -448,12 +484,16 @@ pub static VARS_VU_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("lgarisations"),
         dictgen::InsensitiveAscii("lgarise"),
         dictgen::InsensitiveAscii("lgarised"),
+        dictgen::InsensitiveAscii("lgariser"),
+        dictgen::InsensitiveAscii("lgarisers"),
         dictgen::InsensitiveAscii("lgarises"),
         dictgen::InsensitiveAscii("lgarising"),
         dictgen::InsensitiveAscii("lgarization"),
         dictgen::InsensitiveAscii("lgarizations"),
         dictgen::InsensitiveAscii("lgarize"),
         dictgen::InsensitiveAscii("lgarized"),
+        dictgen::InsensitiveAscii("lgarizer"),
+        dictgen::InsensitiveAscii("lgarizers"),
         dictgen::InsensitiveAscii("lgarizes"),
         dictgen::InsensitiveAscii("lgarizing"),
     ],
@@ -478,12 +518,16 @@ pub static VARS_VU_CHILDREN: dictgen::OrderedMap<
         &[(0b10010, &ENTRY_VULGARIZATIONS_8843218827275212658)],
         &[(0b10010, &ENTRY_VULGARIZE_6707031466678228051)],
         &[(0b10010, &ENTRY_VULGARIZED_8073979986420271297)],
+        &[(0b10010, &ENTRY_VULGARIZER_9773650239919878284)],
+        &[(0b10010, &ENTRY_VULGARIZERS_15985805307582944778)],
         &[(0b10010, &ENTRY_VULGARIZES_645579138050710392)],
         &[(0b10010, &ENTRY_VULGARIZING_6396108281264937628)],
         &[(0b01001, &ENTRY_VULGARIZATION_15527570270767072109)],
         &[(0b01001, &ENTRY_VULGARIZATIONS_8843218827275212658)],
         &[(0b01001, &ENTRY_VULGARIZE_6707031466678228051)],
         &[(0b01001, &ENTRY_VULGARIZED_8073979986420271297)],
+        &[(0b01001, &ENTRY_VULGARIZER_9773650239919878284)],
+        &[(0b01001, &ENTRY_VULGARIZERS_15985805307582944778)],
         &[(0b01001, &ENTRY_VULGARIZES_645579138050710392)],
         &[(0b01001, &ENTRY_VULGARIZING_6396108281264937628)],
     ],
@@ -555,76 +599,255 @@ pub static VARS_VO_CHILDREN: dictgen::OrderedMap<
 };
 
 static VARS_VI_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
-    children: dictgen::TrieChild::Flat(&VARS_VI_CHILDREN),
+    children: dictgen::TrieChild::Nested(&VARS_VI_CHILDREN),
     value: None,
 };
 
-pub static VARS_VI_CHILDREN: dictgen::OrderedMap<
+static VARS_VI_CHILDREN: [Option<&dictgen::TrieNode<&[(u8, &VariantsMap)]>>; 26] = [
+    None,
+    None,
+    Some(&VARS_VIC_NODE),
+    Some(&VARS_VID_NODE),
+    None,
+    None,
+    Some(&VARS_VIG_NODE),
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    Some(&VARS_VIR_NODE),
+    Some(&VARS_VIS_NODE),
+    Some(&VARS_VIT_NODE),
+    None,
+    None,
+    None,
+    None,
+    None,
+    Some(&VARS_VIZ_NODE),
+];
+
+static VARS_VIZ_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_VIZ_CHILDREN),
+    value: None,
+};
+
+pub static VARS_VIZ_CHILDREN: dictgen::OrderedMap<
     dictgen::InsensitiveAscii<'static>,
     &[(u8, &VariantsMap)],
 > = dictgen::OrderedMap {
     keys: &[
-        dictgen::InsensitiveAscii("ctimisation"),
-        dictgen::InsensitiveAscii("ctimisations"),
-        dictgen::InsensitiveAscii("ctimise"),
-        dictgen::InsensitiveAscii("ctimised"),
-        dictgen::InsensitiveAscii("ctimiser"),
-        dictgen::InsensitiveAscii("ctimisers"),
-        dictgen::InsensitiveAscii("ctimises"),
-        dictgen::InsensitiveAscii("ctimising"),
-        dictgen::InsensitiveAscii("ctimization"),
-        dictgen::InsensitiveAscii("ctimizations"),
-        dictgen::InsensitiveAscii("ctimize"),
-        dictgen::InsensitiveAscii("ctimized"),
-        dictgen::InsensitiveAscii("ctimizer"),
-        dictgen::InsensitiveAscii("ctimizers"),
-        dictgen::InsensitiveAscii("ctimizes"),
-        dictgen::InsensitiveAscii("ctimizing"),
-        dictgen::InsensitiveAscii("ctualed"),
-        dictgen::InsensitiveAscii("ctualer"),
-        dictgen::InsensitiveAscii("ctualers"),
-        dictgen::InsensitiveAscii("ctualing"),
-        dictgen::InsensitiveAscii("ctualled"),
-        dictgen::InsensitiveAscii("ctualler"),
-        dictgen::InsensitiveAscii("ctuallers"),
-        dictgen::InsensitiveAscii("ctualling"),
-        dictgen::InsensitiveAscii("deodisk"),
-        dictgen::InsensitiveAscii("deodisks"),
-        dictgen::InsensitiveAscii("gor"),
-        dictgen::InsensitiveAscii("gors"),
-        dictgen::InsensitiveAscii("gour"),
-        dictgen::InsensitiveAscii("gours"),
-        dictgen::InsensitiveAscii("rtuosoes"),
-        dictgen::InsensitiveAscii("sualisable"),
-        dictgen::InsensitiveAscii("sualisation"),
-        dictgen::InsensitiveAscii("sualisations"),
-        dictgen::InsensitiveAscii("sualise"),
-        dictgen::InsensitiveAscii("sualised"),
-        dictgen::InsensitiveAscii("sualises"),
-        dictgen::InsensitiveAscii("sualising"),
-        dictgen::InsensitiveAscii("sualizable"),
-        dictgen::InsensitiveAscii("sualization"),
-        dictgen::InsensitiveAscii("sualizations"),
-        dictgen::InsensitiveAscii("sualize"),
-        dictgen::InsensitiveAscii("sualized"),
-        dictgen::InsensitiveAscii("sualizes"),
-        dictgen::InsensitiveAscii("sualizing"),
-        dictgen::InsensitiveAscii("talisation"),
-        dictgen::InsensitiveAscii("talisations"),
-        dictgen::InsensitiveAscii("talise"),
-        dictgen::InsensitiveAscii("talised"),
-        dictgen::InsensitiveAscii("talises"),
-        dictgen::InsensitiveAscii("talising"),
-        dictgen::InsensitiveAscii("talisings"),
-        dictgen::InsensitiveAscii("talization"),
-        dictgen::InsensitiveAscii("talizations"),
-        dictgen::InsensitiveAscii("talize"),
-        dictgen::InsensitiveAscii("talized"),
-        dictgen::InsensitiveAscii("talizes"),
-        dictgen::InsensitiveAscii("talizing"),
-        dictgen::InsensitiveAscii("talizings"),
-        dictgen::InsensitiveAscii("zor"),
-        dictgen::InsensitiveAscii("zors"),
+        dictgen::InsensitiveAscii("or"),
+        dictgen::InsensitiveAscii("ors"),
+    ],
+    values: &[
+        &[(0b10011, &ENTRY_VISOR_6793712644535862367)],
+        &[(0b10011, &ENTRY_VISORS_134473816422776887)],
+    ],
+    range: 2..=3,
+};
+
+static VARS_VIT_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_VIT_CHILDREN),
+    value: None,
+};
+
+pub static VARS_VIT_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("alisation"),
+        dictgen::InsensitiveAscii("alisations"),
+        dictgen::InsensitiveAscii("alise"),
+        dictgen::InsensitiveAscii("alised"),
+        dictgen::InsensitiveAscii("alises"),
+        dictgen::InsensitiveAscii("alising"),
+        dictgen::InsensitiveAscii("alisings"),
+        dictgen::InsensitiveAscii("alization"),
+        dictgen::InsensitiveAscii("alizations"),
+        dictgen::InsensitiveAscii("alize"),
+        dictgen::InsensitiveAscii("alized"),
+        dictgen::InsensitiveAscii("alizes"),
+        dictgen::InsensitiveAscii("alizing"),
+        dictgen::InsensitiveAscii("alizings"),
+    ],
+    values: &[
+        &[(0b10010, &ENTRY_VITALIZATION_6622991581175063916)],
+        &[(0b10010, &ENTRY_VITALIZATIONS_10201411925742357344)],
+        &[(0b10010, &ENTRY_VITALIZE_6481155641390081467)],
+        &[(0b10010, &ENTRY_VITALIZED_4801592680431520472)],
+        &[(0b10010, &ENTRY_VITALIZES_3154160873090627908)],
+        &[(0b10010, &ENTRY_VITALIZING_5684293940323598911)],
+        &[(0b10010, &ENTRY_VITALIZINGS_3549538285617044596)],
+        &[(0b01001, &ENTRY_VITALIZATION_6622991581175063916)],
+        &[(0b01001, &ENTRY_VITALIZATIONS_10201411925742357344)],
+        &[(0b01001, &ENTRY_VITALIZE_6481155641390081467)],
+        &[(0b01001, &ENTRY_VITALIZED_4801592680431520472)],
+        &[(0b01001, &ENTRY_VITALIZES_3154160873090627908)],
+        &[(0b01001, &ENTRY_VITALIZING_5684293940323598911)],
+        &[(0b01001, &ENTRY_VITALIZINGS_3549538285617044596)],
+    ],
+    range: 5..=10,
+};
+
+static VARS_VIS_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_VIS_CHILDREN),
+    value: None,
+};
+
+pub static VARS_VIS_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("ualisable"),
+        dictgen::InsensitiveAscii("ualisation"),
+        dictgen::InsensitiveAscii("ualisations"),
+        dictgen::InsensitiveAscii("ualise"),
+        dictgen::InsensitiveAscii("ualised"),
+        dictgen::InsensitiveAscii("ualiser"),
+        dictgen::InsensitiveAscii("ualisers"),
+        dictgen::InsensitiveAscii("ualises"),
+        dictgen::InsensitiveAscii("ualising"),
+        dictgen::InsensitiveAscii("ualizable"),
+        dictgen::InsensitiveAscii("ualization"),
+        dictgen::InsensitiveAscii("ualizations"),
+        dictgen::InsensitiveAscii("ualize"),
+        dictgen::InsensitiveAscii("ualized"),
+        dictgen::InsensitiveAscii("ualizer"),
+        dictgen::InsensitiveAscii("ualizers"),
+        dictgen::InsensitiveAscii("ualizes"),
+        dictgen::InsensitiveAscii("ualizing"),
+    ],
+    values: &[
+        &[(0b10010, &ENTRY_VISUALIZABLE_4488080677314869313)],
+        &[(0b10010, &ENTRY_VISUALIZATION_17562130536164744176)],
+        &[(0b10010, &ENTRY_VISUALIZATIONS_18350724909305357812)],
+        &[(0b10010, &ENTRY_VISUALIZE_11481052441218524608)],
+        &[(0b10010, &ENTRY_VISUALIZED_4674981066915252884)],
+        &[(0b10010, &ENTRY_VISUALIZER_2048106900160833279)],
+        &[(0b10010, &ENTRY_VISUALIZERS_17582533695928893219)],
+        &[(0b10010, &ENTRY_VISUALIZES_127948688781322581)],
+        &[(0b10010, &ENTRY_VISUALIZING_8899358108480045240)],
+        &[(0b01001, &ENTRY_VISUALIZABLE_4488080677314869313)],
+        &[(0b01001, &ENTRY_VISUALIZATION_17562130536164744176)],
+        &[(0b01001, &ENTRY_VISUALIZATIONS_18350724909305357812)],
+        &[(0b01001, &ENTRY_VISUALIZE_11481052441218524608)],
+        &[(0b01001, &ENTRY_VISUALIZED_4674981066915252884)],
+        &[(0b01001, &ENTRY_VISUALIZER_2048106900160833279)],
+        &[(0b01001, &ENTRY_VISUALIZERS_17582533695928893219)],
+        &[(0b01001, &ENTRY_VISUALIZES_127948688781322581)],
+        &[(0b01001, &ENTRY_VISUALIZING_8899358108480045240)],
+    ],
+    range: 6..=11,
+};
+
+static VARS_VIR_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_VIR_CHILDREN),
+    value: None,
+};
+
+pub static VARS_VIR_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("tualisation"),
+        dictgen::InsensitiveAscii("tualization"),
+        dictgen::InsensitiveAscii("tuosoes"),
+    ],
+    values: &[
+        &[(0b11010, &ENTRY_VIRTUALIZATION_12995073314893119762)],
+        &[(0b00001, &ENTRY_VIRTUALIZATION_12995073314893119762)],
+        &[(0b00001, &ENTRY_VIRTUOSI_16194921273122969553)],
+    ],
+    range: 7..=11,
+};
+
+static VARS_VIG_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_VIG_CHILDREN),
+    value: None,
+};
+
+pub static VARS_VIG_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("or"),
+        dictgen::InsensitiveAscii("ors"),
+        dictgen::InsensitiveAscii("our"),
+        dictgen::InsensitiveAscii("ours"),
+    ],
+    values: &[
+        &[(0b11001, &ENTRY_VIGOR_15557932597045951621)],
+        &[(0b11001, &ENTRY_VIGORS_2946830186019355206)],
+        &[(0b11010, &ENTRY_VIGOR_15557932597045951621)],
+        &[(0b11010, &ENTRY_VIGORS_2946830186019355206)],
+    ],
+    range: 2..=4,
+};
+
+static VARS_VID_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_VID_CHILDREN),
+    value: None,
+};
+
+pub static VARS_VID_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("eodisk"),
+        dictgen::InsensitiveAscii("eodisks"),
+    ],
+    values: &[
+        &[(0b00001, &ENTRY_VIDEODISC_6353050125875667178)],
+        &[(0b00001, &ENTRY_VIDEODISCS_16872815408295672812)],
+    ],
+    range: 6..=7,
+};
+
+static VARS_VIC_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_VIC_CHILDREN),
+    value: None,
+};
+
+pub static VARS_VIC_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("timisation"),
+        dictgen::InsensitiveAscii("timisations"),
+        dictgen::InsensitiveAscii("timise"),
+        dictgen::InsensitiveAscii("timised"),
+        dictgen::InsensitiveAscii("timiser"),
+        dictgen::InsensitiveAscii("timisers"),
+        dictgen::InsensitiveAscii("timises"),
+        dictgen::InsensitiveAscii("timising"),
+        dictgen::InsensitiveAscii("timization"),
+        dictgen::InsensitiveAscii("timizations"),
+        dictgen::InsensitiveAscii("timize"),
+        dictgen::InsensitiveAscii("timized"),
+        dictgen::InsensitiveAscii("timizer"),
+        dictgen::InsensitiveAscii("timizers"),
+        dictgen::InsensitiveAscii("timizes"),
+        dictgen::InsensitiveAscii("timizing"),
+        dictgen::InsensitiveAscii("tualed"),
+        dictgen::InsensitiveAscii("tualer"),
+        dictgen::InsensitiveAscii("tualers"),
+        dictgen::InsensitiveAscii("tualing"),
+        dictgen::InsensitiveAscii("tualled"),
+        dictgen::InsensitiveAscii("tualler"),
+        dictgen::InsensitiveAscii("tuallers"),
+        dictgen::InsensitiveAscii("tualling"),
     ],
     values: &[
         &[(0b10010, &ENTRY_VICTIMIZATION_6473682179195269391)],
@@ -651,45 +874,8 @@ pub static VARS_VI_CHILDREN: dictgen::OrderedMap<
         &[(0b11010, &ENTRY_VICTUALER_6653512003545303549)],
         &[(0b11010, &ENTRY_VICTUALERS_12039289652841636588)],
         &[(0b11010, &ENTRY_VICTUALING_15440302570998416657)],
-        &[(0b00001, &ENTRY_VIDEODISC_6353050125875667178)],
-        &[(0b00001, &ENTRY_VIDEODISCS_16872815408295672812)],
-        &[(0b11001, &ENTRY_VIGOR_15557932597045951621)],
-        &[(0b11001, &ENTRY_VIGORS_2946830186019355206)],
-        &[(0b11010, &ENTRY_VIGOR_15557932597045951621)],
-        &[(0b11010, &ENTRY_VIGORS_2946830186019355206)],
-        &[(0b00001, &ENTRY_VIRTUOSI_16194921273122969553)],
-        &[(0b10010, &ENTRY_VISUALIZABLE_4488080677314869313)],
-        &[(0b10010, &ENTRY_VISUALIZATION_17562130536164744176)],
-        &[(0b10010, &ENTRY_VISUALIZATIONS_18350724909305357812)],
-        &[(0b10010, &ENTRY_VISUALIZE_11481052441218524608)],
-        &[(0b10010, &ENTRY_VISUALIZED_4674981066915252884)],
-        &[(0b10010, &ENTRY_VISUALIZES_127948688781322581)],
-        &[(0b10010, &ENTRY_VISUALIZING_8899358108480045240)],
-        &[(0b01001, &ENTRY_VISUALIZABLE_4488080677314869313)],
-        &[(0b01001, &ENTRY_VISUALIZATION_17562130536164744176)],
-        &[(0b01001, &ENTRY_VISUALIZATIONS_18350724909305357812)],
-        &[(0b01001, &ENTRY_VISUALIZE_11481052441218524608)],
-        &[(0b01001, &ENTRY_VISUALIZED_4674981066915252884)],
-        &[(0b01001, &ENTRY_VISUALIZES_127948688781322581)],
-        &[(0b01001, &ENTRY_VISUALIZING_8899358108480045240)],
-        &[(0b10010, &ENTRY_VITALIZATION_6622991581175063916)],
-        &[(0b10010, &ENTRY_VITALIZATIONS_10201411925742357344)],
-        &[(0b10010, &ENTRY_VITALIZE_6481155641390081467)],
-        &[(0b10010, &ENTRY_VITALIZED_4801592680431520472)],
-        &[(0b10010, &ENTRY_VITALIZES_3154160873090627908)],
-        &[(0b10010, &ENTRY_VITALIZING_5684293940323598911)],
-        &[(0b10010, &ENTRY_VITALIZINGS_3549538285617044596)],
-        &[(0b01001, &ENTRY_VITALIZATION_6622991581175063916)],
-        &[(0b01001, &ENTRY_VITALIZATIONS_10201411925742357344)],
-        &[(0b01001, &ENTRY_VITALIZE_6481155641390081467)],
-        &[(0b01001, &ENTRY_VITALIZED_4801592680431520472)],
-        &[(0b01001, &ENTRY_VITALIZES_3154160873090627908)],
-        &[(0b01001, &ENTRY_VITALIZING_5684293940323598911)],
-        &[(0b01001, &ENTRY_VITALIZINGS_3549538285617044596)],
-        &[(0b10011, &ENTRY_VISOR_6793712644535862367)],
-        &[(0b10011, &ENTRY_VISORS_134473816422776887)],
     ],
-    range: 3..=12,
+    range: 6..=11,
 };
 
 static VARS_VE_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -866,6 +1052,8 @@ pub static VARS_VAP_CHILDREN: dictgen::OrderedMap<
     keys: &[
         dictgen::InsensitiveAscii("or"),
         dictgen::InsensitiveAscii("ored"),
+        dictgen::InsensitiveAscii("orier"),
+        dictgen::InsensitiveAscii("oriest"),
         dictgen::InsensitiveAscii("oring"),
         dictgen::InsensitiveAscii("orings"),
         dictgen::InsensitiveAscii("orisation"),
@@ -886,16 +1074,22 @@ pub static VARS_VAP_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("orizing"),
         dictgen::InsensitiveAscii("ors"),
         dictgen::InsensitiveAscii("orware"),
+        dictgen::InsensitiveAscii("ory"),
         dictgen::InsensitiveAscii("our"),
         dictgen::InsensitiveAscii("oured"),
+        dictgen::InsensitiveAscii("ourier"),
+        dictgen::InsensitiveAscii("ouriest"),
         dictgen::InsensitiveAscii("ouring"),
         dictgen::InsensitiveAscii("ourings"),
         dictgen::InsensitiveAscii("ours"),
         dictgen::InsensitiveAscii("ourware"),
+        dictgen::InsensitiveAscii("oury"),
     ],
     values: &[
         &[(0b11001, &ENTRY_VAPOR_2186715544993402811)],
         &[(0b11001, &ENTRY_VAPORED_8090866757673721955)],
+        &[(0b00001, &ENTRY_VAPORIER_10870396883532803185)],
+        &[(0b00001, &ENTRY_VAPORIEST_14983690178384093877)],
         &[(0b11001, &ENTRY_VAPORING_420257298669421065)],
         &[(0b11001, &ENTRY_VAPORINGS_1485515244068360371)],
         &[(0b10010, &ENTRY_VAPORIZATION_18013020655663665183)],
@@ -916,12 +1110,16 @@ pub static VARS_VAP_CHILDREN: dictgen::OrderedMap<
         &[(0b01001, &ENTRY_VAPORIZING_11567514291379105650)],
         &[(0b11001, &ENTRY_VAPORS_10654457609159557123)],
         &[(0b01001, &ENTRY_VAPORWARE_9698524933063954413)],
+        &[(0b00001, &ENTRY_VAPORY_2699803825003632190)],
         &[(0b11010, &ENTRY_VAPOR_2186715544993402811)],
         &[(0b11010, &ENTRY_VAPORED_8090866757673721955)],
+        &[(0b11010, &ENTRY_VAPORIER_10870396883532803185)],
+        &[(0b11010, &ENTRY_VAPORIEST_14983690178384093877)],
         &[(0b11010, &ENTRY_VAPORING_420257298669421065)],
         &[(0b11010, &ENTRY_VAPORINGS_1485515244068360371)],
         &[(0b11010, &ENTRY_VAPORS_10654457609159557123)],
         &[(0b11010, &ENTRY_VAPORWARE_9698524933063954413)],
+        &[(0b11010, &ENTRY_VAPORY_2699803825003632190)],
     ],
     range: 2..=10,
 };
@@ -1185,7 +1383,7 @@ static VARS_UN_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNod
 
 static VARS_UN_CHILDREN: [Option<&dictgen::TrieNode<&[(u8, &VariantsMap)]>>; 26] = [
     Some(&VARS_UNA_NODE),
-    None,
+    Some(&VARS_UNB_NODE),
     Some(&VARS_UNC_NODE),
     Some(&VARS_UND_NODE),
     Some(&VARS_UNE_NODE),
@@ -1476,6 +1674,8 @@ pub static VARS_UNI_CHILDREN: dictgen::OrderedMap<
     &[(u8, &VariantsMap)],
 > = dictgen::OrderedMap {
     keys: &[
+        dictgen::InsensitiveAscii("nitialised"),
+        dictgen::InsensitiveAscii("nitialized"),
         dictgen::InsensitiveAscii("onisation"),
         dictgen::InsensitiveAscii("onisations"),
         dictgen::InsensitiveAscii("onise"),
@@ -1488,6 +1688,14 @@ pub static VARS_UNI_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("onized"),
         dictgen::InsensitiveAscii("onizes"),
         dictgen::InsensitiveAscii("onizing"),
+        dictgen::InsensitiveAscii("tise"),
+        dictgen::InsensitiveAscii("tised"),
+        dictgen::InsensitiveAscii("tises"),
+        dictgen::InsensitiveAscii("tising"),
+        dictgen::InsensitiveAscii("tize"),
+        dictgen::InsensitiveAscii("tized"),
+        dictgen::InsensitiveAscii("tizes"),
+        dictgen::InsensitiveAscii("tizing"),
         dictgen::InsensitiveAscii("versalisation"),
         dictgen::InsensitiveAscii("versalisations"),
         dictgen::InsensitiveAscii("versalise"),
@@ -1502,6 +1710,8 @@ pub static VARS_UNI_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("versalizing"),
     ],
     values: &[
+        &[(0b10010, &ENTRY_UNINITIALIZED_13632684259926269346)],
+        &[(0b01001, &ENTRY_UNINITIALIZED_13632684259926269346)],
         &[(0b10010, &ENTRY_UNIONIZATION_2816931840848288400)],
         &[(0b10010, &ENTRY_UNIONIZATIONS_8188645564688971694)],
         &[(0b10010, &ENTRY_UNIONIZE_10414936899999594660)],
@@ -1514,6 +1724,14 @@ pub static VARS_UNI_CHILDREN: dictgen::OrderedMap<
         &[(0b01001, &ENTRY_UNIONIZED_4300815435733718278)],
         &[(0b01001, &ENTRY_UNIONIZES_1566009791777584230)],
         &[(0b01001, &ENTRY_UNIONIZING_7690467481138958046)],
+        &[(0b10010, &ENTRY_UNITIZE_3757352850523028761)],
+        &[(0b10010, &ENTRY_UNITIZED_10679179499203160842)],
+        &[(0b10010, &ENTRY_UNITIZES_13809626517201188910)],
+        &[(0b10010, &ENTRY_UNITIZING_5223811169788144692)],
+        &[(0b01001, &ENTRY_UNITIZE_3757352850523028761)],
+        &[(0b01001, &ENTRY_UNITIZED_10679179499203160842)],
+        &[(0b01001, &ENTRY_UNITIZES_13809626517201188910)],
+        &[(0b01001, &ENTRY_UNITIZING_5223811169788144692)],
         &[(0b10010, &ENTRY_UNIVERSALIZATION_2454309767089738201)],
         &[(0b10010, &ENTRY_UNIVERSALIZATIONS_13530116854029584990)],
         &[(0b10010, &ENTRY_UNIVERSALIZE_14896798826234728638)],
@@ -1527,7 +1745,7 @@ pub static VARS_UNI_CHILDREN: dictgen::OrderedMap<
         &[(0b01001, &ENTRY_UNIVERSALIZES_7397422123387773820)],
         &[(0b01001, &ENTRY_UNIVERSALIZING_10782273614602618944)],
     ],
-    range: 5..=14,
+    range: 4..=14,
 };
 
 static VARS_UNG_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -1732,6 +1950,38 @@ pub static VARS_UNC_CHILDREN: dictgen::OrderedMap<
     range: 6..=11,
 };
 
+static VARS_UNB_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_UNB_CHILDREN),
+    value: None,
+};
+
+pub static VARS_UNB_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("aptise"),
+        dictgen::InsensitiveAscii("aptised"),
+        dictgen::InsensitiveAscii("aptises"),
+        dictgen::InsensitiveAscii("aptising"),
+        dictgen::InsensitiveAscii("aptize"),
+        dictgen::InsensitiveAscii("aptized"),
+        dictgen::InsensitiveAscii("aptizes"),
+        dictgen::InsensitiveAscii("aptizing"),
+    ],
+    values: &[
+        &[(0b10010, &ENTRY_UNBAPTIZE_2007112232120526430)],
+        &[(0b10010, &ENTRY_UNBAPTIZED_7114930556734248374)],
+        &[(0b10010, &ENTRY_UNBAPTIZES_10354617340461951966)],
+        &[(0b10010, &ENTRY_UNBAPTIZING_8254180624736921315)],
+        &[(0b01001, &ENTRY_UNBAPTIZE_2007112232120526430)],
+        &[(0b01001, &ENTRY_UNBAPTIZED_7114930556734248374)],
+        &[(0b01001, &ENTRY_UNBAPTIZES_10354617340461951966)],
+        &[(0b01001, &ENTRY_UNBAPTIZING_8254180624736921315)],
+    ],
+    range: 6..=8,
+};
+
 static VARS_UNA_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
     children: dictgen::TrieChild::Flat(&VARS_UNA_CHILDREN),
     value: None,
@@ -1754,6 +2004,12 @@ pub static VARS_UNA_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("ppetizinglier"),
         dictgen::InsensitiveAscii("ppetizingliest"),
         dictgen::InsensitiveAscii("ppetizingly"),
+        dictgen::InsensitiveAscii("rmored"),
+        dictgen::InsensitiveAscii("rmoredder"),
+        dictgen::InsensitiveAscii("rmoreddest"),
+        dictgen::InsensitiveAscii("rmoured"),
+        dictgen::InsensitiveAscii("rmouredder"),
+        dictgen::InsensitiveAscii("rmoureddest"),
         dictgen::InsensitiveAscii("uthorised"),
         dictgen::InsensitiveAscii("uthorisedder"),
         dictgen::InsensitiveAscii("uthoriseddest"),
@@ -1774,6 +2030,12 @@ pub static VARS_UNA_CHILDREN: dictgen::OrderedMap<
         &[(0b01001, &ENTRY_UNAPPETIZINGLIER_5664751833539432448)],
         &[(0b01001, &ENTRY_UNAPPETIZINGLIEST_17210870251486801769)],
         &[(0b01001, &ENTRY_UNAPPETIZINGLY_3201479097994435826)],
+        &[(0b00001, &ENTRY_UNARMORED_2648707804512127765)],
+        &[(0b00001, &ENTRY_UNARMOREDDER_4492879592434092039)],
+        &[(0b00001, &ENTRY_UNARMOREDDEST_5729736686969793724)],
+        &[(0b11010, &ENTRY_UNARMORED_2648707804512127765)],
+        &[(0b11010, &ENTRY_UNARMOREDDER_4492879592434092039)],
+        &[(0b11010, &ENTRY_UNARMOREDDEST_5729736686969793724)],
         &[(0b10010, &ENTRY_UNAUTHORIZED_1030895852257832941)],
         &[(0b10010, &ENTRY_UNAUTHORIZEDDER_6601639422567613002)],
         &[(0b10010, &ENTRY_UNAUTHORIZEDDEST_4803048533625012750)],
@@ -1781,7 +2043,7 @@ pub static VARS_UNA_CHILDREN: dictgen::OrderedMap<
         &[(0b01001, &ENTRY_UNAUTHORIZEDDER_6601639422567613002)],
         &[(0b01001, &ENTRY_UNAUTHORIZEDDEST_4803048533625012750)],
     ],
-    range: 9..=14,
+    range: 6..=14,
 };
 
 static VARS_T_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -1859,6 +2121,8 @@ pub static VARS_TY_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("rannizing"),
         dictgen::InsensitiveAscii("rannizings"),
         dictgen::InsensitiveAscii("re"),
+        dictgen::InsensitiveAscii("reo"),
+        dictgen::InsensitiveAscii("reos"),
         dictgen::InsensitiveAscii("res"),
     ],
     values: &[
@@ -1873,6 +2137,8 @@ pub static VARS_TY_CHILDREN: dictgen::OrderedMap<
         &[(0b01001, &ENTRY_TYRANNIZING_1392868749194607551)],
         &[(0b01001, &ENTRY_TYRANNIZINGS_338643871377770319)],
         &[(0b10010, &ENTRY_TIRE_6240813028329445155)],
+        &[(0b00001, &ENTRY_TYRO_1794051950789040929)],
+        &[(0b00001, &ENTRY_TYROS_10684341243330634223)],
         &[(0b10010, &ENTRY_TIRES_4841205171088418079)],
     ],
     range: 2..=10,
@@ -2010,6 +2276,10 @@ pub static VARS_TRI_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("aling"),
         dictgen::InsensitiveAscii("alled"),
         dictgen::InsensitiveAscii("alling"),
+        dictgen::InsensitiveAscii("color"),
+        dictgen::InsensitiveAscii("colors"),
+        dictgen::InsensitiveAscii("colour"),
+        dictgen::InsensitiveAscii("colours"),
         dictgen::InsensitiveAscii("vialisation"),
         dictgen::InsensitiveAscii("vialisations"),
         dictgen::InsensitiveAscii("vialise"),
@@ -2028,6 +2298,10 @@ pub static VARS_TRI_CHILDREN: dictgen::OrderedMap<
         &[(0b00001, &ENTRY_TRIALING_1943354202061564251)],
         &[(0b11010, &ENTRY_TRIALED_10369074344397465464)],
         &[(0b11010, &ENTRY_TRIALING_1943354202061564251)],
+        &[(0b00001, &ENTRY_TRICOLOR_6878353089897790870)],
+        &[(0b00001, &ENTRY_TRICOLORS_317578575228167243)],
+        &[(0b11010, &ENTRY_TRICOLOR_6878353089897790870)],
+        &[(0b11010, &ENTRY_TRICOLORS_317578575228167243)],
         &[(0b10010, &ENTRY_TRIVIALIZATION_11133234604148815742)],
         &[(0b10010, &ENTRY_TRIVIALIZATIONS_17093718113863109033)],
         &[(0b10010, &ENTRY_TRIVIALIZE_13642761010371027521)],
@@ -2192,12 +2466,16 @@ pub static VARS_TO_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("taling"),
         dictgen::InsensitiveAscii("talisation"),
         dictgen::InsensitiveAscii("talisations"),
+        dictgen::InsensitiveAscii("talisator"),
+        dictgen::InsensitiveAscii("talisators"),
         dictgen::InsensitiveAscii("talise"),
         dictgen::InsensitiveAscii("talised"),
         dictgen::InsensitiveAscii("talises"),
         dictgen::InsensitiveAscii("talising"),
         dictgen::InsensitiveAscii("talization"),
         dictgen::InsensitiveAscii("talizations"),
+        dictgen::InsensitiveAscii("talizator"),
+        dictgen::InsensitiveAscii("talizators"),
         dictgen::InsensitiveAscii("talize"),
         dictgen::InsensitiveAscii("talized"),
         dictgen::InsensitiveAscii("talizes"),
@@ -2222,12 +2500,16 @@ pub static VARS_TO_CHILDREN: dictgen::OrderedMap<
         &[(0b00001, &ENTRY_TOTALING_5708433697317878112)],
         &[(0b10010, &ENTRY_TOTALIZATION_677434854617719224)],
         &[(0b10010, &ENTRY_TOTALIZATIONS_12539779961057448289)],
+        &[(0b11010, &ENTRY_TOTALIZATOR_4519528537104362408)],
+        &[(0b11010, &ENTRY_TOTALIZATORS_1298582278316075613)],
         &[(0b10010, &ENTRY_TOTALIZE_15116326015710861314)],
         &[(0b10010, &ENTRY_TOTALIZED_5947312301455804043)],
         &[(0b10010, &ENTRY_TOTALIZES_9293041034438278469)],
         &[(0b10010, &ENTRY_TOTALIZING_2151125471228422884)],
         &[(0b01001, &ENTRY_TOTALIZATION_677434854617719224)],
         &[(0b01001, &ENTRY_TOTALIZATIONS_12539779961057448289)],
+        &[(0b00001, &ENTRY_TOTALIZATOR_4519528537104362408)],
+        &[(0b00001, &ENTRY_TOTALIZATORS_1298582278316075613)],
         &[(0b01001, &ENTRY_TOTALIZE_15116326015710861314)],
         &[(0b01001, &ENTRY_TOTALIZED_5947312301455804043)],
         &[(0b01001, &ENTRY_TOTALIZES_9293041034438278469)],
@@ -2262,6 +2544,8 @@ pub static VARS_TI_CHILDREN: dictgen::OrderedMap<
     keys: &[
         dictgen::InsensitiveAscii("dbit"),
         dictgen::InsensitiveAscii("dbits"),
+        dictgen::InsensitiveAscii("mor"),
+        dictgen::InsensitiveAscii("mour"),
         dictgen::InsensitiveAscii("nseled"),
         dictgen::InsensitiveAscii("nseling"),
         dictgen::InsensitiveAscii("nselled"),
@@ -2276,6 +2560,8 @@ pub static VARS_TI_CHILDREN: dictgen::OrderedMap<
     values: &[
         &[(0b01001, &ENTRY_TIDBIT_7805000089381014190)],
         &[(0b01001, &ENTRY_TIDBITS_16344615149357827521)],
+        &[(0b00001, &ENTRY_TIMOR_2690216955682569292)],
+        &[(0b11010, &ENTRY_TIMOR_2690216955682569292)],
         &[(0b01001, &ENTRY_TINSELED_3866509100193036989)],
         &[(0b01001, &ENTRY_TINSELING_2103793771113344037)],
         &[(0b11010, &ENTRY_TINSELED_3866509100193036989)],
@@ -3035,109 +3321,107 @@ pub static VARS_SW_CHILDREN: dictgen::OrderedMap<
 };
 
 static VARS_SU_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
-    children: dictgen::TrieChild::Flat(&VARS_SU_CHILDREN),
+    children: dictgen::TrieChild::Nested(&VARS_SU_CHILDREN),
     value: None,
 };
 
-pub static VARS_SU_CHILDREN: dictgen::OrderedMap<
+static VARS_SU_CHILDREN: [Option<&dictgen::TrieNode<&[(u8, &VariantsMap)]>>; 26] = [
+    None,
+    Some(&VARS_SUB_NODE),
+    Some(&VARS_SUC_NODE),
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    Some(&VARS_SUL_NODE),
+    Some(&VARS_SUM_NODE),
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+];
+
+static VARS_SUM_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_SUM_CHILDREN),
+    value: None,
+};
+
+pub static VARS_SUM_CHILDREN: dictgen::OrderedMap<
     dictgen::InsensitiveAscii<'static>,
     &[(u8, &VariantsMap)],
 > = dictgen::OrderedMap {
     keys: &[
-        dictgen::InsensitiveAscii("bsidisation"),
-        dictgen::InsensitiveAscii("bsidisations"),
-        dictgen::InsensitiveAscii("bsidise"),
-        dictgen::InsensitiveAscii("bsidised"),
-        dictgen::InsensitiveAscii("bsidises"),
-        dictgen::InsensitiveAscii("bsidising"),
-        dictgen::InsensitiveAscii("bsidization"),
-        dictgen::InsensitiveAscii("bsidizations"),
-        dictgen::InsensitiveAscii("bsidize"),
-        dictgen::InsensitiveAscii("bsidized"),
-        dictgen::InsensitiveAscii("bsidizes"),
-        dictgen::InsensitiveAscii("bsidizing"),
-        dictgen::InsensitiveAscii("burbanisation"),
-        dictgen::InsensitiveAscii("burbanisations"),
-        dictgen::InsensitiveAscii("burbanise"),
-        dictgen::InsensitiveAscii("burbanised"),
-        dictgen::InsensitiveAscii("burbanises"),
-        dictgen::InsensitiveAscii("burbanising"),
-        dictgen::InsensitiveAscii("burbanization"),
-        dictgen::InsensitiveAscii("burbanizations"),
-        dictgen::InsensitiveAscii("burbanize"),
-        dictgen::InsensitiveAscii("burbanized"),
-        dictgen::InsensitiveAscii("burbanizes"),
-        dictgen::InsensitiveAscii("burbanizing"),
-        dictgen::InsensitiveAscii("ccor"),
-        dictgen::InsensitiveAscii("ccored"),
-        dictgen::InsensitiveAscii("ccoring"),
-        dictgen::InsensitiveAscii("ccors"),
-        dictgen::InsensitiveAscii("ccour"),
-        dictgen::InsensitiveAscii("ccoured"),
-        dictgen::InsensitiveAscii("ccouring"),
-        dictgen::InsensitiveAscii("ccours"),
-        dictgen::InsensitiveAscii("lfate"),
-        dictgen::InsensitiveAscii("lfates"),
-        dictgen::InsensitiveAscii("lfide"),
-        dictgen::InsensitiveAscii("lfides"),
-        dictgen::InsensitiveAscii("lfuric"),
-        dictgen::InsensitiveAscii("lfurous"),
-        dictgen::InsensitiveAscii("lphate"),
-        dictgen::InsensitiveAscii("lphates"),
-        dictgen::InsensitiveAscii("lphide"),
-        dictgen::InsensitiveAscii("lphides"),
-        dictgen::InsensitiveAscii("lphur"),
-        dictgen::InsensitiveAscii("lphured"),
-        dictgen::InsensitiveAscii("lphuric"),
-        dictgen::InsensitiveAscii("lphuring"),
-        dictgen::InsensitiveAscii("lphurous"),
-        dictgen::InsensitiveAscii("lphurs"),
-        dictgen::InsensitiveAscii("mmarise"),
-        dictgen::InsensitiveAscii("mmarised"),
-        dictgen::InsensitiveAscii("mmariser"),
-        dictgen::InsensitiveAscii("mmarisers"),
-        dictgen::InsensitiveAscii("mmarises"),
-        dictgen::InsensitiveAscii("mmarising"),
-        dictgen::InsensitiveAscii("mmarize"),
-        dictgen::InsensitiveAscii("mmarized"),
-        dictgen::InsensitiveAscii("mmarizer"),
-        dictgen::InsensitiveAscii("mmarizers"),
-        dictgen::InsensitiveAscii("mmarizes"),
-        dictgen::InsensitiveAscii("mmarizing"),
+        dictgen::InsensitiveAscii("marise"),
+        dictgen::InsensitiveAscii("marised"),
+        dictgen::InsensitiveAscii("mariser"),
+        dictgen::InsensitiveAscii("marisers"),
+        dictgen::InsensitiveAscii("marises"),
+        dictgen::InsensitiveAscii("marising"),
+        dictgen::InsensitiveAscii("marize"),
+        dictgen::InsensitiveAscii("marized"),
+        dictgen::InsensitiveAscii("marizer"),
+        dictgen::InsensitiveAscii("marizers"),
+        dictgen::InsensitiveAscii("marizes"),
+        dictgen::InsensitiveAscii("marizing"),
     ],
     values: &[
-        &[(0b10010, &ENTRY_SUBSIDIZATION_7432910440349917685)],
-        &[(0b10010, &ENTRY_SUBSIDIZATIONS_4486482297001394355)],
-        &[(0b10010, &ENTRY_SUBSIDIZE_8108840583723309870)],
-        &[(0b10010, &ENTRY_SUBSIDIZED_12233822221943616893)],
-        &[(0b10010, &ENTRY_SUBSIDIZES_12108807615198513181)],
-        &[(0b10010, &ENTRY_SUBSIDIZING_2003367098489373574)],
-        &[(0b01001, &ENTRY_SUBSIDIZATION_7432910440349917685)],
-        &[(0b01001, &ENTRY_SUBSIDIZATIONS_4486482297001394355)],
-        &[(0b01001, &ENTRY_SUBSIDIZE_8108840583723309870)],
-        &[(0b01001, &ENTRY_SUBSIDIZED_12233822221943616893)],
-        &[(0b01001, &ENTRY_SUBSIDIZES_12108807615198513181)],
-        &[(0b01001, &ENTRY_SUBSIDIZING_2003367098489373574)],
-        &[(0b10010, &ENTRY_SUBURBANIZATION_3414694287850191476)],
-        &[(0b10010, &ENTRY_SUBURBANIZATIONS_11288460981948975469)],
-        &[(0b10010, &ENTRY_SUBURBANIZE_8705753901311457396)],
-        &[(0b10010, &ENTRY_SUBURBANIZED_14463903828300157975)],
-        &[(0b10010, &ENTRY_SUBURBANIZES_1453459705211408783)],
-        &[(0b10010, &ENTRY_SUBURBANIZING_10298908135687396391)],
-        &[(0b01001, &ENTRY_SUBURBANIZATION_3414694287850191476)],
-        &[(0b01001, &ENTRY_SUBURBANIZATIONS_11288460981948975469)],
-        &[(0b01001, &ENTRY_SUBURBANIZE_8705753901311457396)],
-        &[(0b01001, &ENTRY_SUBURBANIZED_14463903828300157975)],
-        &[(0b01001, &ENTRY_SUBURBANIZES_1453459705211408783)],
-        &[(0b01001, &ENTRY_SUBURBANIZING_10298908135687396391)],
-        &[(0b10001, &ENTRY_SUCCOR_17748336429959042470)],
-        &[(0b10001, &ENTRY_SUCCORED_5734881716933621932)],
-        &[(0b10001, &ENTRY_SUCCORING_2368336012653392444)],
-        &[(0b10001, &ENTRY_SUCCORS_12549649896393872866)],
-        &[(0b11010, &ENTRY_SUCCOR_17748336429959042470)],
-        &[(0b11010, &ENTRY_SUCCORED_5734881716933621932)],
-        &[(0b11010, &ENTRY_SUCCORING_2368336012653392444)],
-        &[(0b11010, &ENTRY_SUCCORS_12549649896393872866)],
+        &[(0b10010, &ENTRY_SUMMARIZE_7205302793340192646)],
+        &[(0b10010, &ENTRY_SUMMARIZED_16717521893464613077)],
+        &[(0b10010, &ENTRY_SUMMARIZER_11266733895685449964)],
+        &[(0b10010, &ENTRY_SUMMARIZERS_8415819060575461568)],
+        &[(0b10010, &ENTRY_SUMMARIZES_7904661076957850623)],
+        &[(0b10010, &ENTRY_SUMMARIZING_12169215762339627229)],
+        &[(0b01001, &ENTRY_SUMMARIZE_7205302793340192646)],
+        &[(0b01001, &ENTRY_SUMMARIZED_16717521893464613077)],
+        &[(0b01001, &ENTRY_SUMMARIZER_11266733895685449964)],
+        &[(0b01001, &ENTRY_SUMMARIZERS_8415819060575461568)],
+        &[(0b01001, &ENTRY_SUMMARIZES_7904661076957850623)],
+        &[(0b01001, &ENTRY_SUMMARIZING_12169215762339627229)],
+    ],
+    range: 6..=8,
+};
+
+static VARS_SUL_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_SUL_CHILDREN),
+    value: None,
+};
+
+pub static VARS_SUL_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("fate"),
+        dictgen::InsensitiveAscii("fates"),
+        dictgen::InsensitiveAscii("fide"),
+        dictgen::InsensitiveAscii("fides"),
+        dictgen::InsensitiveAscii("furic"),
+        dictgen::InsensitiveAscii("furous"),
+        dictgen::InsensitiveAscii("phate"),
+        dictgen::InsensitiveAscii("phates"),
+        dictgen::InsensitiveAscii("phide"),
+        dictgen::InsensitiveAscii("phides"),
+        dictgen::InsensitiveAscii("phur"),
+        dictgen::InsensitiveAscii("phured"),
+        dictgen::InsensitiveAscii("phuric"),
+        dictgen::InsensitiveAscii("phuring"),
+        dictgen::InsensitiveAscii("phurous"),
+        dictgen::InsensitiveAscii("phurs"),
+    ],
+    values: &[
         &[(0b01001, &ENTRY_SULFATE_5597431207872465349)],
         &[(0b01001, &ENTRY_SULFATES_8796950330452912058)],
         &[(0b01001, &ENTRY_SULFIDE_9727735702512693147)],
@@ -3154,20 +3438,120 @@ pub static VARS_SU_CHILDREN: dictgen::OrderedMap<
         &[(0b11010, &ENTRY_SULFURING_14046967905068039328)],
         &[(0b11010, &ENTRY_SULFUROUS_15394058625634122012)],
         &[(0b11010, &ENTRY_SULFURS_6162252460689699663)],
-        &[(0b10010, &ENTRY_SUMMARIZE_7205302793340192646)],
-        &[(0b10010, &ENTRY_SUMMARIZED_16717521893464613077)],
-        &[(0b10010, &ENTRY_SUMMARIZER_11266733895685449964)],
-        &[(0b10010, &ENTRY_SUMMARIZERS_8415819060575461568)],
-        &[(0b10010, &ENTRY_SUMMARIZES_7904661076957850623)],
-        &[(0b10010, &ENTRY_SUMMARIZING_12169215762339627229)],
-        &[(0b01001, &ENTRY_SUMMARIZE_7205302793340192646)],
-        &[(0b01001, &ENTRY_SUMMARIZED_16717521893464613077)],
-        &[(0b01001, &ENTRY_SUMMARIZER_11266733895685449964)],
-        &[(0b01001, &ENTRY_SUMMARIZERS_8415819060575461568)],
-        &[(0b01001, &ENTRY_SUMMARIZES_7904661076957850623)],
-        &[(0b01001, &ENTRY_SUMMARIZING_12169215762339627229)],
     ],
-    range: 4..=14,
+    range: 4..=7,
+};
+
+static VARS_SUC_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_SUC_CHILDREN),
+    value: None,
+};
+
+pub static VARS_SUC_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("cor"),
+        dictgen::InsensitiveAscii("cored"),
+        dictgen::InsensitiveAscii("coring"),
+        dictgen::InsensitiveAscii("cors"),
+        dictgen::InsensitiveAscii("cour"),
+        dictgen::InsensitiveAscii("coured"),
+        dictgen::InsensitiveAscii("couring"),
+        dictgen::InsensitiveAscii("cours"),
+    ],
+    values: &[
+        &[(0b10001, &ENTRY_SUCCOR_17748336429959042470)],
+        &[(0b10001, &ENTRY_SUCCORED_5734881716933621932)],
+        &[(0b10001, &ENTRY_SUCCORING_2368336012653392444)],
+        &[(0b10001, &ENTRY_SUCCORS_12549649896393872866)],
+        &[(0b11010, &ENTRY_SUCCOR_17748336429959042470)],
+        &[(0b11010, &ENTRY_SUCCORED_5734881716933621932)],
+        &[(0b11010, &ENTRY_SUCCORING_2368336012653392444)],
+        &[(0b11010, &ENTRY_SUCCORS_12549649896393872866)],
+    ],
+    range: 3..=7,
+};
+
+static VARS_SUB_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_SUB_CHILDREN),
+    value: None,
+};
+
+pub static VARS_SUB_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("sidisation"),
+        dictgen::InsensitiveAscii("sidisations"),
+        dictgen::InsensitiveAscii("sidise"),
+        dictgen::InsensitiveAscii("sidised"),
+        dictgen::InsensitiveAscii("sidiser"),
+        dictgen::InsensitiveAscii("sidisers"),
+        dictgen::InsensitiveAscii("sidises"),
+        dictgen::InsensitiveAscii("sidising"),
+        dictgen::InsensitiveAscii("sidization"),
+        dictgen::InsensitiveAscii("sidizations"),
+        dictgen::InsensitiveAscii("sidize"),
+        dictgen::InsensitiveAscii("sidized"),
+        dictgen::InsensitiveAscii("sidizer"),
+        dictgen::InsensitiveAscii("sidizers"),
+        dictgen::InsensitiveAscii("sidizes"),
+        dictgen::InsensitiveAscii("sidizing"),
+        dictgen::InsensitiveAscii("totaled"),
+        dictgen::InsensitiveAscii("totaling"),
+        dictgen::InsensitiveAscii("totalled"),
+        dictgen::InsensitiveAscii("totalling"),
+        dictgen::InsensitiveAscii("urbanisation"),
+        dictgen::InsensitiveAscii("urbanisations"),
+        dictgen::InsensitiveAscii("urbanise"),
+        dictgen::InsensitiveAscii("urbanised"),
+        dictgen::InsensitiveAscii("urbanises"),
+        dictgen::InsensitiveAscii("urbanising"),
+        dictgen::InsensitiveAscii("urbanization"),
+        dictgen::InsensitiveAscii("urbanizations"),
+        dictgen::InsensitiveAscii("urbanize"),
+        dictgen::InsensitiveAscii("urbanized"),
+        dictgen::InsensitiveAscii("urbanizes"),
+        dictgen::InsensitiveAscii("urbanizing"),
+    ],
+    values: &[
+        &[(0b10010, &ENTRY_SUBSIDIZATION_7432910440349917685)],
+        &[(0b10010, &ENTRY_SUBSIDIZATIONS_4486482297001394355)],
+        &[(0b10010, &ENTRY_SUBSIDIZE_8108840583723309870)],
+        &[(0b10010, &ENTRY_SUBSIDIZED_12233822221943616893)],
+        &[(0b10010, &ENTRY_SUBSIDIZER_1594720106549650311)],
+        &[(0b10010, &ENTRY_SUBSIDIZERS_16869546055076390406)],
+        &[(0b10010, &ENTRY_SUBSIDIZES_12108807615198513181)],
+        &[(0b10010, &ENTRY_SUBSIDIZING_2003367098489373574)],
+        &[(0b01001, &ENTRY_SUBSIDIZATION_7432910440349917685)],
+        &[(0b01001, &ENTRY_SUBSIDIZATIONS_4486482297001394355)],
+        &[(0b01001, &ENTRY_SUBSIDIZE_8108840583723309870)],
+        &[(0b01001, &ENTRY_SUBSIDIZED_12233822221943616893)],
+        &[(0b01001, &ENTRY_SUBSIDIZER_1594720106549650311)],
+        &[(0b01001, &ENTRY_SUBSIDIZERS_16869546055076390406)],
+        &[(0b01001, &ENTRY_SUBSIDIZES_12108807615198513181)],
+        &[(0b01001, &ENTRY_SUBSIDIZING_2003367098489373574)],
+        &[(0b00001, &ENTRY_SUBTOTALED_2297106669732865188)],
+        &[(0b00001, &ENTRY_SUBTOTALING_6150888332120898834)],
+        &[(0b11010, &ENTRY_SUBTOTALED_2297106669732865188)],
+        &[(0b11010, &ENTRY_SUBTOTALING_6150888332120898834)],
+        &[(0b10010, &ENTRY_SUBURBANIZATION_3414694287850191476)],
+        &[(0b10010, &ENTRY_SUBURBANIZATIONS_11288460981948975469)],
+        &[(0b10010, &ENTRY_SUBURBANIZE_8705753901311457396)],
+        &[(0b10010, &ENTRY_SUBURBANIZED_14463903828300157975)],
+        &[(0b10010, &ENTRY_SUBURBANIZES_1453459705211408783)],
+        &[(0b10010, &ENTRY_SUBURBANIZING_10298908135687396391)],
+        &[(0b01001, &ENTRY_SUBURBANIZATION_3414694287850191476)],
+        &[(0b01001, &ENTRY_SUBURBANIZATIONS_11288460981948975469)],
+        &[(0b01001, &ENTRY_SUBURBANIZE_8705753901311457396)],
+        &[(0b01001, &ENTRY_SUBURBANIZED_14463903828300157975)],
+        &[(0b01001, &ENTRY_SUBURBANIZES_1453459705211408783)],
+        &[(0b01001, &ENTRY_SUBURBANIZING_10298908135687396391)],
+    ],
+    range: 6..=13,
 };
 
 static VARS_ST_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -3882,6 +4266,8 @@ pub static VARS_SN_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("owploughs"),
         dictgen::InsensitiveAscii("owplow"),
         dictgen::InsensitiveAscii("owplows"),
+        dictgen::InsensitiveAscii("owshed"),
+        dictgen::InsensitiveAscii("owshoed"),
     ],
     values: &[
         &[(0b00001, &ENTRY_SNIVELED_4241225854345991490)],
@@ -3902,6 +4288,8 @@ pub static VARS_SN_CHILDREN: dictgen::OrderedMap<
         &[(0b11010, &ENTRY_SNOWPLOWS_6320103518456053512)],
         &[(0b01001, &ENTRY_SNOWPLOW_2634183079313653004)],
         &[(0b01001, &ENTRY_SNOWPLOWS_6320103518456053512)],
+        &[(0b00001, &ENTRY_SNOWSHED_5252480350190238030)],
+        &[(0b11010, &ENTRY_SNOWSHED_5252480350190238030)],
     ],
     range: 6..=9,
 };
@@ -3992,6 +4380,12 @@ pub static VARS_SK_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("epticism"),
         dictgen::InsensitiveAscii("epticisms"),
         dictgen::InsensitiveAscii("eptics"),
+        dictgen::InsensitiveAscii("ilful"),
+        dictgen::InsensitiveAscii("ilfully"),
+        dictgen::InsensitiveAscii("ilfulness"),
+        dictgen::InsensitiveAscii("illful"),
+        dictgen::InsensitiveAscii("illfully"),
+        dictgen::InsensitiveAscii("illfulness"),
     ],
     values: &[
         &[(0b11001, &ENTRY_SKEPTIC_9815313097030140436)],
@@ -4004,6 +4398,12 @@ pub static VARS_SK_CHILDREN: dictgen::OrderedMap<
         &[(0b11001, &ENTRY_SKEPTICISM_14105128952227011757)],
         &[(0b11001, &ENTRY_SKEPTICISMS_4642865009100445057)],
         &[(0b11001, &ENTRY_SKEPTICS_10828965990171531904)],
+        &[(0b11010, &ENTRY_SKILLFUL_2422177896744237002)],
+        &[(0b11010, &ENTRY_SKILLFULLY_1794448316056971900)],
+        &[(0b11010, &ENTRY_SKILLFULNESS_6885795773212202933)],
+        &[(0b10001, &ENTRY_SKILLFUL_2422177896744237002)],
+        &[(0b10001, &ENTRY_SKILLFULLY_1794448316056971900)],
+        &[(0b10001, &ENTRY_SKILLFULNESS_6885795773212202933)],
     ],
     range: 5..=10,
 };
@@ -4022,10 +4422,22 @@ pub static VARS_SI_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("gnaler"),
         dictgen::InsensitiveAscii("gnalers"),
         dictgen::InsensitiveAscii("gnaling"),
+        dictgen::InsensitiveAscii("gnalisation"),
+        dictgen::InsensitiveAscii("gnalise"),
+        dictgen::InsensitiveAscii("gnalised"),
+        dictgen::InsensitiveAscii("gnalises"),
+        dictgen::InsensitiveAscii("gnalising"),
+        dictgen::InsensitiveAscii("gnalization"),
+        dictgen::InsensitiveAscii("gnalize"),
+        dictgen::InsensitiveAscii("gnalized"),
+        dictgen::InsensitiveAscii("gnalizes"),
+        dictgen::InsensitiveAscii("gnalizing"),
         dictgen::InsensitiveAscii("gnalled"),
         dictgen::InsensitiveAscii("gnaller"),
         dictgen::InsensitiveAscii("gnallers"),
         dictgen::InsensitiveAscii("gnalling"),
+        dictgen::InsensitiveAscii("monise"),
+        dictgen::InsensitiveAscii("monize"),
         dictgen::InsensitiveAscii("ngularisation"),
         dictgen::InsensitiveAscii("ngularisations"),
         dictgen::InsensitiveAscii("ngularise"),
@@ -4048,10 +4460,22 @@ pub static VARS_SI_CHILDREN: dictgen::OrderedMap<
         &[(0b00001, &ENTRY_SIGNALER_16546374588847832384)],
         &[(0b00001, &ENTRY_SIGNALERS_12534746997930214169)],
         &[(0b00001, &ENTRY_SIGNALING_10001000836087480137)],
+        &[(0b10010, &ENTRY_SIGNALIZATION_13938195653404510955)],
+        &[(0b10010, &ENTRY_SIGNALIZE_12255243066024468014)],
+        &[(0b10010, &ENTRY_SIGNALIZED_5398549010551729806)],
+        &[(0b10010, &ENTRY_SIGNALIZES_1856971438891156446)],
+        &[(0b10010, &ENTRY_SIGNALIZING_2418286646902711346)],
+        &[(0b01001, &ENTRY_SIGNALIZATION_13938195653404510955)],
+        &[(0b01001, &ENTRY_SIGNALIZE_12255243066024468014)],
+        &[(0b01001, &ENTRY_SIGNALIZED_5398549010551729806)],
+        &[(0b01001, &ENTRY_SIGNALIZES_1856971438891156446)],
+        &[(0b01001, &ENTRY_SIGNALIZING_2418286646902711346)],
         &[(0b11010, &ENTRY_SIGNALED_3243424452669156037)],
         &[(0b11010, &ENTRY_SIGNALER_16546374588847832384)],
         &[(0b11010, &ENTRY_SIGNALERS_12534746997930214169)],
         &[(0b11010, &ENTRY_SIGNALING_10001000836087480137)],
+        &[(0b10010, &ENTRY_SIMONIZE_16191243326536881919)],
+        &[(0b01001, &ENTRY_SIMONIZE_16191243326536881919)],
         &[(0b10010, &ENTRY_SINGULARIZATION_8500018865289525170)],
         &[(0b10010, &ENTRY_SINGULARIZATIONS_13878245436318237762)],
         &[(0b10010, &ENTRY_SINGULARIZE_11329575142831190791)],
@@ -4906,13 +5330,19 @@ pub static VARS_RU_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("bberized"),
         dictgen::InsensitiveAscii("bberizes"),
         dictgen::InsensitiveAscii("bberizing"),
+        dictgen::InsensitiveAscii("ble"),
+        dictgen::InsensitiveAscii("bles"),
         dictgen::InsensitiveAscii("mor"),
         dictgen::InsensitiveAscii("mored"),
         dictgen::InsensitiveAscii("moring"),
+        dictgen::InsensitiveAscii("mormonger"),
+        dictgen::InsensitiveAscii("mormongers"),
         dictgen::InsensitiveAscii("mors"),
         dictgen::InsensitiveAscii("mour"),
         dictgen::InsensitiveAscii("moured"),
         dictgen::InsensitiveAscii("mouring"),
+        dictgen::InsensitiveAscii("mourmonger"),
+        dictgen::InsensitiveAscii("mourmongers"),
         dictgen::InsensitiveAscii("mours"),
         dictgen::InsensitiveAscii("ralisation"),
         dictgen::InsensitiveAscii("ralisations"),
@@ -4936,13 +5366,19 @@ pub static VARS_RU_CHILDREN: dictgen::OrderedMap<
         &[(0b01001, &ENTRY_RUBBERIZED_14611155806859179613)],
         &[(0b01001, &ENTRY_RUBBERIZES_2448401715198131266)],
         &[(0b01001, &ENTRY_RUBBERIZING_11711303490733810019)],
+        &[(0b00001, &ENTRY_RUBLE_8353986414758489699)],
+        &[(0b00001, &ENTRY_RUBLES_7609381998397963857)],
         &[(0b11001, &ENTRY_RUMOR_14879871972679734791)],
         &[(0b11001, &ENTRY_RUMORED_440192285504422993)],
         &[(0b11001, &ENTRY_RUMORING_6988773240152687435)],
+        &[(0b10001, &ENTRY_RUMORMONGER_16571412941503356230)],
+        &[(0b10001, &ENTRY_RUMORMONGERS_3640300238053765249)],
         &[(0b11001, &ENTRY_RUMORS_12062925234185208276)],
         &[(0b11010, &ENTRY_RUMOR_14879871972679734791)],
         &[(0b11010, &ENTRY_RUMORED_440192285504422993)],
         &[(0b11010, &ENTRY_RUMORING_6988773240152687435)],
+        &[(0b11010, &ENTRY_RUMORMONGER_16571412941503356230)],
+        &[(0b11010, &ENTRY_RUMORMONGERS_3640300238053765249)],
         &[(0b11010, &ENTRY_RUMORS_12062925234185208276)],
         &[(0b10010, &ENTRY_RURALIZATION_12580175398492738873)],
         &[(0b10010, &ENTRY_RURALIZATIONS_13674767207069067961)],
@@ -4982,6 +5418,8 @@ pub static VARS_RO_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("botized"),
         dictgen::InsensitiveAscii("botizes"),
         dictgen::InsensitiveAscii("botizing"),
+        dictgen::InsensitiveAscii("mania"),
+        dictgen::InsensitiveAscii("manias"),
         dictgen::InsensitiveAscii("manise"),
         dictgen::InsensitiveAscii("manised"),
         dictgen::InsensitiveAscii("manises"),
@@ -5002,6 +5440,10 @@ pub static VARS_RO_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("manticized"),
         dictgen::InsensitiveAscii("manticizes"),
         dictgen::InsensitiveAscii("manticizing"),
+        dictgen::InsensitiveAscii("uble"),
+        dictgen::InsensitiveAscii("ubles"),
+        dictgen::InsensitiveAscii("umania"),
+        dictgen::InsensitiveAscii("umanias"),
         dictgen::InsensitiveAscii("utinisation"),
         dictgen::InsensitiveAscii("utinisations"),
         dictgen::InsensitiveAscii("utinise"),
@@ -5032,6 +5474,8 @@ pub static VARS_RO_CHILDREN: dictgen::OrderedMap<
         &[(0b01001, &ENTRY_ROBOTIZED_5530996200469975174)],
         &[(0b01001, &ENTRY_ROBOTIZES_6429276732898466559)],
         &[(0b01001, &ENTRY_ROBOTIZING_16303228955863605624)],
+        &[(0b00001, &ENTRY_ROMANIA_4320567788734412103)],
+        &[(0b00001, &ENTRY_ROMANIAS_12237588174128982109)],
         &[(0b10010, &ENTRY_ROMANIZE_17828022341300623695)],
         &[(0b10010, &ENTRY_ROMANIZED_11325302352054785292)],
         &[(0b10010, &ENTRY_ROMANIZES_14316864401141443537)],
@@ -5052,6 +5496,10 @@ pub static VARS_RO_CHILDREN: dictgen::OrderedMap<
         &[(0b01001, &ENTRY_ROMANTICIZED_6690263810463145292)],
         &[(0b01001, &ENTRY_ROMANTICIZES_7010079394357286132)],
         &[(0b01001, &ENTRY_ROMANTICIZING_7886244968785418156)],
+        &[(0b11010, &ENTRY_RUBLE_8353986414758489699)],
+        &[(0b11010, &ENTRY_RUBLES_7609381998397963857)],
+        &[(0b11010, &ENTRY_ROMANIA_4320567788734412103)],
+        &[(0b11010, &ENTRY_ROMANIAS_12237588174128982109)],
         &[(0b10010, &ENTRY_ROUTINIZATION_17863253035896437203)],
         &[(0b10010, &ENTRY_ROUTINIZATIONS_2795005236388921160)],
         &[(0b10010, &ENTRY_ROUTINIZE_7572489982015879408)],
@@ -5069,7 +5517,7 @@ pub static VARS_RO_CHILDREN: dictgen::OrderedMap<
         &[(0b11010, &ENTRY_ROWELED_12947825968091277960)],
         &[(0b11010, &ENTRY_ROWELING_3646767635271162596)],
     ],
-    range: 5..=14,
+    range: 4..=14,
 };
 
 static VARS_RI_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -5174,7 +5622,7 @@ static VARS_RE_CHILDREN: [Option<&dictgen::TrieNode<&[(u8, &VariantsMap)]>>; 26]
     Some(&VARS_REF_NODE),
     Some(&VARS_REG_NODE),
     None,
-    None,
+    Some(&VARS_REI_NODE),
     None,
     None,
     Some(&VARS_REL_NODE),
@@ -5280,14 +5728,18 @@ pub static VARS_REP_CHILDREN: dictgen::OrderedMap<
     &[(u8, &VariantsMap)],
 > = dictgen::OrderedMap {
     keys: &[
+        dictgen::InsensitiveAscii("rised"),
+        dictgen::InsensitiveAscii("rized"),
         dictgen::InsensitiveAscii("rogramme"),
         dictgen::InsensitiveAscii("rogrammes"),
     ],
     values: &[
+        &[(0b10010, &ENTRY_REPRIZED_9731045061331574876)],
+        &[(0b01001, &ENTRY_REPRIZED_9731045061331574876)],
         &[(0b11010, &ENTRY_REPROGRAM_11078775064421802261)],
         &[(0b11010, &ENTRY_REPROGRAMS_17888173972796244259)],
     ],
-    range: 8..=9,
+    range: 5..=9,
 };
 
 static VARS_REO_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -5388,6 +5840,10 @@ pub static VARS_REL_CHILDREN: dictgen::OrderedMap<
     &[(u8, &VariantsMap)],
 > = dictgen::OrderedMap {
     keys: &[
+        dictgen::InsensitiveAscii("abeled"),
+        dictgen::InsensitiveAscii("abeling"),
+        dictgen::InsensitiveAscii("abelled"),
+        dictgen::InsensitiveAscii("abelling"),
         dictgen::InsensitiveAscii("ativisation"),
         dictgen::InsensitiveAscii("ativisations"),
         dictgen::InsensitiveAscii("ativise"),
@@ -5402,6 +5858,10 @@ pub static VARS_REL_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("ativizing"),
     ],
     values: &[
+        &[(0b00001, &ENTRY_RELABELED_2578292475214170813)],
+        &[(0b00001, &ENTRY_RELABELING_5038377902363081991)],
+        &[(0b11010, &ENTRY_RELABELED_2578292475214170813)],
+        &[(0b11010, &ENTRY_RELABELING_5038377902363081991)],
         &[(0b10010, &ENTRY_RELATIVIZATION_7062869909836897887)],
         &[(0b10010, &ENTRY_RELATIVIZATIONS_5362517281385024225)],
         &[(0b10010, &ENTRY_RELATIVIZE_10808045875347801764)],
@@ -5415,7 +5875,39 @@ pub static VARS_REL_CHILDREN: dictgen::OrderedMap<
         &[(0b01001, &ENTRY_RELATIVIZES_786585049191494591)],
         &[(0b01001, &ENTRY_RELATIVIZING_1902231948164306511)],
     ],
-    range: 7..=12,
+    range: 6..=12,
+};
+
+static VARS_REI_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_REI_CHILDREN),
+    value: None,
+};
+
+pub static VARS_REI_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("nitialise"),
+        dictgen::InsensitiveAscii("nitialised"),
+        dictgen::InsensitiveAscii("nitialises"),
+        dictgen::InsensitiveAscii("nitialising"),
+        dictgen::InsensitiveAscii("nitialize"),
+        dictgen::InsensitiveAscii("nitialized"),
+        dictgen::InsensitiveAscii("nitializes"),
+        dictgen::InsensitiveAscii("nitializing"),
+    ],
+    values: &[
+        &[(0b10010, &ENTRY_REINITIALIZE_8538870993340819866)],
+        &[(0b10010, &ENTRY_REINITIALIZED_15858716417914176338)],
+        &[(0b10010, &ENTRY_REINITIALIZES_2046725879231214867)],
+        &[(0b10010, &ENTRY_REINITIALIZING_15549187143453765429)],
+        &[(0b01001, &ENTRY_REINITIALIZE_8538870993340819866)],
+        &[(0b01001, &ENTRY_REINITIALIZED_15858716417914176338)],
+        &[(0b01001, &ENTRY_REINITIALIZES_2046725879231214867)],
+        &[(0b01001, &ENTRY_REINITIALIZING_15549187143453765429)],
+    ],
+    range: 9..=11,
 };
 
 static VARS_REG_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -5492,18 +5984,34 @@ pub static VARS_REE_CHILDREN: dictgen::OrderedMap<
     &[(u8, &VariantsMap)],
 > = dictgen::OrderedMap {
     keys: &[
+        dictgen::InsensitiveAscii("mphasise"),
+        dictgen::InsensitiveAscii("mphasised"),
+        dictgen::InsensitiveAscii("mphasises"),
+        dictgen::InsensitiveAscii("mphasising"),
+        dictgen::InsensitiveAscii("mphasize"),
+        dictgen::InsensitiveAscii("mphasized"),
+        dictgen::InsensitiveAscii("mphasizes"),
+        dictgen::InsensitiveAscii("mphasizing"),
         dictgen::InsensitiveAscii("nforce"),
         dictgen::InsensitiveAscii("nforced"),
         dictgen::InsensitiveAscii("nforces"),
         dictgen::InsensitiveAscii("nforcing"),
     ],
     values: &[
+        &[(0b10010, &ENTRY_REEMPHASIZE_2517327899033107994)],
+        &[(0b10010, &ENTRY_REEMPHASIZED_11315249846841914363)],
+        &[(0b10010, &ENTRY_REEMPHASIZES_16400475206506338440)],
+        &[(0b10010, &ENTRY_REEMPHASIZING_14767153264578218470)],
+        &[(0b01001, &ENTRY_REEMPHASIZE_2517327899033107994)],
+        &[(0b01001, &ENTRY_REEMPHASIZED_11315249846841914363)],
+        &[(0b01001, &ENTRY_REEMPHASIZES_16400475206506338440)],
+        &[(0b01001, &ENTRY_REEMPHASIZING_14767153264578218470)],
         &[(0b00001, &ENTRY_REINFORCE_7852553905371384184)],
         &[(0b00001, &ENTRY_REINFORCED_4138373865022379291)],
         &[(0b00001, &ENTRY_REINFORCES_16061889159840988630)],
         &[(0b00001, &ENTRY_REINFORCING_895373427829466869)],
     ],
-    range: 6..=8,
+    range: 6..=10,
 };
 
 static VARS_RED_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -5531,87 +6039,137 @@ pub static VARS_RED_CHILDREN: dictgen::OrderedMap<
 };
 
 static VARS_REC_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
-    children: dictgen::TrieChild::Flat(&VARS_REC_CHILDREN),
+    children: dictgen::TrieChild::Nested(&VARS_REC_CHILDREN),
     value: None,
 };
 
-pub static VARS_REC_CHILDREN: dictgen::OrderedMap<
+static VARS_REC_CHILDREN: [Option<&dictgen::TrieNode<&[(u8, &VariantsMap)]>>; 26] = [
+    Some(&VARS_RECA_NODE),
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    Some(&VARS_RECO_NODE),
+    None,
+    None,
+    Some(&VARS_RECR_NODE),
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+];
+
+static VARS_RECR_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_RECR_CHILDREN),
+    value: None,
+};
+
+pub static VARS_RECR_CHILDREN: dictgen::OrderedMap<
     dictgen::InsensitiveAscii<'static>,
     &[(u8, &VariantsMap)],
 > = dictgen::OrderedMap {
     keys: &[
-        dictgen::InsensitiveAscii("apitalisation"),
-        dictgen::InsensitiveAscii("apitalisations"),
-        dictgen::InsensitiveAscii("apitalise"),
-        dictgen::InsensitiveAscii("apitalised"),
-        dictgen::InsensitiveAscii("apitalises"),
-        dictgen::InsensitiveAscii("apitalising"),
-        dictgen::InsensitiveAscii("apitalization"),
-        dictgen::InsensitiveAscii("apitalizations"),
-        dictgen::InsensitiveAscii("apitalize"),
-        dictgen::InsensitiveAscii("apitalized"),
-        dictgen::InsensitiveAscii("apitalizes"),
-        dictgen::InsensitiveAscii("apitalizing"),
-        dictgen::InsensitiveAscii("ognisability"),
-        dictgen::InsensitiveAscii("ognisable"),
-        dictgen::InsensitiveAscii("ognisabler"),
-        dictgen::InsensitiveAscii("ognisablest"),
-        dictgen::InsensitiveAscii("ognisably"),
-        dictgen::InsensitiveAscii("ognisance"),
-        dictgen::InsensitiveAscii("ognisances"),
-        dictgen::InsensitiveAscii("ognise"),
-        dictgen::InsensitiveAscii("ognised"),
-        dictgen::InsensitiveAscii("ogniser"),
-        dictgen::InsensitiveAscii("ognisers"),
-        dictgen::InsensitiveAscii("ognises"),
-        dictgen::InsensitiveAscii("ognising"),
-        dictgen::InsensitiveAscii("ognizability"),
-        dictgen::InsensitiveAscii("ognizable"),
-        dictgen::InsensitiveAscii("ognizabler"),
-        dictgen::InsensitiveAscii("ognizablest"),
-        dictgen::InsensitiveAscii("ognizably"),
-        dictgen::InsensitiveAscii("ognizance"),
-        dictgen::InsensitiveAscii("ognizances"),
-        dictgen::InsensitiveAscii("ognize"),
-        dictgen::InsensitiveAscii("ognized"),
-        dictgen::InsensitiveAscii("ognizer"),
-        dictgen::InsensitiveAscii("ognizers"),
-        dictgen::InsensitiveAscii("ognizes"),
-        dictgen::InsensitiveAscii("ognizing"),
-        dictgen::InsensitiveAscii("olonisation"),
-        dictgen::InsensitiveAscii("olonisations"),
-        dictgen::InsensitiveAscii("olonise"),
-        dictgen::InsensitiveAscii("olonised"),
-        dictgen::InsensitiveAscii("olonises"),
-        dictgen::InsensitiveAscii("olonising"),
-        dictgen::InsensitiveAscii("olonization"),
-        dictgen::InsensitiveAscii("olonizations"),
-        dictgen::InsensitiveAscii("olonize"),
-        dictgen::InsensitiveAscii("olonized"),
-        dictgen::InsensitiveAscii("olonizes"),
-        dictgen::InsensitiveAscii("olonizing"),
-        dictgen::InsensitiveAscii("onnoiter"),
-        dictgen::InsensitiveAscii("onnoitered"),
-        dictgen::InsensitiveAscii("onnoitering"),
-        dictgen::InsensitiveAscii("onnoiters"),
-        dictgen::InsensitiveAscii("onnoitre"),
-        dictgen::InsensitiveAscii("onnoitred"),
-        dictgen::InsensitiveAscii("onnoitres"),
-        dictgen::InsensitiveAscii("onnoitring"),
+        dictgen::InsensitiveAscii("ystallise"),
+        dictgen::InsensitiveAscii("ystallised"),
+        dictgen::InsensitiveAscii("ystallises"),
+        dictgen::InsensitiveAscii("ystallising"),
+        dictgen::InsensitiveAscii("ystallize"),
+        dictgen::InsensitiveAscii("ystallized"),
+        dictgen::InsensitiveAscii("ystallizes"),
+        dictgen::InsensitiveAscii("ystallizing"),
     ],
     values: &[
-        &[(0b10010, &ENTRY_RECAPITALIZATION_10508729055647744364)],
-        &[(0b10010, &ENTRY_RECAPITALIZATIONS_4437798653748561592)],
-        &[(0b10010, &ENTRY_RECAPITALIZE_7414811184860400912)],
-        &[(0b10010, &ENTRY_RECAPITALIZED_14061551312028988978)],
-        &[(0b10010, &ENTRY_RECAPITALIZES_15012732459360105212)],
-        &[(0b10010, &ENTRY_RECAPITALIZING_11777631663823328319)],
-        &[(0b01001, &ENTRY_RECAPITALIZATION_10508729055647744364)],
-        &[(0b01001, &ENTRY_RECAPITALIZATIONS_4437798653748561592)],
-        &[(0b01001, &ENTRY_RECAPITALIZE_7414811184860400912)],
-        &[(0b01001, &ENTRY_RECAPITALIZED_14061551312028988978)],
-        &[(0b01001, &ENTRY_RECAPITALIZES_15012732459360105212)],
-        &[(0b01001, &ENTRY_RECAPITALIZING_11777631663823328319)],
+        &[(0b10010, &ENTRY_RECRYSTALLIZE_5091534275098388159)],
+        &[(0b10010, &ENTRY_RECRYSTALLIZED_3447073258705239305)],
+        &[(0b10010, &ENTRY_RECRYSTALLIZES_17463114497549275489)],
+        &[(0b10010, &ENTRY_RECRYSTALLIZING_9560544457842789721)],
+        &[(0b01001, &ENTRY_RECRYSTALLIZE_5091534275098388159)],
+        &[(0b01001, &ENTRY_RECRYSTALLIZED_3447073258705239305)],
+        &[(0b01001, &ENTRY_RECRYSTALLIZES_17463114497549275489)],
+        &[(0b01001, &ENTRY_RECRYSTALLIZING_9560544457842789721)],
+    ],
+    range: 9..=11,
+};
+
+static VARS_RECO_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_RECO_CHILDREN),
+    value: None,
+};
+
+pub static VARS_RECO_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("gnisability"),
+        dictgen::InsensitiveAscii("gnisable"),
+        dictgen::InsensitiveAscii("gnisabler"),
+        dictgen::InsensitiveAscii("gnisablest"),
+        dictgen::InsensitiveAscii("gnisably"),
+        dictgen::InsensitiveAscii("gnisance"),
+        dictgen::InsensitiveAscii("gnisances"),
+        dictgen::InsensitiveAscii("gnise"),
+        dictgen::InsensitiveAscii("gnised"),
+        dictgen::InsensitiveAscii("gniser"),
+        dictgen::InsensitiveAscii("gnisers"),
+        dictgen::InsensitiveAscii("gnises"),
+        dictgen::InsensitiveAscii("gnising"),
+        dictgen::InsensitiveAscii("gnizability"),
+        dictgen::InsensitiveAscii("gnizable"),
+        dictgen::InsensitiveAscii("gnizabler"),
+        dictgen::InsensitiveAscii("gnizablest"),
+        dictgen::InsensitiveAscii("gnizably"),
+        dictgen::InsensitiveAscii("gnizance"),
+        dictgen::InsensitiveAscii("gnizances"),
+        dictgen::InsensitiveAscii("gnize"),
+        dictgen::InsensitiveAscii("gnized"),
+        dictgen::InsensitiveAscii("gnizer"),
+        dictgen::InsensitiveAscii("gnizers"),
+        dictgen::InsensitiveAscii("gnizes"),
+        dictgen::InsensitiveAscii("gnizing"),
+        dictgen::InsensitiveAscii("lonisation"),
+        dictgen::InsensitiveAscii("lonisations"),
+        dictgen::InsensitiveAscii("lonise"),
+        dictgen::InsensitiveAscii("lonised"),
+        dictgen::InsensitiveAscii("lonises"),
+        dictgen::InsensitiveAscii("lonising"),
+        dictgen::InsensitiveAscii("lonization"),
+        dictgen::InsensitiveAscii("lonizations"),
+        dictgen::InsensitiveAscii("lonize"),
+        dictgen::InsensitiveAscii("lonized"),
+        dictgen::InsensitiveAscii("lonizes"),
+        dictgen::InsensitiveAscii("lonizing"),
+        dictgen::InsensitiveAscii("lor"),
+        dictgen::InsensitiveAscii("lored"),
+        dictgen::InsensitiveAscii("loring"),
+        dictgen::InsensitiveAscii("lors"),
+        dictgen::InsensitiveAscii("lour"),
+        dictgen::InsensitiveAscii("loured"),
+        dictgen::InsensitiveAscii("louring"),
+        dictgen::InsensitiveAscii("lours"),
+        dictgen::InsensitiveAscii("nnoiter"),
+        dictgen::InsensitiveAscii("nnoitered"),
+        dictgen::InsensitiveAscii("nnoitering"),
+        dictgen::InsensitiveAscii("nnoiters"),
+        dictgen::InsensitiveAscii("nnoitre"),
+        dictgen::InsensitiveAscii("nnoitred"),
+        dictgen::InsensitiveAscii("nnoitres"),
+        dictgen::InsensitiveAscii("nnoitring"),
+    ],
+    values: &[
         &[(0b10010, &ENTRY_RECOGNIZABILITY_10357285971929431711)],
         &[(0b10010, &ENTRY_RECOGNIZABLE_7613722258514271208)],
         &[(0b10010, &ENTRY_RECOGNIZABLER_4263942192681001064)],
@@ -5650,6 +6208,14 @@ pub static VARS_REC_CHILDREN: dictgen::OrderedMap<
         &[(0b01001, &ENTRY_RECOLONIZED_13885306844450340179)],
         &[(0b01001, &ENTRY_RECOLONIZES_2544530612567301872)],
         &[(0b01001, &ENTRY_RECOLONIZING_4581044221369467580)],
+        &[(0b10001, &ENTRY_RECOLOR_618293369258486297)],
+        &[(0b10001, &ENTRY_RECOLORED_15377054535466872394)],
+        &[(0b10001, &ENTRY_RECOLORING_2640269906145220161)],
+        &[(0b10001, &ENTRY_RECOLORS_12626939234404298398)],
+        &[(0b11010, &ENTRY_RECOLOR_618293369258486297)],
+        &[(0b11010, &ENTRY_RECOLORED_15377054535466872394)],
+        &[(0b11010, &ENTRY_RECOLORING_2640269906145220161)],
+        &[(0b11010, &ENTRY_RECOLORS_12626939234404298398)],
         &[(0b01001, &ENTRY_RECONNOITER_5276997216676634421)],
         &[(0b01001, &ENTRY_RECONNOITERED_2213490465207030464)],
         &[(0b01001, &ENTRY_RECONNOITERING_445941575931390448)],
@@ -5659,7 +6225,47 @@ pub static VARS_REC_CHILDREN: dictgen::OrderedMap<
         &[(0b11010, &ENTRY_RECONNOITERS_525334200628355206)],
         &[(0b11010, &ENTRY_RECONNOITERING_445941575931390448)],
     ],
-    range: 6..=14,
+    range: 3..=11,
+};
+
+static VARS_RECA_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_RECA_CHILDREN),
+    value: None,
+};
+
+pub static VARS_RECA_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("pitalisation"),
+        dictgen::InsensitiveAscii("pitalisations"),
+        dictgen::InsensitiveAscii("pitalise"),
+        dictgen::InsensitiveAscii("pitalised"),
+        dictgen::InsensitiveAscii("pitalises"),
+        dictgen::InsensitiveAscii("pitalising"),
+        dictgen::InsensitiveAscii("pitalization"),
+        dictgen::InsensitiveAscii("pitalizations"),
+        dictgen::InsensitiveAscii("pitalize"),
+        dictgen::InsensitiveAscii("pitalized"),
+        dictgen::InsensitiveAscii("pitalizes"),
+        dictgen::InsensitiveAscii("pitalizing"),
+    ],
+    values: &[
+        &[(0b10010, &ENTRY_RECAPITALIZATION_10508729055647744364)],
+        &[(0b10010, &ENTRY_RECAPITALIZATIONS_4437798653748561592)],
+        &[(0b10010, &ENTRY_RECAPITALIZE_7414811184860400912)],
+        &[(0b10010, &ENTRY_RECAPITALIZED_14061551312028988978)],
+        &[(0b10010, &ENTRY_RECAPITALIZES_15012732459360105212)],
+        &[(0b10010, &ENTRY_RECAPITALIZING_11777631663823328319)],
+        &[(0b01001, &ENTRY_RECAPITALIZATION_10508729055647744364)],
+        &[(0b01001, &ENTRY_RECAPITALIZATIONS_4437798653748561592)],
+        &[(0b01001, &ENTRY_RECAPITALIZE_7414811184860400912)],
+        &[(0b01001, &ENTRY_RECAPITALIZED_14061551312028988978)],
+        &[(0b01001, &ENTRY_RECAPITALIZES_15012732459360105212)],
+        &[(0b01001, &ENTRY_RECAPITALIZING_11777631663823328319)],
+    ],
+    range: 8..=13,
 };
 
 static VARS_REA_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -5709,6 +6315,10 @@ pub static VARS_REA_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("nalyzed"),
         dictgen::InsensitiveAscii("nalyzes"),
         dictgen::InsensitiveAscii("nalyzing"),
+        dictgen::InsensitiveAscii("uthorise"),
+        dictgen::InsensitiveAscii("uthorises"),
+        dictgen::InsensitiveAscii("uthorize"),
+        dictgen::InsensitiveAscii("uthorizes"),
     ],
     values: &[
         &[(0b10010, &ENTRY_REALIZABILITIES_13223271680114933460)],
@@ -5748,6 +6358,10 @@ pub static VARS_REA_CHILDREN: dictgen::OrderedMap<
         &[(0b01001, &ENTRY_REANALYZED_5684089744805187690)],
         &[(0b01001, &ENTRY_REANALYZES_2618902483948124452)],
         &[(0b01001, &ENTRY_REANALYZING_10344228664173305161)],
+        &[(0b10010, &ENTRY_REAUTHORIZE_1656466035075118852)],
+        &[(0b10010, &ENTRY_REAUTHORIZES_7279740540043941481)],
+        &[(0b01001, &ENTRY_REAUTHORIZE_1656466035075118852)],
+        &[(0b01001, &ENTRY_REAUTHORIZES_7279740540043941481)],
     ],
     range: 4..=12,
 };
@@ -6395,12 +7009,16 @@ pub static VARS_PRE_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("ssurisations"),
         dictgen::InsensitiveAscii("ssurise"),
         dictgen::InsensitiveAscii("ssurised"),
+        dictgen::InsensitiveAscii("ssuriser"),
+        dictgen::InsensitiveAscii("ssurisers"),
         dictgen::InsensitiveAscii("ssurises"),
         dictgen::InsensitiveAscii("ssurising"),
         dictgen::InsensitiveAscii("ssurization"),
         dictgen::InsensitiveAscii("ssurizations"),
         dictgen::InsensitiveAscii("ssurize"),
         dictgen::InsensitiveAscii("ssurized"),
+        dictgen::InsensitiveAscii("ssurizer"),
+        dictgen::InsensitiveAscii("ssurizers"),
         dictgen::InsensitiveAscii("ssurizes"),
         dictgen::InsensitiveAscii("ssurizing"),
         dictgen::InsensitiveAscii("tence"),
@@ -6430,12 +7048,16 @@ pub static VARS_PRE_CHILDREN: dictgen::OrderedMap<
         &[(0b10010, &ENTRY_PRESSURIZATIONS_118195243034235909)],
         &[(0b10010, &ENTRY_PRESSURIZE_2472285357926099657)],
         &[(0b10010, &ENTRY_PRESSURIZED_13396852261615154911)],
+        &[(0b10010, &ENTRY_PRESSURIZER_4292185580180276393)],
+        &[(0b10010, &ENTRY_PRESSURIZERS_3559116169299219184)],
         &[(0b10010, &ENTRY_PRESSURIZES_12650153372563760390)],
         &[(0b10010, &ENTRY_PRESSURIZING_5224479349902662356)],
         &[(0b01001, &ENTRY_PRESSURIZATION_13356670902399248842)],
         &[(0b01001, &ENTRY_PRESSURIZATIONS_118195243034235909)],
         &[(0b01001, &ENTRY_PRESSURIZE_2472285357926099657)],
         &[(0b01001, &ENTRY_PRESSURIZED_13396852261615154911)],
+        &[(0b01001, &ENTRY_PRESSURIZER_4292185580180276393)],
+        &[(0b01001, &ENTRY_PRESSURIZERS_3559116169299219184)],
         &[(0b01001, &ENTRY_PRESSURIZES_12650153372563760390)],
         &[(0b01001, &ENTRY_PRESSURIZING_5224479349902662356)],
         &[(0b11010, &ENTRY_PRETENSE_11134246296321318334)],
@@ -7163,7 +7785,7 @@ static VARS_PE_CHILDREN: [Option<&dictgen::TrieNode<&[(u8, &VariantsMap)]>>; 26]
     None,
     Some(&VARS_PER_NODE),
     None,
-    None,
+    Some(&VARS_PET_NODE),
     None,
     None,
     None,
@@ -7171,6 +7793,26 @@ static VARS_PE_CHILDREN: [Option<&dictgen::TrieNode<&[(u8, &VariantsMap)]>>; 26]
     None,
     None,
 ];
+
+static VARS_PET_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_PET_CHILDREN),
+    value: None,
+};
+
+pub static VARS_PET_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("aled"),
+        dictgen::InsensitiveAscii("alled"),
+    ],
+    values: &[
+        &[(0b00001, &ENTRY_PETALED_7430352286411012981)],
+        &[(0b11010, &ENTRY_PETALED_7430352286411012981)],
+    ],
+    range: 4..=5,
+};
 
 static VARS_PER_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
     children: dictgen::TrieChild::Flat(&VARS_PER_CHILDREN),
@@ -7448,6 +8090,10 @@ pub static VARS_PAT_CHILDREN: dictgen::OrderedMap<
     &[(u8, &VariantsMap)],
 > = dictgen::OrderedMap {
     keys: &[
+        dictgen::InsensitiveAscii("inae"),
+        dictgen::InsensitiveAscii("inaed"),
+        dictgen::InsensitiveAscii("ine"),
+        dictgen::InsensitiveAscii("ined"),
         dictgen::InsensitiveAscii("ronise"),
         dictgen::InsensitiveAscii("ronised"),
         dictgen::InsensitiveAscii("roniser"),
@@ -7470,6 +8116,10 @@ pub static VARS_PAT_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("ronizings"),
     ],
     values: &[
+        &[(0b11010, &ENTRY_PATINE_2383187798704264861)],
+        &[(0b11010, &ENTRY_PATINED_17741036475179872327)],
+        &[(0b00001, &ENTRY_PATINE_2383187798704264861)],
+        &[(0b00001, &ENTRY_PATINED_17741036475179872327)],
         &[(0b10010, &ENTRY_PATRONIZE_2120552335415939536)],
         &[(0b10010, &ENTRY_PATRONIZED_11064398139600850345)],
         &[(0b10010, &ENTRY_PATRONIZER_10813433458376234707)],
@@ -7491,7 +8141,7 @@ pub static VARS_PAT_CHILDREN: dictgen::OrderedMap<
         &[(0b01001, &ENTRY_PATRONIZINGLY_6847062421337873239)],
         &[(0b01001, &ENTRY_PATRONIZINGS_13629575403778748423)],
     ],
-    range: 6..=13,
+    range: 3..=13,
 };
 
 static VARS_PAS_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -7559,10 +8209,14 @@ pub static VARS_PAR_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("alyse"),
         dictgen::InsensitiveAscii("alysed"),
         dictgen::InsensitiveAscii("alysing"),
+        dictgen::InsensitiveAscii("alysinglies"),
+        dictgen::InsensitiveAscii("alysingly"),
         dictgen::InsensitiveAscii("alyze"),
         dictgen::InsensitiveAscii("alyzed"),
         dictgen::InsensitiveAscii("alyzes"),
         dictgen::InsensitiveAscii("alyzing"),
+        dictgen::InsensitiveAscii("alyzinglies"),
+        dictgen::InsensitiveAscii("alyzingly"),
         dictgen::InsensitiveAscii("ameterisation"),
         dictgen::InsensitiveAscii("ameterisations"),
         dictgen::InsensitiveAscii("ameterization"),
@@ -7612,10 +8266,14 @@ pub static VARS_PAR_CHILDREN: dictgen::OrderedMap<
         &[(0b11010, &ENTRY_PARALYZE_5616245633076129426)],
         &[(0b11010, &ENTRY_PARALYZED_16839880512939084025)],
         &[(0b11010, &ENTRY_PARALYZING_3887960173123159019)],
+        &[(0b11010, &ENTRY_PARALYZINGLIES_11000762994581262667)],
+        &[(0b11010, &ENTRY_PARALYZINGLY_2254446540316450510)],
         &[(0b01001, &ENTRY_PARALYZE_5616245633076129426)],
         &[(0b01001, &ENTRY_PARALYZED_16839880512939084025)],
         &[(0b01001, &ENTRY_PARALYZES_2906384954321317007)],
         &[(0b01001, &ENTRY_PARALYZING_3887960173123159019)],
+        &[(0b00001, &ENTRY_PARALYZINGLIES_11000762994581262667)],
+        &[(0b00001, &ENTRY_PARALYZINGLY_2254446540316450510)],
         &[(0b10010, &ENTRY_PARAMETERIZATION_11837209911752300457)],
         &[(0b10010, &ENTRY_PARAMETERIZATIONS_7162471395165876296)],
         &[(0b01001, &ENTRY_PARAMETERIZATION_11837209911752300457)],
@@ -7875,7 +8533,7 @@ static VARS_O_CHILDREN: [Option<&dictgen::TrieNode<&[(u8, &VariantsMap)]>>; 26] 
     None,
     None,
     Some(&VARS_OM_NODE),
-    None,
+    Some(&VARS_ON_NODE),
     None,
     Some(&VARS_OP_NODE),
     None,
@@ -8290,6 +8948,20 @@ pub static VARS_OP_CHILDREN: dictgen::OrderedMap<
     range: 6..=11,
 };
 
+static VARS_ON_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_ON_CHILDREN),
+    value: None,
+};
+
+pub static VARS_ON_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[dictgen::InsensitiveAscii("wards")],
+    values: &[&[(0b10011, &ENTRY_ONWARD_5633188724180907694)]],
+    range: 5..=5,
+};
+
 static VARS_OM_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
     children: dictgen::TrieChild::Flat(&VARS_OM_CHILDREN),
     value: None,
@@ -8345,6 +9017,7 @@ pub static VARS_OE_CHILDREN: dictgen::OrderedMap<
 > = dictgen::OrderedMap {
     keys: &[
         dictgen::InsensitiveAscii("cumenism"),
+        dictgen::InsensitiveAscii("cus"),
         dictgen::InsensitiveAscii("dema"),
         dictgen::InsensitiveAscii("demas"),
         dictgen::InsensitiveAscii("dematous"),
@@ -8363,6 +9036,7 @@ pub static VARS_OE_CHILDREN: dictgen::OrderedMap<
     ],
     values: &[
         &[(0b11010, &ENTRY_ECUMENISM_1878909652524904058)],
+        &[(0b11010, &ENTRY_ECUS_6730015734116715954)],
         &[(0b10010, &ENTRY_EDEMA_6077775640730618555)],
         &[(0b10010, &ENTRY_EDEMAS_2647107175205211125)],
         &[(0b10010, &ENTRY_EDEMATOUS_6296161129737314269)],
@@ -8379,7 +9053,7 @@ pub static VARS_OE_CHILDREN: dictgen::OrderedMap<
         &[(0b10010, &ENTRY_ESTRUS_391811675946213924)],
         &[(0b10010, &ENTRY_ESTRUSES_7947106804154830951)],
     ],
-    range: 4..=10,
+    range: 3..=10,
 };
 
 static VARS_OD_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -8393,11 +9067,13 @@ pub static VARS_OD_CHILDREN: dictgen::OrderedMap<
 > = dictgen::OrderedMap {
     keys: &[
         dictgen::InsensitiveAscii("or"),
+        dictgen::InsensitiveAscii("ored"),
         dictgen::InsensitiveAscii("orless"),
         dictgen::InsensitiveAscii("orlesser"),
         dictgen::InsensitiveAscii("orlessest"),
         dictgen::InsensitiveAscii("ors"),
         dictgen::InsensitiveAscii("our"),
+        dictgen::InsensitiveAscii("oured"),
         dictgen::InsensitiveAscii("ourless"),
         dictgen::InsensitiveAscii("ourlesser"),
         dictgen::InsensitiveAscii("ourlessest"),
@@ -8405,11 +9081,13 @@ pub static VARS_OD_CHILDREN: dictgen::OrderedMap<
     ],
     values: &[
         &[(0b11001, &ENTRY_ODOR_2702216183818705106)],
+        &[(0b11001, &ENTRY_ODORED_16591159416202204717)],
         &[(0b11001, &ENTRY_ODORLESS_16700169054217746196)],
         &[(0b11001, &ENTRY_ODORLESSER_9186460254240088489)],
         &[(0b11001, &ENTRY_ODORLESSEST_9571347228428809475)],
         &[(0b11001, &ENTRY_ODORS_1722093147325611045)],
         &[(0b11010, &ENTRY_ODOR_2702216183818705106)],
+        &[(0b11010, &ENTRY_ODORED_16591159416202204717)],
         &[(0b11010, &ENTRY_ODORLESS_16700169054217746196)],
         &[(0b11010, &ENTRY_ODORLESSER_9186460254240088489)],
         &[(0b11010, &ENTRY_ODORLESSEST_9571347228428809475)],
@@ -8540,6 +9218,10 @@ pub static VARS_NO_CHILDREN: dictgen::OrderedMap<
     &[(u8, &VariantsMap)],
 > = dictgen::OrderedMap {
     keys: &[
+        dictgen::InsensitiveAscii("nsympathiser"),
+        dictgen::InsensitiveAscii("nsympathisers"),
+        dictgen::InsensitiveAscii("nsympathizer"),
+        dictgen::InsensitiveAscii("nsympathizers"),
         dictgen::InsensitiveAscii("rmalisation"),
         dictgen::InsensitiveAscii("rmalisations"),
         dictgen::InsensitiveAscii("rmalise"),
@@ -8558,10 +9240,14 @@ pub static VARS_NO_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("rmalizing"),
         dictgen::InsensitiveAscii("sey"),
         dictgen::InsensitiveAscii("seys"),
+        dictgen::InsensitiveAscii("tarisation"),
+        dictgen::InsensitiveAscii("tarisations"),
         dictgen::InsensitiveAscii("tarise"),
         dictgen::InsensitiveAscii("tarised"),
         dictgen::InsensitiveAscii("tarises"),
         dictgen::InsensitiveAscii("tarising"),
+        dictgen::InsensitiveAscii("tarization"),
+        dictgen::InsensitiveAscii("tarizations"),
         dictgen::InsensitiveAscii("tarize"),
         dictgen::InsensitiveAscii("tarized"),
         dictgen::InsensitiveAscii("tarizes"),
@@ -8578,8 +9264,14 @@ pub static VARS_NO_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("velized"),
         dictgen::InsensitiveAscii("velizes"),
         dictgen::InsensitiveAscii("velizing"),
+        dictgen::InsensitiveAscii("venae"),
+        dictgen::InsensitiveAscii("vene"),
     ],
     values: &[
+        &[(0b10010, &ENTRY_NONSYMPATHIZER_4965121140144675590)],
+        &[(0b10010, &ENTRY_NONSYMPATHIZERS_10490688261674736888)],
+        &[(0b01001, &ENTRY_NONSYMPATHIZER_4965121140144675590)],
+        &[(0b01001, &ENTRY_NONSYMPATHIZERS_10490688261674736888)],
         &[(0b10010, &ENTRY_NORMALIZATION_1763771903231509736)],
         &[(0b10010, &ENTRY_NORMALIZATIONS_6086334685841165071)],
         &[(0b10010, &ENTRY_NORMALIZE_17937494001703948277)],
@@ -8598,10 +9290,14 @@ pub static VARS_NO_CHILDREN: dictgen::OrderedMap<
         &[(0b01001, &ENTRY_NORMALIZING_8454204097903734518)],
         &[(0b11010, &ENTRY_NOSY_1009929718367174024)],
         &[(0b11010, &ENTRY_NOSIES_15482746754024260075)],
+        &[(0b10010, &ENTRY_NOTARIZATION_8951353232118053302)],
+        &[(0b10010, &ENTRY_NOTARIZATIONS_16318755198604086001)],
         &[(0b11010, &ENTRY_NOTARIZE_14995362902294634015)],
         &[(0b11010, &ENTRY_NOTARIZED_5329696136884282809)],
         &[(0b11010, &ENTRY_NOTARIZES_9436796973316272397)],
         &[(0b11010, &ENTRY_NOTARIZING_5636125110527307987)],
+        &[(0b01001, &ENTRY_NOTARIZATION_8951353232118053302)],
+        &[(0b01001, &ENTRY_NOTARIZATIONS_16318755198604086001)],
         &[(0b01001, &ENTRY_NOTARIZE_14995362902294634015)],
         &[(0b01001, &ENTRY_NOTARIZED_5329696136884282809)],
         &[(0b01001, &ENTRY_NOTARIZES_9436796973316272397)],
@@ -8618,8 +9314,10 @@ pub static VARS_NO_CHILDREN: dictgen::OrderedMap<
         &[(0b01001, &ENTRY_NOVELIZED_15738528375210454895)],
         &[(0b01001, &ENTRY_NOVELIZES_4390292103638708970)],
         &[(0b01001, &ENTRY_NOVELIZING_8236112411426222682)],
+        &[(0b11010, &ENTRY_NOVENE_8369049316963603721)],
+        &[(0b00001, &ENTRY_NOVENE_8369049316963603721)],
     ],
-    range: 3..=12,
+    range: 3..=13,
 };
 
 static VARS_NI_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -8922,14 +9620,19 @@ pub static VARS_NA_CHILDREN: dictgen::OrderedMap<
     &[(u8, &VariantsMap)],
 > = dictgen::OrderedMap {
     keys: &[
+        dictgen::InsensitiveAscii("nogrammes"),
         dictgen::InsensitiveAscii("nometer"),
         dictgen::InsensitiveAscii("nometers"),
         dictgen::InsensitiveAscii("nometre"),
         dictgen::InsensitiveAscii("nometres"),
+        dictgen::InsensitiveAscii("rcotisation"),
+        dictgen::InsensitiveAscii("rcotisations"),
         dictgen::InsensitiveAscii("rcotise"),
         dictgen::InsensitiveAscii("rcotised"),
         dictgen::InsensitiveAscii("rcotises"),
         dictgen::InsensitiveAscii("rcotising"),
+        dictgen::InsensitiveAscii("rcotization"),
+        dictgen::InsensitiveAscii("rcotizations"),
         dictgen::InsensitiveAscii("rcotize"),
         dictgen::InsensitiveAscii("rcotized"),
         dictgen::InsensitiveAscii("rcotizes"),
@@ -8972,14 +9675,19 @@ pub static VARS_NA_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("turalizing"),
     ],
     values: &[
+        &[(0b10010, &ENTRY_MICROGRAMS_8250624480840600961)],
         &[(0b01001, &ENTRY_NANOMETER_15050479722914391248)],
         &[(0b01001, &ENTRY_NANOMETERS_14532694249183942048)],
         &[(0b11010, &ENTRY_NANOMETER_15050479722914391248)],
         &[(0b11010, &ENTRY_NANOMETERS_14532694249183942048)],
+        &[(0b10010, &ENTRY_NARCOTIZATION_12066717855128327454)],
+        &[(0b10010, &ENTRY_NARCOTIZATIONS_8442277263581755114)],
         &[(0b10010, &ENTRY_NARCOTIZE_14616380840716794484)],
         &[(0b10010, &ENTRY_NARCOTIZED_16901265805353552450)],
         &[(0b10010, &ENTRY_NARCOTIZES_5310729382357568649)],
         &[(0b10010, &ENTRY_NARCOTIZING_7516536430926503777)],
+        &[(0b01001, &ENTRY_NARCOTIZATION_12066717855128327454)],
+        &[(0b01001, &ENTRY_NARCOTIZATIONS_8442277263581755114)],
         &[(0b01001, &ENTRY_NARCOTIZE_14616380840716794484)],
         &[(0b01001, &ENTRY_NARCOTIZED_16901265805353552450)],
         &[(0b01001, &ENTRY_NARCOTIZES_5310729382357568649)],
@@ -9136,16 +9844,30 @@ pub static VARS_MU_CHILDREN: dictgen::OrderedMap<
     &[(u8, &VariantsMap)],
 > = dictgen::OrderedMap {
     keys: &[
+        dictgen::InsensitiveAscii("lticolored"),
+        dictgen::InsensitiveAscii("lticoloredder"),
+        dictgen::InsensitiveAscii("lticoloreddest"),
+        dictgen::InsensitiveAscii("lticoloured"),
+        dictgen::InsensitiveAscii("lticolouredder"),
+        dictgen::InsensitiveAscii("lticoloureddest"),
+        dictgen::InsensitiveAscii("ms"),
         dictgen::InsensitiveAscii("stache"),
         dictgen::InsensitiveAscii("stached"),
         dictgen::InsensitiveAscii("staches"),
     ],
     values: &[
+        &[(0b10001, &ENTRY_MULTICOLORED_12103500635627536666)],
+        &[(0b10001, &ENTRY_MULTICOLOREDDER_1814659508380879098)],
+        &[(0b10001, &ENTRY_MULTICOLOREDDEST_12879211592969011974)],
+        &[(0b11010, &ENTRY_MULTICOLORED_12103500635627536666)],
+        &[(0b11010, &ENTRY_MULTICOLOREDDER_1814659508380879098)],
+        &[(0b11010, &ENTRY_MULTICOLOREDDEST_12879211592969011974)],
+        &[(0b10010, &ENTRY_MOMS_12551587271348147263)],
         &[(0b01001, &ENTRY_MUSTACHE_14138320497461763274)],
         &[(0b00001, &ENTRY_MUSTACHED_2746912378249692800)],
         &[(0b01001, &ENTRY_MUSTACHES_1764222008694028144)],
     ],
-    range: 6..=7,
+    range: 2..=15,
 };
 
 static VARS_MO_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -9166,7 +9888,7 @@ static VARS_MO_CHILDREN: [Option<&dictgen::TrieNode<&[(u8, &VariantsMap)]>>; 26]
     None,
     None,
     Some(&VARS_MOL_NODE),
-    None,
+    Some(&VARS_MOM_NODE),
     Some(&VARS_MON_NODE),
     None,
     None,
@@ -9359,8 +10081,16 @@ pub static VARS_MON_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("ecious"),
         dictgen::InsensitiveAscii("etisation"),
         dictgen::InsensitiveAscii("etisations"),
+        dictgen::InsensitiveAscii("etise"),
+        dictgen::InsensitiveAscii("etised"),
+        dictgen::InsensitiveAscii("etises"),
+        dictgen::InsensitiveAscii("etising"),
         dictgen::InsensitiveAscii("etization"),
         dictgen::InsensitiveAscii("etizations"),
+        dictgen::InsensitiveAscii("etize"),
+        dictgen::InsensitiveAscii("etized"),
+        dictgen::InsensitiveAscii("etizes"),
+        dictgen::InsensitiveAscii("etizing"),
         dictgen::InsensitiveAscii("grelisation"),
         dictgen::InsensitiveAscii("grelisations"),
         dictgen::InsensitiveAscii("grelise"),
@@ -9404,8 +10134,16 @@ pub static VARS_MON_CHILDREN: dictgen::OrderedMap<
         &[(0b00001, &ENTRY_MONOECIOUS_9746279935101117316)],
         &[(0b10010, &ENTRY_MONETIZATION_13483845355572497348)],
         &[(0b10010, &ENTRY_MONETIZATIONS_14358715948666978904)],
+        &[(0b10010, &ENTRY_MONETIZE_8502079722472007377)],
+        &[(0b10010, &ENTRY_MONETIZED_9484572886023410910)],
+        &[(0b10010, &ENTRY_MONETIZES_5492661646680399709)],
+        &[(0b10010, &ENTRY_MONETIZING_3083227925499032589)],
         &[(0b01001, &ENTRY_MONETIZATION_13483845355572497348)],
         &[(0b01001, &ENTRY_MONETIZATIONS_14358715948666978904)],
+        &[(0b01001, &ENTRY_MONETIZE_8502079722472007377)],
+        &[(0b01001, &ENTRY_MONETIZED_9484572886023410910)],
+        &[(0b01001, &ENTRY_MONETIZES_5492661646680399709)],
+        &[(0b01001, &ENTRY_MONETIZING_3083227925499032589)],
         &[(0b10010, &ENTRY_MONGRELIZATION_15091053595967389048)],
         &[(0b10010, &ENTRY_MONGRELIZATIONS_2436371981269651275)],
         &[(0b10010, &ENTRY_MONGRELIZE_11229468945460271254)],
@@ -9446,6 +10184,20 @@ pub static VARS_MON_CHILDREN: dictgen::OrderedMap<
         &[(0b01001, &ENTRY_MONUMENTALIZING_135723146422787131)],
     ],
     range: 4..=12,
+};
+
+static VARS_MOM_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_MOM_CHILDREN),
+    value: Some(&[(0b01001, &ENTRY_MOM_5106551349804515206)]),
+};
+
+pub static VARS_MOM_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[dictgen::InsensitiveAscii("s")],
+    values: &[&[(0b01001, &ENTRY_MOMS_12551587271348147263)]],
+    range: 1..=1,
 };
 
 static VARS_MOL_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -9774,6 +10526,10 @@ pub static VARS_MIS_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("demeanours"),
         dictgen::InsensitiveAscii("judgement"),
         dictgen::InsensitiveAscii("judgements"),
+        dictgen::InsensitiveAscii("labeled"),
+        dictgen::InsensitiveAscii("labeling"),
+        dictgen::InsensitiveAscii("labelled"),
+        dictgen::InsensitiveAscii("labelling"),
         dictgen::InsensitiveAscii("prise"),
         dictgen::InsensitiveAscii("prised"),
         dictgen::InsensitiveAscii("prises"),
@@ -9790,6 +10546,10 @@ pub static VARS_MIS_CHILDREN: dictgen::OrderedMap<
         &[(0b11010, &ENTRY_MISDEMEANORS_11749207148565478841)],
         &[(0b11010, &ENTRY_MISJUDGMENT_17843686745476490529)],
         &[(0b11010, &ENTRY_MISJUDGMENTS_17389672896349870910)],
+        &[(0b00001, &ENTRY_MISLABELED_7926653334976693959)],
+        &[(0b00001, &ENTRY_MISLABELING_368815218416940620)],
+        &[(0b11010, &ENTRY_MISLABELED_7926653334976693959)],
+        &[(0b11010, &ENTRY_MISLABELING_368815218416940620)],
         &[(0b11010, &ENTRY_MISPRIZE_7317761504865217596)],
         &[(0b11010, &ENTRY_MISPRIZED_15910979320445924885)],
         &[(0b11010, &ENTRY_MISPRIZES_16040140991463042359)],
@@ -9966,6 +10726,7 @@ pub static VARS_MIC_CHILDREN: dictgen::OrderedMap<
     &[(u8, &VariantsMap)],
 > = dictgen::OrderedMap {
     keys: &[
+        dictgen::InsensitiveAscii("rogramme"),
         dictgen::InsensitiveAscii("rometre"),
         dictgen::InsensitiveAscii("rometres"),
         dictgen::InsensitiveAscii("rominiaturisation"),
@@ -9974,6 +10735,7 @@ pub static VARS_MIC_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("rominiaturizations"),
     ],
     values: &[
+        &[(0b10010, &ENTRY_MICROGRAM_5550826611173391714)],
         &[(0b11010, &ENTRY_MICROMETER_12426531854552032888)],
         &[(0b11010, &ENTRY_MICROMETERS_17594798746021449366)],
         &[(0b10010, &ENTRY_MICROMINIATURIZATION_11811432514999527166)],
@@ -10043,63 +10805,139 @@ static VARS_ME_CHILDREN: [Option<&dictgen::TrieNode<&[(u8, &VariantsMap)]>>; 26]
 ];
 
 static VARS_MET_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
-    children: dictgen::TrieChild::Flat(&VARS_MET_CHILDREN),
+    children: dictgen::TrieChild::Nested(&VARS_MET_CHILDREN),
     value: None,
 };
 
-pub static VARS_MET_CHILDREN: dictgen::OrderedMap<
+static VARS_MET_CHILDREN: [Option<&dictgen::TrieNode<&[(u8, &VariantsMap)]>>; 26] = [
+    Some(&VARS_META_NODE),
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    Some(&VARS_METR_NODE),
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+];
+
+static VARS_METR_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_METR_CHILDREN),
+    value: None,
+};
+
+pub static VARS_METR_CHILDREN: dictgen::OrderedMap<
     dictgen::InsensitiveAscii<'static>,
     &[(u8, &VariantsMap)],
 > = dictgen::OrderedMap {
     keys: &[
-        dictgen::InsensitiveAscii("abolisable"),
-        dictgen::InsensitiveAscii("abolisables"),
-        dictgen::InsensitiveAscii("abolise"),
-        dictgen::InsensitiveAscii("abolised"),
-        dictgen::InsensitiveAscii("abolises"),
-        dictgen::InsensitiveAscii("abolising"),
-        dictgen::InsensitiveAscii("abolizable"),
-        dictgen::InsensitiveAscii("abolizables"),
-        dictgen::InsensitiveAscii("abolize"),
-        dictgen::InsensitiveAscii("abolized"),
-        dictgen::InsensitiveAscii("abolizes"),
-        dictgen::InsensitiveAscii("abolizing"),
-        dictgen::InsensitiveAscii("acenter"),
-        dictgen::InsensitiveAscii("acenters"),
-        dictgen::InsensitiveAscii("acentre"),
-        dictgen::InsensitiveAscii("acentres"),
-        dictgen::InsensitiveAscii("aled"),
-        dictgen::InsensitiveAscii("aling"),
-        dictgen::InsensitiveAscii("alization"),
-        dictgen::InsensitiveAscii("alizations"),
-        dictgen::InsensitiveAscii("alize"),
-        dictgen::InsensitiveAscii("alized"),
-        dictgen::InsensitiveAscii("alizes"),
-        dictgen::InsensitiveAscii("alizing"),
-        dictgen::InsensitiveAscii("alled"),
-        dictgen::InsensitiveAscii("alling"),
-        dictgen::InsensitiveAscii("allisation"),
-        dictgen::InsensitiveAscii("allisations"),
-        dictgen::InsensitiveAscii("allise"),
-        dictgen::InsensitiveAscii("allised"),
-        dictgen::InsensitiveAscii("allises"),
-        dictgen::InsensitiveAscii("allising"),
-        dictgen::InsensitiveAscii("allization"),
-        dictgen::InsensitiveAscii("allizations"),
-        dictgen::InsensitiveAscii("allize"),
-        dictgen::InsensitiveAscii("allized"),
-        dictgen::InsensitiveAscii("allizes"),
-        dictgen::InsensitiveAscii("allizing"),
-        dictgen::InsensitiveAscii("astasise"),
-        dictgen::InsensitiveAscii("astasised"),
-        dictgen::InsensitiveAscii("astasises"),
-        dictgen::InsensitiveAscii("astasising"),
-        dictgen::InsensitiveAscii("astasize"),
-        dictgen::InsensitiveAscii("astasized"),
-        dictgen::InsensitiveAscii("astasizes"),
-        dictgen::InsensitiveAscii("astasizing"),
-        dictgen::InsensitiveAscii("re"),
-        dictgen::InsensitiveAscii("res"),
+        dictgen::InsensitiveAscii("e"),
+        dictgen::InsensitiveAscii("es"),
+        dictgen::InsensitiveAscii("icise"),
+        dictgen::InsensitiveAscii("icised"),
+        dictgen::InsensitiveAscii("icises"),
+        dictgen::InsensitiveAscii("icising"),
+        dictgen::InsensitiveAscii("icize"),
+        dictgen::InsensitiveAscii("icized"),
+        dictgen::InsensitiveAscii("icizes"),
+        dictgen::InsensitiveAscii("icizing"),
+    ],
+    values: &[
+        &[(0b11010, &ENTRY_METER_3080570475644919217)],
+        &[(0b11010, &ENTRY_METERS_1321374795298554236)],
+        &[(0b10010, &ENTRY_METRICIZE_12712778788179541034)],
+        &[(0b10010, &ENTRY_METRICIZED_13837683027917960528)],
+        &[(0b10010, &ENTRY_METRICIZES_6116919209404015068)],
+        &[(0b10010, &ENTRY_METRICIZING_8349643762624940557)],
+        &[(0b01001, &ENTRY_METRICIZE_12712778788179541034)],
+        &[(0b01001, &ENTRY_METRICIZED_13837683027917960528)],
+        &[(0b01001, &ENTRY_METRICIZES_6116919209404015068)],
+        &[(0b01001, &ENTRY_METRICIZING_8349643762624940557)],
+    ],
+    range: 1..=7,
+};
+
+static VARS_META_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_META_CHILDREN),
+    value: None,
+};
+
+pub static VARS_META_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("bolisable"),
+        dictgen::InsensitiveAscii("bolisables"),
+        dictgen::InsensitiveAscii("bolise"),
+        dictgen::InsensitiveAscii("bolised"),
+        dictgen::InsensitiveAscii("bolises"),
+        dictgen::InsensitiveAscii("bolising"),
+        dictgen::InsensitiveAscii("bolizable"),
+        dictgen::InsensitiveAscii("bolizables"),
+        dictgen::InsensitiveAscii("bolize"),
+        dictgen::InsensitiveAscii("bolized"),
+        dictgen::InsensitiveAscii("bolizes"),
+        dictgen::InsensitiveAscii("bolizing"),
+        dictgen::InsensitiveAscii("center"),
+        dictgen::InsensitiveAscii("centers"),
+        dictgen::InsensitiveAscii("centre"),
+        dictgen::InsensitiveAscii("centres"),
+        dictgen::InsensitiveAscii("led"),
+        dictgen::InsensitiveAscii("ling"),
+        dictgen::InsensitiveAscii("lization"),
+        dictgen::InsensitiveAscii("lizations"),
+        dictgen::InsensitiveAscii("lize"),
+        dictgen::InsensitiveAscii("lized"),
+        dictgen::InsensitiveAscii("lizes"),
+        dictgen::InsensitiveAscii("lizing"),
+        dictgen::InsensitiveAscii("lled"),
+        dictgen::InsensitiveAscii("lling"),
+        dictgen::InsensitiveAscii("llisation"),
+        dictgen::InsensitiveAscii("llisations"),
+        dictgen::InsensitiveAscii("llise"),
+        dictgen::InsensitiveAscii("llised"),
+        dictgen::InsensitiveAscii("llises"),
+        dictgen::InsensitiveAscii("llising"),
+        dictgen::InsensitiveAscii("llization"),
+        dictgen::InsensitiveAscii("llizations"),
+        dictgen::InsensitiveAscii("llize"),
+        dictgen::InsensitiveAscii("llized"),
+        dictgen::InsensitiveAscii("llizes"),
+        dictgen::InsensitiveAscii("llizing"),
+        dictgen::InsensitiveAscii("stasise"),
+        dictgen::InsensitiveAscii("stasised"),
+        dictgen::InsensitiveAscii("stasises"),
+        dictgen::InsensitiveAscii("stasising"),
+        dictgen::InsensitiveAscii("stasize"),
+        dictgen::InsensitiveAscii("stasized"),
+        dictgen::InsensitiveAscii("stasizes"),
+        dictgen::InsensitiveAscii("stasizing"),
+        dictgen::InsensitiveAscii("thesise"),
+        dictgen::InsensitiveAscii("thesised"),
+        dictgen::InsensitiveAscii("thesises"),
+        dictgen::InsensitiveAscii("thesising"),
+        dictgen::InsensitiveAscii("thesize"),
+        dictgen::InsensitiveAscii("thesized"),
+        dictgen::InsensitiveAscii("thesizes"),
+        dictgen::InsensitiveAscii("thesizing"),
     ],
     values: &[
         &[(0b10010, &ENTRY_METABOLIZABLE_9512483414343288081)],
@@ -10148,10 +10986,16 @@ pub static VARS_MET_CHILDREN: dictgen::OrderedMap<
         &[(0b01001, &ENTRY_METASTASIZED_6407966435125605786)],
         &[(0b01001, &ENTRY_METASTASIZES_10123690877213783906)],
         &[(0b01001, &ENTRY_METASTASIZING_6012917817918288983)],
-        &[(0b11010, &ENTRY_METER_3080570475644919217)],
-        &[(0b11010, &ENTRY_METERS_1321374795298554236)],
+        &[(0b10010, &ENTRY_METATHESIZE_8317290549404760172)],
+        &[(0b10010, &ENTRY_METATHESIZED_17698511522871311822)],
+        &[(0b10010, &ENTRY_METATHESIZES_3250355132971623620)],
+        &[(0b10010, &ENTRY_METATHESIZING_13420103038593666525)],
+        &[(0b01001, &ENTRY_METATHESIZE_8317290549404760172)],
+        &[(0b01001, &ENTRY_METATHESIZED_17698511522871311822)],
+        &[(0b01001, &ENTRY_METATHESIZES_3250355132971623620)],
+        &[(0b01001, &ENTRY_METATHESIZING_13420103038593666525)],
     ],
-    range: 2..=11,
+    range: 3..=10,
 };
 
 static VARS_MES_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -10166,20 +11010,28 @@ pub static VARS_MES_CHILDREN: dictgen::OrderedMap<
     keys: &[
         dictgen::InsensitiveAscii("merise"),
         dictgen::InsensitiveAscii("merised"),
+        dictgen::InsensitiveAscii("meriser"),
+        dictgen::InsensitiveAscii("merisers"),
         dictgen::InsensitiveAscii("merises"),
         dictgen::InsensitiveAscii("merising"),
         dictgen::InsensitiveAscii("merize"),
         dictgen::InsensitiveAscii("merized"),
+        dictgen::InsensitiveAscii("merizer"),
+        dictgen::InsensitiveAscii("merizers"),
         dictgen::InsensitiveAscii("merizes"),
         dictgen::InsensitiveAscii("merizing"),
     ],
     values: &[
         &[(0b10010, &ENTRY_MESMERIZE_5317367348452378793)],
         &[(0b10010, &ENTRY_MESMERIZED_16433180714453641642)],
+        &[(0b10010, &ENTRY_MESMERIZER_14781508848355925919)],
+        &[(0b10010, &ENTRY_MESMERIZERS_17679840299174687341)],
         &[(0b10010, &ENTRY_MESMERIZES_16069764006210185557)],
         &[(0b10010, &ENTRY_MESMERIZING_10029307437868883072)],
         &[(0b01001, &ENTRY_MESMERIZE_5317367348452378793)],
         &[(0b01001, &ENTRY_MESMERIZED_16433180714453641642)],
+        &[(0b01001, &ENTRY_MESMERIZER_14781508848355925919)],
+        &[(0b01001, &ENTRY_MESMERIZERS_17679840299174687341)],
         &[(0b01001, &ENTRY_MESMERIZES_16069764006210185557)],
         &[(0b01001, &ENTRY_MESMERIZING_10029307437868883072)],
     ],
@@ -10459,21 +11311,33 @@ pub static VARS_MEA_CHILDREN: dictgen::OrderedMap<
 > = dictgen::OrderedMap {
     keys: &[
         dictgen::InsensitiveAscii("ger"),
+        dictgen::InsensitiveAscii("gerly"),
+        dictgen::InsensitiveAscii("gerness"),
+        dictgen::InsensitiveAscii("gernesses"),
         dictgen::InsensitiveAscii("gerrer"),
         dictgen::InsensitiveAscii("gerrest"),
         dictgen::InsensitiveAscii("gre"),
+        dictgen::InsensitiveAscii("grely"),
+        dictgen::InsensitiveAscii("greness"),
+        dictgen::InsensitiveAscii("grenesses"),
         dictgen::InsensitiveAscii("grer"),
         dictgen::InsensitiveAscii("grest"),
     ],
     values: &[
         &[(0b01001, &ENTRY_MEAGER_16437138915349494155)],
+        &[(0b01001, &ENTRY_MEAGERLY_2869873257215414407)],
+        &[(0b01001, &ENTRY_MEAGERNESS_12236245874669728945)],
+        &[(0b01001, &ENTRY_MEAGERNESSES_3102048822221539405)],
         &[(0b01001, &ENTRY_MEAGERRER_16342562731232285770)],
         &[(0b01001, &ENTRY_MEAGERREST_10155328827598626356)],
         &[(0b11010, &ENTRY_MEAGER_16437138915349494155)],
+        &[(0b11010, &ENTRY_MEAGERLY_2869873257215414407)],
+        &[(0b11010, &ENTRY_MEAGERNESS_12236245874669728945)],
+        &[(0b11010, &ENTRY_MEAGERNESSES_3102048822221539405)],
         &[(0b11010, &ENTRY_MEAGERRER_16342562731232285770)],
         &[(0b11010, &ENTRY_MEAGERREST_10155328827598626356)],
     ],
-    range: 3..=7,
+    range: 3..=9,
 };
 
 static VARS_MA_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -10484,7 +11348,7 @@ static VARS_MA_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNod
 static VARS_MA_CHILDREN: [Option<&dictgen::TrieNode<&[(u8, &VariantsMap)]>>; 26] = [
     None,
     None,
-    None,
+    Some(&VARS_MAC_NODE),
     None,
     None,
     None,
@@ -10580,6 +11444,10 @@ pub static VARS_MAT_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("erialized"),
         dictgen::InsensitiveAscii("erializes"),
         dictgen::InsensitiveAscii("erializing"),
+        dictgen::InsensitiveAscii("ers"),
+        dictgen::InsensitiveAscii("h"),
+        dictgen::InsensitiveAscii("hs"),
+        dictgen::InsensitiveAscii("res"),
         dictgen::InsensitiveAscii("ts"),
     ],
     values: &[
@@ -10595,9 +11463,13 @@ pub static VARS_MAT_CHILDREN: dictgen::OrderedMap<
         &[(0b01001, &ENTRY_MATERIALIZED_12794251805380683570)],
         &[(0b01001, &ENTRY_MATERIALIZES_1701928859160069487)],
         &[(0b01001, &ENTRY_MATERIALIZING_12202103934838377179)],
+        &[(0b00001, &ENTRY_MATERS_6749099045482027726)],
+        &[(0b01001, &ENTRY_MATH_3909695083920851313)],
+        &[(0b10010, &ENTRY_MATH_3909695083920851313)],
+        &[(0b11010, &ENTRY_MATERS_6749099045482027726)],
         &[(0b10011, &ENTRY_MATS_9238000290813577978)],
     ],
-    range: 2..=13,
+    range: 1..=13,
 };
 
 static VARS_MAR_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -10745,6 +11617,8 @@ pub static VARS_MAN_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("oeuvres"),
         dictgen::InsensitiveAscii("oeuvring"),
         dictgen::InsensitiveAscii("oeuvrings"),
+        dictgen::InsensitiveAscii("tes"),
+        dictgen::InsensitiveAscii("toes"),
     ],
     values: &[
         &[(0b11010, &ENTRY_MANDEAN_16756153629008001222)],
@@ -10782,8 +11656,10 @@ pub static VARS_MAN_CHILDREN: dictgen::OrderedMap<
         &[(0b11010, &ENTRY_MANEUVERS_11853919997692060327)],
         &[(0b11010, &ENTRY_MANEUVERING_7486833768050311559)],
         &[(0b11010, &ENTRY_MANEUVERINGS_15820076380390390309)],
+        &[(0b00001, &ENTRY_MANTES_7948491308942840471)],
+        &[(0b11010, &ENTRY_MANTES_7948491308942840471)],
     ],
-    range: 4..=14,
+    range: 3..=14,
 };
 
 static VARS_MAG_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -10796,12 +11672,16 @@ pub static VARS_MAG_CHILDREN: dictgen::OrderedMap<
     &[(u8, &VariantsMap)],
 > = dictgen::OrderedMap {
     keys: &[
+        dictgen::InsensitiveAscii("netisable"),
+        dictgen::InsensitiveAscii("netisables"),
         dictgen::InsensitiveAscii("netisation"),
         dictgen::InsensitiveAscii("netisations"),
         dictgen::InsensitiveAscii("netise"),
         dictgen::InsensitiveAscii("netised"),
         dictgen::InsensitiveAscii("netises"),
         dictgen::InsensitiveAscii("netising"),
+        dictgen::InsensitiveAscii("netizable"),
+        dictgen::InsensitiveAscii("netizables"),
         dictgen::InsensitiveAscii("netization"),
         dictgen::InsensitiveAscii("netizations"),
         dictgen::InsensitiveAscii("netize"),
@@ -10810,12 +11690,16 @@ pub static VARS_MAG_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("netizing"),
     ],
     values: &[
+        &[(0b10010, &ENTRY_MAGNETIZABLE_7101166656275427306)],
+        &[(0b10010, &ENTRY_MAGNETIZABLES_5771377044771033482)],
         &[(0b10010, &ENTRY_MAGNETIZATION_9483881663837891030)],
         &[(0b10010, &ENTRY_MAGNETIZATIONS_4200667569204648331)],
         &[(0b10010, &ENTRY_MAGNETIZE_17032040585995329794)],
         &[(0b10010, &ENTRY_MAGNETIZED_12485429316868328420)],
         &[(0b10010, &ENTRY_MAGNETIZES_15356358395494315006)],
         &[(0b10010, &ENTRY_MAGNETIZING_16368507504957955556)],
+        &[(0b01001, &ENTRY_MAGNETIZABLE_7101166656275427306)],
+        &[(0b01001, &ENTRY_MAGNETIZABLES_5771377044771033482)],
         &[(0b01001, &ENTRY_MAGNETIZATION_9483881663837891030)],
         &[(0b01001, &ENTRY_MAGNETIZATIONS_4200667569204648331)],
         &[(0b01001, &ENTRY_MAGNETIZE_17032040585995329794)],
@@ -10824,6 +11708,38 @@ pub static VARS_MAG_CHILDREN: dictgen::OrderedMap<
         &[(0b01001, &ENTRY_MAGNETIZING_16368507504957955556)],
     ],
     range: 6..=11,
+};
+
+static VARS_MAC_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_MAC_CHILDREN),
+    value: None,
+};
+
+pub static VARS_MAC_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("adamise"),
+        dictgen::InsensitiveAscii("adamised"),
+        dictgen::InsensitiveAscii("adamises"),
+        dictgen::InsensitiveAscii("adamising"),
+        dictgen::InsensitiveAscii("adamize"),
+        dictgen::InsensitiveAscii("adamized"),
+        dictgen::InsensitiveAscii("adamizes"),
+        dictgen::InsensitiveAscii("adamizing"),
+    ],
+    values: &[
+        &[(0b10010, &ENTRY_MACADAMIZE_1644284481314424821)],
+        &[(0b10010, &ENTRY_MACADAMIZED_13516952754031008572)],
+        &[(0b10010, &ENTRY_MACADAMIZES_11934694989490356459)],
+        &[(0b10010, &ENTRY_MACADAMIZING_8185181599575595730)],
+        &[(0b01001, &ENTRY_MACADAMIZE_1644284481314424821)],
+        &[(0b01001, &ENTRY_MACADAMIZED_13516952754031008572)],
+        &[(0b01001, &ENTRY_MACADAMIZES_11934694989490356459)],
+        &[(0b01001, &ENTRY_MACADAMIZING_8185181599575595730)],
+    ],
+    range: 7..=9,
 };
 
 static VARS_L_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -11192,6 +12108,7 @@ pub static VARS_LIQ_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("uidizing"),
         dictgen::InsensitiveAscii("uifier"),
         dictgen::InsensitiveAscii("uifiers"),
+        dictgen::InsensitiveAscii("uorice"),
     ],
     values: &[
         &[(0b11010, &ENTRY_LIQUIDIZE_14194923337466264130)],
@@ -11208,6 +12125,7 @@ pub static VARS_LIQ_CHILDREN: dictgen::OrderedMap<
         &[(0b01001, &ENTRY_LIQUIDIZING_9649118097468787294)],
         &[(0b00001, &ENTRY_LIQUEFIER_8084176495582278110)],
         &[(0b00001, &ENTRY_LIQUEFIERS_3218357154702987275)],
+        &[(0b10010, &ENTRY_LICORICE_12446341221870515605)],
     ],
     range: 6..=8,
 };
@@ -11330,6 +12248,7 @@ pub static VARS_LIC_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("enced"),
         dictgen::InsensitiveAscii("ences"),
         dictgen::InsensitiveAscii("encing"),
+        dictgen::InsensitiveAscii("orice"),
     ],
     values: &[
         &[
@@ -11342,6 +12261,7 @@ pub static VARS_LIC_CHILDREN: dictgen::OrderedMap<
             (0b11010, &ENTRY_LICENSES_6688982061827133578),
         ],
         &[(0b00010, &ENTRY_LICENSING_17752252713375594291)],
+        &[(0b11001, &ENTRY_LICORICE_12446341221870515605)],
     ],
     range: 4..=6,
 };
@@ -11447,6 +12367,14 @@ pub static VARS_LE_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("galizing"),
         dictgen::InsensitiveAscii("ggin"),
         dictgen::InsensitiveAscii("ggins"),
+        dictgen::InsensitiveAscii("gitimatise"),
+        dictgen::InsensitiveAscii("gitimatised"),
+        dictgen::InsensitiveAscii("gitimatises"),
+        dictgen::InsensitiveAscii("gitimatising"),
+        dictgen::InsensitiveAscii("gitimatize"),
+        dictgen::InsensitiveAscii("gitimatized"),
+        dictgen::InsensitiveAscii("gitimatizes"),
+        dictgen::InsensitiveAscii("gitimatizing"),
         dictgen::InsensitiveAscii("gitimisation"),
         dictgen::InsensitiveAscii("gitimisations"),
         dictgen::InsensitiveAscii("gitimise"),
@@ -11490,6 +12418,14 @@ pub static VARS_LE_CHILDREN: dictgen::OrderedMap<
         &[(0b01001, &ENTRY_LEGALIZING_14672145239610477044)],
         &[(0b00001, &ENTRY_LEGGING_8791551298779124491)],
         &[(0b00001, &ENTRY_LEGGINGS_18074923807625757810)],
+        &[(0b10010, &ENTRY_LEGITIMATIZE_8617242106801927773)],
+        &[(0b10010, &ENTRY_LEGITIMATIZED_15566517598534152764)],
+        &[(0b10010, &ENTRY_LEGITIMATIZES_6190809963882788044)],
+        &[(0b10010, &ENTRY_LEGITIMATIZING_9528793826013606812)],
+        &[(0b01001, &ENTRY_LEGITIMATIZE_8617242106801927773)],
+        &[(0b01001, &ENTRY_LEGITIMATIZED_15566517598534152764)],
+        &[(0b01001, &ENTRY_LEGITIMATIZES_6190809963882788044)],
+        &[(0b01001, &ENTRY_LEGITIMATIZING_9528793826013606812)],
         &[(0b10010, &ENTRY_LEGITIMIZATION_522172373867492649)],
         &[(0b10010, &ENTRY_LEGITIMIZATIONS_11689914768775001401)],
         &[(0b10010, &ENTRY_LEGITIMIZE_162184278793564767)],
@@ -11521,77 +12457,213 @@ pub static VARS_LE_CHILDREN: dictgen::OrderedMap<
 };
 
 static VARS_LA_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
-    children: dictgen::TrieChild::Flat(&VARS_LA_CHILDREN),
+    children: dictgen::TrieChild::Nested(&VARS_LA_CHILDREN),
     value: None,
 };
 
-pub static VARS_LA_CHILDREN: dictgen::OrderedMap<
+static VARS_LA_CHILDREN: [Option<&dictgen::TrieNode<&[(u8, &VariantsMap)]>>; 26] = [
+    None,
+    Some(&VARS_LAB_NODE),
+    Some(&VARS_LAC_NODE),
+    None,
+    None,
+    None,
+    None,
+    None,
+    Some(&VARS_LAI_NODE),
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    Some(&VARS_LAS_NODE),
+    Some(&VARS_LAT_NODE),
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+];
+
+static VARS_LAT_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_LAT_CHILDREN),
+    value: None,
+};
+
+pub static VARS_LAT_CHILDREN: dictgen::OrderedMap<
     dictgen::InsensitiveAscii<'static>,
     &[(u8, &VariantsMap)],
 > = dictgen::OrderedMap {
     keys: &[
-        dictgen::InsensitiveAscii("beled"),
-        dictgen::InsensitiveAscii("beler"),
-        dictgen::InsensitiveAscii("belers"),
-        dictgen::InsensitiveAscii("beling"),
-        dictgen::InsensitiveAscii("belled"),
-        dictgen::InsensitiveAscii("beller"),
-        dictgen::InsensitiveAscii("bellers"),
-        dictgen::InsensitiveAscii("belling"),
-        dictgen::InsensitiveAscii("bialise"),
-        dictgen::InsensitiveAscii("bialised"),
-        dictgen::InsensitiveAscii("bialises"),
-        dictgen::InsensitiveAscii("bialising"),
-        dictgen::InsensitiveAscii("bialize"),
-        dictgen::InsensitiveAscii("bialized"),
-        dictgen::InsensitiveAscii("bializes"),
-        dictgen::InsensitiveAscii("bializing"),
-        dictgen::InsensitiveAscii("bor"),
-        dictgen::InsensitiveAscii("bored"),
-        dictgen::InsensitiveAscii("borer"),
-        dictgen::InsensitiveAscii("borers"),
-        dictgen::InsensitiveAscii("boring"),
-        dictgen::InsensitiveAscii("borings"),
-        dictgen::InsensitiveAscii("bors"),
-        dictgen::InsensitiveAscii("bour"),
-        dictgen::InsensitiveAscii("boured"),
-        dictgen::InsensitiveAscii("bourer"),
-        dictgen::InsensitiveAscii("bourers"),
-        dictgen::InsensitiveAscii("bouring"),
-        dictgen::InsensitiveAscii("bourings"),
-        dictgen::InsensitiveAscii("bours"),
-        dictgen::InsensitiveAscii("ckluster"),
-        dictgen::InsensitiveAscii("cklusterrer"),
-        dictgen::InsensitiveAscii("cklusterrest"),
-        dictgen::InsensitiveAscii("cklusters"),
-        dictgen::InsensitiveAscii("cklustre"),
-        dictgen::InsensitiveAscii("cklustrer"),
-        dictgen::InsensitiveAscii("cklustres"),
-        dictgen::InsensitiveAscii("cklustrest"),
-        dictgen::InsensitiveAscii("icisation"),
-        dictgen::InsensitiveAscii("icisations"),
-        dictgen::InsensitiveAscii("icise"),
-        dictgen::InsensitiveAscii("icised"),
-        dictgen::InsensitiveAscii("icises"),
-        dictgen::InsensitiveAscii("icising"),
-        dictgen::InsensitiveAscii("icization"),
-        dictgen::InsensitiveAscii("icizations"),
-        dictgen::InsensitiveAscii("icize"),
-        dictgen::InsensitiveAscii("icized"),
-        dictgen::InsensitiveAscii("icizes"),
-        dictgen::InsensitiveAscii("icizing"),
-        dictgen::InsensitiveAscii("tinisation"),
-        dictgen::InsensitiveAscii("tinisations"),
-        dictgen::InsensitiveAscii("tinise"),
-        dictgen::InsensitiveAscii("tinised"),
-        dictgen::InsensitiveAscii("tinises"),
-        dictgen::InsensitiveAscii("tinising"),
-        dictgen::InsensitiveAscii("tinization"),
-        dictgen::InsensitiveAscii("tinizations"),
-        dictgen::InsensitiveAscii("tinize"),
-        dictgen::InsensitiveAscii("tinized"),
-        dictgen::InsensitiveAscii("tinizes"),
-        dictgen::InsensitiveAscii("tinizing"),
+        dictgen::InsensitiveAscii("inisation"),
+        dictgen::InsensitiveAscii("inisations"),
+        dictgen::InsensitiveAscii("inise"),
+        dictgen::InsensitiveAscii("inised"),
+        dictgen::InsensitiveAscii("inises"),
+        dictgen::InsensitiveAscii("inising"),
+        dictgen::InsensitiveAscii("inization"),
+        dictgen::InsensitiveAscii("inizations"),
+        dictgen::InsensitiveAscii("inize"),
+        dictgen::InsensitiveAscii("inized"),
+        dictgen::InsensitiveAscii("inizes"),
+        dictgen::InsensitiveAscii("inizing"),
+    ],
+    values: &[
+        &[(0b10010, &ENTRY_LATINIZATION_11972451538371752217)],
+        &[(0b10010, &ENTRY_LATINIZATIONS_6858424540483628997)],
+        &[(0b10010, &ENTRY_LATINIZE_10995098395307448983)],
+        &[(0b10010, &ENTRY_LATINIZED_10581307786903570003)],
+        &[(0b10010, &ENTRY_LATINIZES_9202029225723708964)],
+        &[(0b10010, &ENTRY_LATINIZING_12540759379841466342)],
+        &[(0b01001, &ENTRY_LATINIZATION_11972451538371752217)],
+        &[(0b01001, &ENTRY_LATINIZATIONS_6858424540483628997)],
+        &[(0b01001, &ENTRY_LATINIZE_10995098395307448983)],
+        &[(0b01001, &ENTRY_LATINIZED_10581307786903570003)],
+        &[(0b01001, &ENTRY_LATINIZES_9202029225723708964)],
+        &[(0b01001, &ENTRY_LATINIZING_12540759379841466342)],
+    ],
+    range: 5..=10,
+};
+
+static VARS_LAS_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_LAS_CHILDREN),
+    value: None,
+};
+
+pub static VARS_LAS_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("agne"),
+        dictgen::InsensitiveAscii("agnes"),
+    ],
+    values: &[
+        &[(0b11010, &ENTRY_LASAGNA_15470141710854379425)],
+        &[(0b11010, &ENTRY_LASAGNAS_12563561930970116687)],
+    ],
+    range: 4..=5,
+};
+
+static VARS_LAI_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_LAI_CHILDREN),
+    value: None,
+};
+
+pub static VARS_LAI_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("cisation"),
+        dictgen::InsensitiveAscii("cisations"),
+        dictgen::InsensitiveAscii("cise"),
+        dictgen::InsensitiveAscii("cised"),
+        dictgen::InsensitiveAscii("cises"),
+        dictgen::InsensitiveAscii("cising"),
+        dictgen::InsensitiveAscii("cization"),
+        dictgen::InsensitiveAscii("cizations"),
+        dictgen::InsensitiveAscii("cize"),
+        dictgen::InsensitiveAscii("cized"),
+        dictgen::InsensitiveAscii("cizes"),
+        dictgen::InsensitiveAscii("cizing"),
+    ],
+    values: &[
+        &[(0b10010, &ENTRY_LAICIZATION_2887235584180290305)],
+        &[(0b10010, &ENTRY_LAICIZATIONS_9749455722701689807)],
+        &[(0b10010, &ENTRY_LAICIZE_3572230327046139216)],
+        &[(0b10010, &ENTRY_LAICIZED_80445541934935273)],
+        &[(0b10010, &ENTRY_LAICIZES_869459089127458605)],
+        &[(0b10010, &ENTRY_LAICIZING_5309366367065705343)],
+        &[(0b01001, &ENTRY_LAICIZATION_2887235584180290305)],
+        &[(0b01001, &ENTRY_LAICIZATIONS_9749455722701689807)],
+        &[(0b01001, &ENTRY_LAICIZE_3572230327046139216)],
+        &[(0b01001, &ENTRY_LAICIZED_80445541934935273)],
+        &[(0b01001, &ENTRY_LAICIZES_869459089127458605)],
+        &[(0b01001, &ENTRY_LAICIZING_5309366367065705343)],
+    ],
+    range: 4..=9,
+};
+
+static VARS_LAC_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_LAC_CHILDREN),
+    value: None,
+};
+
+pub static VARS_LAC_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("kluster"),
+        dictgen::InsensitiveAscii("klusterrer"),
+        dictgen::InsensitiveAscii("klusterrest"),
+        dictgen::InsensitiveAscii("klusters"),
+        dictgen::InsensitiveAscii("klustre"),
+        dictgen::InsensitiveAscii("klustrer"),
+        dictgen::InsensitiveAscii("klustres"),
+        dictgen::InsensitiveAscii("klustrest"),
+    ],
+    values: &[
+        &[(0b00001, &ENTRY_LACKLUSTER_1715256487006561661)],
+        &[(0b00001, &ENTRY_LACKLUSTERRER_1131236613295912206)],
+        &[(0b00001, &ENTRY_LACKLUSTERREST_12506726696603302121)],
+        &[(0b00001, &ENTRY_LACKLUSTERS_6612944023946392488)],
+        &[(0b11010, &ENTRY_LACKLUSTER_1715256487006561661)],
+        &[(0b11010, &ENTRY_LACKLUSTERRER_1131236613295912206)],
+        &[(0b11010, &ENTRY_LACKLUSTERS_6612944023946392488)],
+        &[(0b11010, &ENTRY_LACKLUSTERREST_12506726696603302121)],
+    ],
+    range: 7..=11,
+};
+
+static VARS_LAB_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_LAB_CHILDREN),
+    value: None,
+};
+
+pub static VARS_LAB_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("eled"),
+        dictgen::InsensitiveAscii("eler"),
+        dictgen::InsensitiveAscii("elers"),
+        dictgen::InsensitiveAscii("eling"),
+        dictgen::InsensitiveAscii("elled"),
+        dictgen::InsensitiveAscii("eller"),
+        dictgen::InsensitiveAscii("ellers"),
+        dictgen::InsensitiveAscii("elling"),
+        dictgen::InsensitiveAscii("ialise"),
+        dictgen::InsensitiveAscii("ialised"),
+        dictgen::InsensitiveAscii("ialises"),
+        dictgen::InsensitiveAscii("ialising"),
+        dictgen::InsensitiveAscii("ialize"),
+        dictgen::InsensitiveAscii("ialized"),
+        dictgen::InsensitiveAscii("ializes"),
+        dictgen::InsensitiveAscii("ializing"),
+        dictgen::InsensitiveAscii("or"),
+        dictgen::InsensitiveAscii("ored"),
+        dictgen::InsensitiveAscii("orer"),
+        dictgen::InsensitiveAscii("orers"),
+        dictgen::InsensitiveAscii("oring"),
+        dictgen::InsensitiveAscii("orings"),
+        dictgen::InsensitiveAscii("ors"),
+        dictgen::InsensitiveAscii("orsaving"),
+        dictgen::InsensitiveAscii("our"),
+        dictgen::InsensitiveAscii("oured"),
+        dictgen::InsensitiveAscii("ourer"),
+        dictgen::InsensitiveAscii("ourers"),
+        dictgen::InsensitiveAscii("ouring"),
+        dictgen::InsensitiveAscii("ourings"),
+        dictgen::InsensitiveAscii("ours"),
+        dictgen::InsensitiveAscii("oursaving"),
     ],
     values: &[
         &[(0b00001, &ENTRY_LABELED_2907482757768957656)],
@@ -11617,6 +12689,7 @@ pub static VARS_LA_CHILDREN: dictgen::OrderedMap<
         &[(0b11001, &ENTRY_LABORING_3043303013162659642)],
         &[(0b11001, &ENTRY_LABORINGS_3319891939721158320)],
         &[(0b11001, &ENTRY_LABORS_911770229695768884)],
+        &[(0b11001, &ENTRY_LABORSAVING_1772095626926060960)],
         &[(0b11010, &ENTRY_LABOR_17181769129422624469)],
         &[(0b11010, &ENTRY_LABORED_15774914145750785155)],
         &[(0b11010, &ENTRY_LABORER_7780947282825536960)],
@@ -11624,40 +12697,9 @@ pub static VARS_LA_CHILDREN: dictgen::OrderedMap<
         &[(0b11010, &ENTRY_LABORING_3043303013162659642)],
         &[(0b11010, &ENTRY_LABORINGS_3319891939721158320)],
         &[(0b11010, &ENTRY_LABORS_911770229695768884)],
-        &[(0b00001, &ENTRY_LACKLUSTER_1715256487006561661)],
-        &[(0b00001, &ENTRY_LACKLUSTERRER_1131236613295912206)],
-        &[(0b00001, &ENTRY_LACKLUSTERREST_12506726696603302121)],
-        &[(0b00001, &ENTRY_LACKLUSTERS_6612944023946392488)],
-        &[(0b11010, &ENTRY_LACKLUSTER_1715256487006561661)],
-        &[(0b11010, &ENTRY_LACKLUSTERRER_1131236613295912206)],
-        &[(0b11010, &ENTRY_LACKLUSTERS_6612944023946392488)],
-        &[(0b11010, &ENTRY_LACKLUSTERREST_12506726696603302121)],
-        &[(0b10010, &ENTRY_LAICIZATION_2887235584180290305)],
-        &[(0b10010, &ENTRY_LAICIZATIONS_9749455722701689807)],
-        &[(0b10010, &ENTRY_LAICIZE_3572230327046139216)],
-        &[(0b10010, &ENTRY_LAICIZED_80445541934935273)],
-        &[(0b10010, &ENTRY_LAICIZES_869459089127458605)],
-        &[(0b10010, &ENTRY_LAICIZING_5309366367065705343)],
-        &[(0b01001, &ENTRY_LAICIZATION_2887235584180290305)],
-        &[(0b01001, &ENTRY_LAICIZATIONS_9749455722701689807)],
-        &[(0b01001, &ENTRY_LAICIZE_3572230327046139216)],
-        &[(0b01001, &ENTRY_LAICIZED_80445541934935273)],
-        &[(0b01001, &ENTRY_LAICIZES_869459089127458605)],
-        &[(0b01001, &ENTRY_LAICIZING_5309366367065705343)],
-        &[(0b10010, &ENTRY_LATINIZATION_11972451538371752217)],
-        &[(0b10010, &ENTRY_LATINIZATIONS_6858424540483628997)],
-        &[(0b10010, &ENTRY_LATINIZE_10995098395307448983)],
-        &[(0b10010, &ENTRY_LATINIZED_10581307786903570003)],
-        &[(0b10010, &ENTRY_LATINIZES_9202029225723708964)],
-        &[(0b10010, &ENTRY_LATINIZING_12540759379841466342)],
-        &[(0b01001, &ENTRY_LATINIZATION_11972451538371752217)],
-        &[(0b01001, &ENTRY_LATINIZATIONS_6858424540483628997)],
-        &[(0b01001, &ENTRY_LATINIZE_10995098395307448983)],
-        &[(0b01001, &ENTRY_LATINIZED_10581307786903570003)],
-        &[(0b01001, &ENTRY_LATINIZES_9202029225723708964)],
-        &[(0b01001, &ENTRY_LATINIZING_12540759379841466342)],
+        &[(0b11010, &ENTRY_LABORSAVING_1772095626926060960)],
     ],
-    range: 3..=12,
+    range: 2..=9,
 };
 
 static VARS_K_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -11686,6 +12728,10 @@ pub static VARS_K_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("eratinized"),
         dictgen::InsensitiveAscii("eratinizes"),
         dictgen::InsensitiveAscii("eratinizing"),
+        dictgen::InsensitiveAscii("erb"),
+        dictgen::InsensitiveAscii("erbed"),
+        dictgen::InsensitiveAscii("erbing"),
+        dictgen::InsensitiveAscii("erbs"),
         dictgen::InsensitiveAscii("erosine"),
         dictgen::InsensitiveAscii("erosines"),
         dictgen::InsensitiveAscii("idnaped"),
@@ -11736,6 +12782,10 @@ pub static VARS_K_CHILDREN: dictgen::OrderedMap<
         &[(0b01001, &ENTRY_KERATINIZED_9532404537119161326)],
         &[(0b01001, &ENTRY_KERATINIZES_6869237603626021135)],
         &[(0b01001, &ENTRY_KERATINIZING_6928540492051600473)],
+        &[(0b10010, &ENTRY_CURB_9612809176224939948)],
+        &[(0b10010, &ENTRY_CURBED_1749064354422368895)],
+        &[(0b10010, &ENTRY_CURBING_4261884005739231831)],
+        &[(0b10010, &ENTRY_CURBS_3570783962680392558)],
         &[(0b10011, &ENTRY_KEROSENE_5237608390797685560)],
         &[(0b10011, &ENTRY_KEROSENES_9607995162491837420)],
         &[(0b00001, &ENTRY_KIDNAPPED_9540389708046051348)],
@@ -11769,7 +12819,7 @@ pub static VARS_K_CHILDREN: dictgen::OrderedMap<
         &[(0b11001, &ENTRY_KINESTHETICEST_17532483346165398356)],
         &[(0b11001, &ENTRY_KINESTHETICS_8164390027509303384)],
     ],
-    range: 7..=14,
+    range: 3..=14,
 };
 
 static VARS_J_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -12836,12 +13886,16 @@ pub static VARS_HU_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("manisations"),
         dictgen::InsensitiveAscii("manise"),
         dictgen::InsensitiveAscii("manised"),
+        dictgen::InsensitiveAscii("maniser"),
+        dictgen::InsensitiveAscii("manisers"),
         dictgen::InsensitiveAscii("manises"),
         dictgen::InsensitiveAscii("manising"),
         dictgen::InsensitiveAscii("manization"),
         dictgen::InsensitiveAscii("manizations"),
         dictgen::InsensitiveAscii("manize"),
         dictgen::InsensitiveAscii("manized"),
+        dictgen::InsensitiveAscii("manizer"),
+        dictgen::InsensitiveAscii("manizers"),
         dictgen::InsensitiveAscii("manizes"),
         dictgen::InsensitiveAscii("manizing"),
         dictgen::InsensitiveAscii("mor"),
@@ -12869,12 +13923,16 @@ pub static VARS_HU_CHILDREN: dictgen::OrderedMap<
         &[(0b10010, &ENTRY_HUMANIZATIONS_15582377768763436651)],
         &[(0b10010, &ENTRY_HUMANIZE_12698260631072657271)],
         &[(0b10010, &ENTRY_HUMANIZED_6176873167717917443)],
+        &[(0b10010, &ENTRY_HUMANIZER_13992683254986422169)],
+        &[(0b10010, &ENTRY_HUMANIZERS_8923077805056759577)],
         &[(0b10010, &ENTRY_HUMANIZES_799641267605433339)],
         &[(0b10010, &ENTRY_HUMANIZING_11718797637513438180)],
         &[(0b01001, &ENTRY_HUMANIZATION_15705527931514057427)],
         &[(0b01001, &ENTRY_HUMANIZATIONS_15582377768763436651)],
         &[(0b01001, &ENTRY_HUMANIZE_12698260631072657271)],
         &[(0b01001, &ENTRY_HUMANIZED_6176873167717917443)],
+        &[(0b01001, &ENTRY_HUMANIZER_13992683254986422169)],
+        &[(0b01001, &ENTRY_HUMANIZERS_8923077805056759577)],
         &[(0b01001, &ENTRY_HUMANIZES_799641267605433339)],
         &[(0b01001, &ENTRY_HUMANIZING_11718797637513438180)],
         &[(0b11001, &ENTRY_HUMOR_3738238959900212968)],
@@ -13016,6 +14074,10 @@ pub static VARS_HON_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("orabliest"),
         dictgen::InsensitiveAscii("orably"),
         dictgen::InsensitiveAscii("ored"),
+        dictgen::InsensitiveAscii("oree"),
+        dictgen::InsensitiveAscii("orees"),
+        dictgen::InsensitiveAscii("orer"),
+        dictgen::InsensitiveAscii("orers"),
         dictgen::InsensitiveAscii("oring"),
         dictgen::InsensitiveAscii("ors"),
         dictgen::InsensitiveAscii("our"),
@@ -13030,6 +14092,10 @@ pub static VARS_HON_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("ourabliest"),
         dictgen::InsensitiveAscii("ourably"),
         dictgen::InsensitiveAscii("oured"),
+        dictgen::InsensitiveAscii("ouree"),
+        dictgen::InsensitiveAscii("ourees"),
+        dictgen::InsensitiveAscii("ourer"),
+        dictgen::InsensitiveAscii("ourers"),
         dictgen::InsensitiveAscii("ouring"),
         dictgen::InsensitiveAscii("ours"),
     ],
@@ -13046,6 +14112,10 @@ pub static VARS_HON_CHILDREN: dictgen::OrderedMap<
         &[(0b11001, &ENTRY_HONORABLIEST_12608350415220368236)],
         &[(0b11001, &ENTRY_HONORABLY_12699768841379405701)],
         &[(0b11001, &ENTRY_HONORED_11309103293723691238)],
+        &[(0b11001, &ENTRY_HONOREE_17606335168000129607)],
+        &[(0b11001, &ENTRY_HONOREES_7470068483735697619)],
+        &[(0b11001, &ENTRY_HONORER_11221021715751894613)],
+        &[(0b11001, &ENTRY_HONORERS_3170682135201203116)],
         &[(0b11001, &ENTRY_HONORING_8233222848637053479)],
         &[(0b11001, &ENTRY_HONORS_11917319892138194792)],
         &[(0b11010, &ENTRY_HONOR_15399646154796433816)],
@@ -13060,6 +14130,10 @@ pub static VARS_HON_CHILDREN: dictgen::OrderedMap<
         &[(0b11010, &ENTRY_HONORABLIEST_12608350415220368236)],
         &[(0b11010, &ENTRY_HONORABLY_12699768841379405701)],
         &[(0b11010, &ENTRY_HONORED_11309103293723691238)],
+        &[(0b11010, &ENTRY_HONOREE_17606335168000129607)],
+        &[(0b11010, &ENTRY_HONOREES_7470068483735697619)],
+        &[(0b11010, &ENTRY_HONORER_11221021715751894613)],
+        &[(0b11010, &ENTRY_HONORERS_3170682135201203116)],
         &[(0b11010, &ENTRY_HONORING_8233222848637053479)],
         &[(0b11010, &ENTRY_HONORS_11917319892138194792)],
     ],
@@ -13083,6 +14157,8 @@ pub static VARS_HOM_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("oeopathies"),
         dictgen::InsensitiveAscii("oeopaths"),
         dictgen::InsensitiveAscii("oeopathy"),
+        dictgen::InsensitiveAscii("oeostases"),
+        dictgen::InsensitiveAscii("oeostasis"),
         dictgen::InsensitiveAscii("oeostatic"),
         dictgen::InsensitiveAscii("ogenisation"),
         dictgen::InsensitiveAscii("ogenisations"),
@@ -13117,6 +14193,8 @@ pub static VARS_HOM_CHILDREN: dictgen::OrderedMap<
         &[(0b10010, &ENTRY_HOMEOPATHIES_2232350069189750480)],
         &[(0b10010, &ENTRY_HOMEOPATHS_4695543130932217571)],
         &[(0b10010, &ENTRY_HOMEOPATHY_72053453141065048)],
+        &[(0b11010, &ENTRY_HOMEOSTASES_16422707729244431228)],
+        &[(0b11010, &ENTRY_HOMEOSTASIS_14104730469321046574)],
         &[(0b11010, &ENTRY_HOMEOSTATIC_16235185197438287529)],
         &[(0b10010, &ENTRY_HOMOGENIZATION_4287750092569292868)],
         &[(0b10010, &ENTRY_HOMOGENIZATIONS_17792406420314111467)],
@@ -13220,6 +14298,7 @@ pub static VARS_HE_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("matoxylins"),
         dictgen::InsensitiveAscii("maturia"),
         dictgen::InsensitiveAscii("maturias"),
+        dictgen::InsensitiveAscii("me"),
         dictgen::InsensitiveAscii("modialyses"),
         dictgen::InsensitiveAscii("modialysis"),
         dictgen::InsensitiveAscii("moglobin"),
@@ -13280,6 +14359,7 @@ pub static VARS_HE_CHILDREN: dictgen::OrderedMap<
         &[(0b11001, &ENTRY_HEMATOXYLINS_16418497755495172078)],
         &[(0b11001, &ENTRY_HEMATURIA_2017961132280396424)],
         &[(0b11001, &ENTRY_HEMATURIAS_9554717110278540795)],
+        &[(0b10001, &ENTRY_HEME_10581684147735415352)],
         &[(0b11001, &ENTRY_HEMODIALYSES_7416791187084499531)],
         &[(0b11001, &ENTRY_HEMODIALYSIS_2356269218981689445)],
         &[(0b11001, &ENTRY_HEMOGLOBIN_7404896410383089627)],
@@ -13295,7 +14375,7 @@ pub static VARS_HE_CHILDREN: dictgen::OrderedMap<
         &[(0b11001, &ENTRY_HEMORRHOIDAL_10501532313574976310)],
         &[(0b11001, &ENTRY_HEMORRHOIDS_13714329857736517214)],
     ],
-    range: 3..=12,
+    range: 2..=12,
 };
 
 static VARS_HA_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -13308,6 +14388,7 @@ pub static VARS_HA_CHILDREN: dictgen::OrderedMap<
     &[(u8, &VariantsMap)],
 > = dictgen::OrderedMap {
     keys: &[
+        dictgen::InsensitiveAscii("em"),
         dictgen::InsensitiveAscii("emal"),
         dictgen::InsensitiveAscii("ematite"),
         dictgen::InsensitiveAscii("ematites"),
@@ -13362,6 +14443,7 @@ pub static VARS_HA_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("rmonizing"),
     ],
     values: &[
+        &[(0b11010, &ENTRY_HEME_10581684147735415352)],
         &[(0b11010, &ENTRY_HEMAL_17441393171650814474)],
         &[(0b10010, &ENTRY_HEMATITE_14468869663106727324)],
         &[(0b10010, &ENTRY_HEMATITES_16432545135150625666)],
@@ -13415,7 +14497,7 @@ pub static VARS_HA_CHILDREN: dictgen::OrderedMap<
         &[(0b01001, &ENTRY_HARMONIZES_11674618683147479548)],
         &[(0b01001, &ENTRY_HARMONIZING_15304155413238255688)],
     ],
-    range: 4..=12,
+    range: 2..=12,
 };
 
 static VARS_G_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -13462,20 +14544,28 @@ pub static VARS_GY_CHILDREN: dictgen::OrderedMap<
     &[(u8, &VariantsMap)],
 > = dictgen::OrderedMap {
     keys: &[
+        dictgen::InsensitiveAscii("naecologic"),
         dictgen::InsensitiveAscii("naecological"),
         dictgen::InsensitiveAscii("naecologicaler"),
         dictgen::InsensitiveAscii("naecologicalest"),
         dictgen::InsensitiveAscii("naecologicals"),
+        dictgen::InsensitiveAscii("naecologicer"),
+        dictgen::InsensitiveAscii("naecologicest"),
+        dictgen::InsensitiveAscii("naecologics"),
         dictgen::InsensitiveAscii("naecologies"),
         dictgen::InsensitiveAscii("naecologist"),
         dictgen::InsensitiveAscii("naecologists"),
         dictgen::InsensitiveAscii("naecology"),
         dictgen::InsensitiveAscii("naecomastia"),
         dictgen::InsensitiveAscii("naecomastias"),
+        dictgen::InsensitiveAscii("necologic"),
         dictgen::InsensitiveAscii("necological"),
         dictgen::InsensitiveAscii("necologicaler"),
         dictgen::InsensitiveAscii("necologicalest"),
         dictgen::InsensitiveAscii("necologicals"),
+        dictgen::InsensitiveAscii("necologicer"),
+        dictgen::InsensitiveAscii("necologicest"),
+        dictgen::InsensitiveAscii("necologics"),
         dictgen::InsensitiveAscii("necologies"),
         dictgen::InsensitiveAscii("necologist"),
         dictgen::InsensitiveAscii("necologists"),
@@ -13484,20 +14574,28 @@ pub static VARS_GY_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("necomastias"),
     ],
     values: &[
+        &[(0b11010, &ENTRY_GYNECOLOGIC_10610170504252042060)],
         &[(0b10010, &ENTRY_GYNECOLOGICAL_10068656459548202370)],
         &[(0b10010, &ENTRY_GYNECOLOGICALER_5828237580949279739)],
         &[(0b10010, &ENTRY_GYNECOLOGICALEST_11608781569016296041)],
         &[(0b10010, &ENTRY_GYNECOLOGICALS_16704040688018194960)],
+        &[(0b11010, &ENTRY_GYNECOLOGICER_12168946939743180099)],
+        &[(0b11010, &ENTRY_GYNECOLOGICEST_18236154890722287831)],
+        &[(0b11010, &ENTRY_GYNECOLOGICS_13595002505435197512)],
         &[(0b11010, &ENTRY_GYNECOLOGIES_7633791099195262658)],
         &[(0b10010, &ENTRY_GYNECOLOGIST_2204758927405939841)],
         &[(0b10010, &ENTRY_GYNECOLOGISTS_8430092894671465244)],
         &[(0b11010, &ENTRY_GYNECOLOGY_6636046866210569760)],
         &[(0b11010, &ENTRY_GYNECOMASTIA_14330546154000297664)],
         &[(0b11010, &ENTRY_GYNECOMASTIAS_4871542087429003006)],
+        &[(0b10001, &ENTRY_GYNECOLOGIC_10610170504252042060)],
         &[(0b11001, &ENTRY_GYNECOLOGICAL_10068656459548202370)],
         &[(0b11001, &ENTRY_GYNECOLOGICALER_5828237580949279739)],
         &[(0b11001, &ENTRY_GYNECOLOGICALEST_11608781569016296041)],
         &[(0b11001, &ENTRY_GYNECOLOGICALS_16704040688018194960)],
+        &[(0b10001, &ENTRY_GYNECOLOGICER_12168946939743180099)],
+        &[(0b10001, &ENTRY_GYNECOLOGICEST_18236154890722287831)],
+        &[(0b10001, &ENTRY_GYNECOLOGICS_13595002505435197512)],
         &[(0b11001, &ENTRY_GYNECOLOGIES_7633791099195262658)],
         &[(0b11001, &ENTRY_GYNECOLOGIST_2204758927405939841)],
         &[(0b11001, &ENTRY_GYNECOLOGISTS_8430092894671465244)],
@@ -13654,6 +14752,20 @@ pub static VARS_GO_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("norrhoeas"),
         dictgen::InsensitiveAscii("odby"),
         dictgen::InsensitiveAscii("odbys"),
+        dictgen::InsensitiveAscii("rmandise"),
+        dictgen::InsensitiveAscii("rmandised"),
+        dictgen::InsensitiveAscii("rmandiser"),
+        dictgen::InsensitiveAscii("rmandisers"),
+        dictgen::InsensitiveAscii("rmandises"),
+        dictgen::InsensitiveAscii("rmandising"),
+        dictgen::InsensitiveAscii("rmandisings"),
+        dictgen::InsensitiveAscii("rmandize"),
+        dictgen::InsensitiveAscii("rmandized"),
+        dictgen::InsensitiveAscii("rmandizer"),
+        dictgen::InsensitiveAscii("rmandizers"),
+        dictgen::InsensitiveAscii("rmandizes"),
+        dictgen::InsensitiveAscii("rmandizing"),
+        dictgen::InsensitiveAscii("rmandizings"),
     ],
     values: &[
         &[(0b00001, &ENTRY_GOITER_14429026844787476944)],
@@ -13672,6 +14784,20 @@ pub static VARS_GO_CHILDREN: dictgen::OrderedMap<
         &[(0b10010, &ENTRY_GONORRHEAS_3200457042710401964)],
         &[(0b00001, &ENTRY_GOODBYE_955015322523257602)],
         &[(0b00001, &ENTRY_GOODBYES_4328442898272974601)],
+        &[(0b10010, &ENTRY_GORMANDIZE_4048474911133469516)],
+        &[(0b10010, &ENTRY_GORMANDIZED_18123314320901330563)],
+        &[(0b10010, &ENTRY_GORMANDIZER_7967324301588641636)],
+        &[(0b10010, &ENTRY_GORMANDIZERS_9718907960263867951)],
+        &[(0b10010, &ENTRY_GORMANDIZES_2367633408225245450)],
+        &[(0b10010, &ENTRY_GORMANDIZING_3190158527790286976)],
+        &[(0b10010, &ENTRY_GORMANDIZINGS_10351566511774807493)],
+        &[(0b01001, &ENTRY_GORMANDIZE_4048474911133469516)],
+        &[(0b01001, &ENTRY_GORMANDIZED_18123314320901330563)],
+        &[(0b01001, &ENTRY_GORMANDIZER_7967324301588641636)],
+        &[(0b01001, &ENTRY_GORMANDIZERS_9718907960263867951)],
+        &[(0b01001, &ENTRY_GORMANDIZES_2367633408225245450)],
+        &[(0b01001, &ENTRY_GORMANDIZING_3190158527790286976)],
+        &[(0b01001, &ENTRY_GORMANDIZINGS_10351566511774807493)],
     ],
     range: 4..=12,
 };
@@ -13778,12 +14904,20 @@ pub static VARS_GI_CHILDREN: dictgen::OrderedMap<
     keys: &[
         dictgen::InsensitiveAscii("gagramme"),
         dictgen::InsensitiveAscii("gagrammes"),
+        dictgen::InsensitiveAscii("gameter"),
+        dictgen::InsensitiveAscii("gameters"),
+        dictgen::InsensitiveAscii("gametre"),
+        dictgen::InsensitiveAscii("gametres"),
     ],
     values: &[
         &[(0b10010, &ENTRY_GIGAGRAM_7417691256052791905)],
         &[(0b10010, &ENTRY_GIGAGRAMS_13735334786282432453)],
+        &[(0b01001, &ENTRY_GIGAMETER_16808372513218698068)],
+        &[(0b01001, &ENTRY_GIGAMETERS_17403496110313778840)],
+        &[(0b11010, &ENTRY_GIGAMETER_16808372513218698068)],
+        &[(0b11010, &ENTRY_GIGAMETERS_17403496110313778840)],
     ],
-    range: 8..=9,
+    range: 7..=9,
 };
 
 static VARS_GH_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -14136,12 +15270,16 @@ pub static VARS_FR_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("aternisations"),
         dictgen::InsensitiveAscii("aternise"),
         dictgen::InsensitiveAscii("aternised"),
+        dictgen::InsensitiveAscii("aterniser"),
+        dictgen::InsensitiveAscii("aternisers"),
         dictgen::InsensitiveAscii("aternises"),
         dictgen::InsensitiveAscii("aternising"),
         dictgen::InsensitiveAscii("aternization"),
         dictgen::InsensitiveAscii("aternizations"),
         dictgen::InsensitiveAscii("aternize"),
         dictgen::InsensitiveAscii("aternized"),
+        dictgen::InsensitiveAscii("aternizer"),
+        dictgen::InsensitiveAscii("aternizers"),
         dictgen::InsensitiveAscii("aternizes"),
         dictgen::InsensitiveAscii("aternizing"),
     ],
@@ -14150,12 +15288,16 @@ pub static VARS_FR_CHILDREN: dictgen::OrderedMap<
         &[(0b10010, &ENTRY_FRATERNIZATIONS_2264901292350066915)],
         &[(0b10010, &ENTRY_FRATERNIZE_6114828862653151704)],
         &[(0b10010, &ENTRY_FRATERNIZED_40843362060401503)],
+        &[(0b10010, &ENTRY_FRATERNIZER_8545635095936020045)],
+        &[(0b10010, &ENTRY_FRATERNIZERS_17211381996632496983)],
         &[(0b10010, &ENTRY_FRATERNIZES_11999482520269062840)],
         &[(0b10010, &ENTRY_FRATERNIZING_17486557641907645835)],
         &[(0b01001, &ENTRY_FRATERNIZATION_17491532297861507226)],
         &[(0b01001, &ENTRY_FRATERNIZATIONS_2264901292350066915)],
         &[(0b01001, &ENTRY_FRATERNIZE_6114828862653151704)],
         &[(0b01001, &ENTRY_FRATERNIZED_40843362060401503)],
+        &[(0b01001, &ENTRY_FRATERNIZER_8545635095936020045)],
+        &[(0b01001, &ENTRY_FRATERNIZERS_17211381996632496983)],
         &[(0b01001, &ENTRY_FRATERNIZES_11999482520269062840)],
         &[(0b01001, &ENTRY_FRATERNIZING_17486557641907645835)],
     ],
@@ -14647,16 +15789,36 @@ static VARS_FA_CHILDREN: [Option<&dictgen::TrieNode<&[(u8, &VariantsMap)]>>; 26]
     None,
     None,
     None,
-    None,
+    Some(&VARS_FAR_NODE),
     None,
     None,
     None,
     Some(&VARS_FAV_NODE),
     None,
     None,
-    None,
+    Some(&VARS_FAY_NODE),
     None,
 ];
+
+static VARS_FAY_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_FAY_CHILDREN),
+    value: None,
+};
+
+pub static VARS_FAY_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("er"),
+        dictgen::InsensitiveAscii("re"),
+    ],
+    values: &[
+        &[(0b00001, &ENTRY_FAYER_17774491643443055310)],
+        &[(0b11010, &ENTRY_FAYER_17774491643443055310)],
+    ],
+    range: 2..=2,
+};
 
 static VARS_FAV_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
     children: dictgen::TrieChild::Flat(&VARS_FAV_CHILDREN),
@@ -14756,6 +15918,38 @@ pub static VARS_FAV_CHILDREN: dictgen::OrderedMap<
         &[(0b11010, &ENTRY_FAVORS_3051235537214510517)],
     ],
     range: 2..=13,
+};
+
+static VARS_FAR_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_FAR_CHILDREN),
+    value: None,
+};
+
+pub static VARS_FAR_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("adise"),
+        dictgen::InsensitiveAscii("adised"),
+        dictgen::InsensitiveAscii("adises"),
+        dictgen::InsensitiveAscii("adising"),
+        dictgen::InsensitiveAscii("adize"),
+        dictgen::InsensitiveAscii("adized"),
+        dictgen::InsensitiveAscii("adizes"),
+        dictgen::InsensitiveAscii("adizing"),
+    ],
+    values: &[
+        &[(0b10010, &ENTRY_FARADIZE_12209808126934904312)],
+        &[(0b10010, &ENTRY_FARADIZED_8966502857650295265)],
+        &[(0b10010, &ENTRY_FARADIZES_15338843475283209863)],
+        &[(0b10010, &ENTRY_FARADIZING_4001083035652834283)],
+        &[(0b01001, &ENTRY_FARADIZE_12209808126934904312)],
+        &[(0b01001, &ENTRY_FARADIZED_8966502857650295265)],
+        &[(0b01001, &ENTRY_FARADIZES_15338843475283209863)],
+        &[(0b01001, &ENTRY_FARADIZING_4001083035652834283)],
+    ],
+    range: 5..=7,
 };
 
 static VARS_FAN_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -15140,10 +16334,14 @@ pub static VARS_EU_CHILDREN: dictgen::OrderedMap<
     keys: &[
         dictgen::InsensitiveAscii("logise"),
         dictgen::InsensitiveAscii("logised"),
+        dictgen::InsensitiveAscii("logiser"),
+        dictgen::InsensitiveAscii("logisers"),
         dictgen::InsensitiveAscii("logises"),
         dictgen::InsensitiveAscii("logising"),
         dictgen::InsensitiveAscii("logize"),
         dictgen::InsensitiveAscii("logized"),
+        dictgen::InsensitiveAscii("logizer"),
+        dictgen::InsensitiveAscii("logizers"),
         dictgen::InsensitiveAscii("logizes"),
         dictgen::InsensitiveAscii("logizing"),
         dictgen::InsensitiveAscii("phemise"),
@@ -15170,10 +16368,14 @@ pub static VARS_EU_CHILDREN: dictgen::OrderedMap<
     values: &[
         &[(0b10010, &ENTRY_EULOGIZE_5057583596298469791)],
         &[(0b10010, &ENTRY_EULOGIZED_8728323980549981685)],
+        &[(0b10010, &ENTRY_EULOGIZER_10010536596440365165)],
+        &[(0b10010, &ENTRY_EULOGIZERS_10246860860507041023)],
         &[(0b10010, &ENTRY_EULOGIZES_3835732440821657383)],
         &[(0b10010, &ENTRY_EULOGIZING_13191497739725600277)],
         &[(0b01001, &ENTRY_EULOGIZE_5057583596298469791)],
         &[(0b01001, &ENTRY_EULOGIZED_8728323980549981685)],
+        &[(0b01001, &ENTRY_EULOGIZER_10010536596440365165)],
+        &[(0b01001, &ENTRY_EULOGIZERS_10246860860507041023)],
         &[(0b01001, &ENTRY_EULOGIZES_3835732440821657383)],
         &[(0b01001, &ENTRY_EULOGIZING_13191497739725600277)],
         &[(0b10010, &ENTRY_EUPHEMIZE_6354436200580711971)],
@@ -15447,76 +16649,267 @@ pub static VARS_EP_CHILDREN: dictgen::OrderedMap<
 };
 
 static VARS_EN_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
-    children: dictgen::TrieChild::Flat(&VARS_EN_CHILDREN),
+    children: dictgen::TrieChild::Nested(&VARS_EN_CHILDREN),
     value: None,
 };
 
-pub static VARS_EN_CHILDREN: dictgen::OrderedMap<
+static VARS_EN_CHILDREN: [Option<&dictgen::TrieNode<&[(u8, &VariantsMap)]>>; 26] = [
+    Some(&VARS_ENA_NODE),
+    None,
+    None,
+    Some(&VARS_END_NODE),
+    Some(&VARS_ENE_NODE),
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    Some(&VARS_ENO_NODE),
+    None,
+    Some(&VARS_ENQ_NODE),
+    Some(&VARS_ENR_NODE),
+    None,
+    Some(&VARS_ENT_NODE),
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+];
+
+static VARS_ENT_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_ENT_CHILDREN),
+    value: None,
+};
+
+pub static VARS_ENT_CHILDREN: dictgen::OrderedMap<
     dictgen::InsensitiveAscii<'static>,
     &[(u8, &VariantsMap)],
 > = dictgen::OrderedMap {
     keys: &[
-        dictgen::InsensitiveAscii("ameled"),
-        dictgen::InsensitiveAscii("ameler"),
-        dictgen::InsensitiveAscii("amelers"),
-        dictgen::InsensitiveAscii("ameling"),
-        dictgen::InsensitiveAscii("amelings"),
-        dictgen::InsensitiveAscii("amelled"),
-        dictgen::InsensitiveAscii("ameller"),
-        dictgen::InsensitiveAscii("amellers"),
-        dictgen::InsensitiveAscii("amelling"),
-        dictgen::InsensitiveAscii("amellings"),
-        dictgen::InsensitiveAscii("amor"),
-        dictgen::InsensitiveAscii("amored"),
-        dictgen::InsensitiveAscii("amoreds"),
-        dictgen::InsensitiveAscii("amoring"),
-        dictgen::InsensitiveAscii("amors"),
-        dictgen::InsensitiveAscii("amour"),
-        dictgen::InsensitiveAscii("amoured"),
-        dictgen::InsensitiveAscii("amoureds"),
-        dictgen::InsensitiveAscii("amouring"),
-        dictgen::InsensitiveAscii("amours"),
-        dictgen::InsensitiveAscii("deavor"),
-        dictgen::InsensitiveAscii("deavored"),
-        dictgen::InsensitiveAscii("deavoring"),
-        dictgen::InsensitiveAscii("deavors"),
-        dictgen::InsensitiveAscii("deavour"),
-        dictgen::InsensitiveAscii("deavoured"),
-        dictgen::InsensitiveAscii("deavouring"),
-        dictgen::InsensitiveAscii("deavours"),
-        dictgen::InsensitiveAscii("ergise"),
-        dictgen::InsensitiveAscii("ergised"),
-        dictgen::InsensitiveAscii("ergises"),
-        dictgen::InsensitiveAscii("ergising"),
-        dictgen::InsensitiveAscii("ergize"),
-        dictgen::InsensitiveAscii("ergized"),
-        dictgen::InsensitiveAscii("ergizes"),
-        dictgen::InsensitiveAscii("ergizing"),
-        dictgen::InsensitiveAscii("ological"),
-        dictgen::InsensitiveAscii("ologist"),
-        dictgen::InsensitiveAscii("ologists"),
-        dictgen::InsensitiveAscii("quire"),
-        dictgen::InsensitiveAscii("quired"),
-        dictgen::InsensitiveAscii("quires"),
-        dictgen::InsensitiveAscii("quiries"),
-        dictgen::InsensitiveAscii("quiring"),
-        dictgen::InsensitiveAscii("quiry"),
-        dictgen::InsensitiveAscii("rol"),
-        dictgen::InsensitiveAscii("roll"),
-        dictgen::InsensitiveAscii("rollment"),
-        dictgen::InsensitiveAscii("rollments"),
-        dictgen::InsensitiveAscii("rolls"),
-        dictgen::InsensitiveAscii("rolment"),
-        dictgen::InsensitiveAscii("rolments"),
-        dictgen::InsensitiveAscii("rols"),
-        dictgen::InsensitiveAscii("thral"),
-        dictgen::InsensitiveAscii("thrall"),
-        dictgen::InsensitiveAscii("thrallment"),
-        dictgen::InsensitiveAscii("thrallments"),
-        dictgen::InsensitiveAscii("thralls"),
-        dictgen::InsensitiveAscii("thralment"),
-        dictgen::InsensitiveAscii("thralments"),
-        dictgen::InsensitiveAscii("thrals"),
+        dictgen::InsensitiveAscii("hral"),
+        dictgen::InsensitiveAscii("hrall"),
+        dictgen::InsensitiveAscii("hrallment"),
+        dictgen::InsensitiveAscii("hrallments"),
+        dictgen::InsensitiveAscii("hralls"),
+        dictgen::InsensitiveAscii("hralment"),
+        dictgen::InsensitiveAscii("hralments"),
+        dictgen::InsensitiveAscii("hrals"),
+    ],
+    values: &[
+        &[
+            (0b11010, &ENTRY_ENTHRALL_4754864491654938416),
+            (0b11010, &ENTRY_ENTHRALL_5942778214277993445),
+        ],
+        &[
+            (0b01001, &ENTRY_ENTHRALL_4754864491654938416),
+            (0b01001, &ENTRY_ENTHRALL_5942778214277993445),
+        ],
+        &[(0b01001, &ENTRY_ENTHRALLMENT_7453407253455951045)],
+        &[(0b01001, &ENTRY_ENTHRALLMENTS_3346774299329360123)],
+        &[
+            (0b01001, &ENTRY_ENTHRALLS_12657636057000965567),
+            (0b01001, &ENTRY_ENTHRALLS_4931585169072696150),
+        ],
+        &[(0b11010, &ENTRY_ENTHRALLMENT_7453407253455951045)],
+        &[(0b11010, &ENTRY_ENTHRALLMENTS_3346774299329360123)],
+        &[
+            (0b11010, &ENTRY_ENTHRALLS_12657636057000965567),
+            (0b11010, &ENTRY_ENTHRALLS_4931585169072696150),
+        ],
+    ],
+    range: 4..=10,
+};
+
+static VARS_ENR_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_ENR_CHILDREN),
+    value: None,
+};
+
+pub static VARS_ENR_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("ol"),
+        dictgen::InsensitiveAscii("oll"),
+        dictgen::InsensitiveAscii("ollment"),
+        dictgen::InsensitiveAscii("ollments"),
+        dictgen::InsensitiveAscii("olls"),
+        dictgen::InsensitiveAscii("olment"),
+        dictgen::InsensitiveAscii("olments"),
+        dictgen::InsensitiveAscii("ols"),
+    ],
+    values: &[
+        &[(0b11010, &ENTRY_ENROLL_9372041037495900233)],
+        &[(0b11001, &ENTRY_ENROLL_9372041037495900233)],
+        &[(0b11001, &ENTRY_ENROLLMENT_1944796353205798833)],
+        &[(0b11001, &ENTRY_ENROLLMENTS_6330348617051249235)],
+        &[(0b11001, &ENTRY_ENROLLS_11547415760061099613)],
+        &[(0b11010, &ENTRY_ENROLLMENT_1944796353205798833)],
+        &[(0b11010, &ENTRY_ENROLLMENTS_6330348617051249235)],
+        &[(0b11010, &ENTRY_ENROLLS_11547415760061099613)],
+    ],
+    range: 2..=8,
+};
+
+static VARS_ENQ_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_ENQ_CHILDREN),
+    value: None,
+};
+
+pub static VARS_ENQ_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("uire"),
+        dictgen::InsensitiveAscii("uired"),
+        dictgen::InsensitiveAscii("uires"),
+        dictgen::InsensitiveAscii("uiries"),
+        dictgen::InsensitiveAscii("uiring"),
+        dictgen::InsensitiveAscii("uiry"),
+    ],
+    values: &[
+        &[(0b11010, &ENTRY_INQUIRE_9931226624157807030)],
+        &[(0b11010, &ENTRY_INQUIRED_859881660768366050)],
+        &[(0b11010, &ENTRY_INQUIRES_15638770793218138085)],
+        &[(0b11010, &ENTRY_INQUIRIES_14785300041968074867)],
+        &[(0b11010, &ENTRY_INQUIRING_8930995414308740890)],
+        &[(0b11010, &ENTRY_INQUIRY_8834861104825329029)],
+    ],
+    range: 4..=6,
+};
+
+static VARS_ENO_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_ENO_CHILDREN),
+    value: None,
+};
+
+pub static VARS_ENO_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("logical"),
+        dictgen::InsensitiveAscii("logist"),
+        dictgen::InsensitiveAscii("logists"),
+    ],
+    values: &[
+        &[(0b00001, &ENTRY_ENOLOGICAL_11189078660498192658)],
+        &[(0b00001, &ENTRY_ENOLOGIST_382673391921246993)],
+        &[(0b00001, &ENTRY_ENOLOGISTS_1989647851737964355)],
+    ],
+    range: 6..=7,
+};
+
+static VARS_ENE_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_ENE_CHILDREN),
+    value: None,
+};
+
+pub static VARS_ENE_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("rgise"),
+        dictgen::InsensitiveAscii("rgised"),
+        dictgen::InsensitiveAscii("rgiser"),
+        dictgen::InsensitiveAscii("rgisers"),
+        dictgen::InsensitiveAscii("rgises"),
+        dictgen::InsensitiveAscii("rgising"),
+        dictgen::InsensitiveAscii("rgize"),
+        dictgen::InsensitiveAscii("rgized"),
+        dictgen::InsensitiveAscii("rgizer"),
+        dictgen::InsensitiveAscii("rgizers"),
+        dictgen::InsensitiveAscii("rgizes"),
+        dictgen::InsensitiveAscii("rgizing"),
+    ],
+    values: &[
+        &[(0b10010, &ENTRY_ENERGIZE_4079145480961428012)],
+        &[(0b10010, &ENTRY_ENERGIZED_8110447848594482786)],
+        &[(0b10010, &ENTRY_ENERGIZER_12727132395961026060)],
+        &[(0b10010, &ENTRY_ENERGIZERS_15921231264985096207)],
+        &[(0b10010, &ENTRY_ENERGIZES_15882306341173011479)],
+        &[(0b10010, &ENTRY_ENERGIZING_14435058947853843369)],
+        &[(0b01001, &ENTRY_ENERGIZE_4079145480961428012)],
+        &[(0b01001, &ENTRY_ENERGIZED_8110447848594482786)],
+        &[(0b01001, &ENTRY_ENERGIZER_12727132395961026060)],
+        &[(0b01001, &ENTRY_ENERGIZERS_15921231264985096207)],
+        &[(0b01001, &ENTRY_ENERGIZES_15882306341173011479)],
+        &[(0b01001, &ENTRY_ENERGIZING_14435058947853843369)],
+    ],
+    range: 5..=7,
+};
+
+static VARS_END_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_END_CHILDREN),
+    value: None,
+};
+
+pub static VARS_END_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("eavor"),
+        dictgen::InsensitiveAscii("eavored"),
+        dictgen::InsensitiveAscii("eavoring"),
+        dictgen::InsensitiveAscii("eavors"),
+        dictgen::InsensitiveAscii("eavour"),
+        dictgen::InsensitiveAscii("eavoured"),
+        dictgen::InsensitiveAscii("eavouring"),
+        dictgen::InsensitiveAscii("eavours"),
+    ],
+    values: &[
+        &[(0b11001, &ENTRY_ENDEAVOR_16478995020577429674)],
+        &[(0b11001, &ENTRY_ENDEAVORED_8875983943474804048)],
+        &[(0b11001, &ENTRY_ENDEAVORING_13456096223476863134)],
+        &[(0b11001, &ENTRY_ENDEAVORS_4206263397240885183)],
+        &[(0b11010, &ENTRY_ENDEAVOR_16478995020577429674)],
+        &[(0b11010, &ENTRY_ENDEAVORED_8875983943474804048)],
+        &[(0b11010, &ENTRY_ENDEAVORING_13456096223476863134)],
+        &[(0b11010, &ENTRY_ENDEAVORS_4206263397240885183)],
+    ],
+    range: 5..=9,
+};
+
+static VARS_ENA_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_ENA_CHILDREN),
+    value: None,
+};
+
+pub static VARS_ENA_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("meled"),
+        dictgen::InsensitiveAscii("meler"),
+        dictgen::InsensitiveAscii("melers"),
+        dictgen::InsensitiveAscii("meling"),
+        dictgen::InsensitiveAscii("melings"),
+        dictgen::InsensitiveAscii("melled"),
+        dictgen::InsensitiveAscii("meller"),
+        dictgen::InsensitiveAscii("mellers"),
+        dictgen::InsensitiveAscii("melling"),
+        dictgen::InsensitiveAscii("mellings"),
+        dictgen::InsensitiveAscii("mor"),
+        dictgen::InsensitiveAscii("mored"),
+        dictgen::InsensitiveAscii("moreds"),
+        dictgen::InsensitiveAscii("moring"),
+        dictgen::InsensitiveAscii("mors"),
+        dictgen::InsensitiveAscii("mour"),
+        dictgen::InsensitiveAscii("moured"),
+        dictgen::InsensitiveAscii("moureds"),
+        dictgen::InsensitiveAscii("mouring"),
+        dictgen::InsensitiveAscii("mours"),
     ],
     values: &[
         &[(0b01001, &ENTRY_ENAMELED_11306849032588231949)],
@@ -15539,61 +16932,8 @@ pub static VARS_EN_CHILDREN: dictgen::OrderedMap<
         &[(0b11010, &ENTRY_ENAMOREDS_1170610777553507807)],
         &[(0b11010, &ENTRY_ENAMORING_873141923636435610)],
         &[(0b11010, &ENTRY_ENAMORS_15866647987432832950)],
-        &[(0b11001, &ENTRY_ENDEAVOR_16478995020577429674)],
-        &[(0b11001, &ENTRY_ENDEAVORED_8875983943474804048)],
-        &[(0b11001, &ENTRY_ENDEAVORING_13456096223476863134)],
-        &[(0b11001, &ENTRY_ENDEAVORS_4206263397240885183)],
-        &[(0b11010, &ENTRY_ENDEAVOR_16478995020577429674)],
-        &[(0b11010, &ENTRY_ENDEAVORED_8875983943474804048)],
-        &[(0b11010, &ENTRY_ENDEAVORING_13456096223476863134)],
-        &[(0b11010, &ENTRY_ENDEAVORS_4206263397240885183)],
-        &[(0b10010, &ENTRY_ENERGIZE_4079145480961428012)],
-        &[(0b10010, &ENTRY_ENERGIZED_8110447848594482786)],
-        &[(0b10010, &ENTRY_ENERGIZES_15882306341173011479)],
-        &[(0b10010, &ENTRY_ENERGIZING_14435058947853843369)],
-        &[(0b01001, &ENTRY_ENERGIZE_4079145480961428012)],
-        &[(0b01001, &ENTRY_ENERGIZED_8110447848594482786)],
-        &[(0b01001, &ENTRY_ENERGIZES_15882306341173011479)],
-        &[(0b01001, &ENTRY_ENERGIZING_14435058947853843369)],
-        &[(0b00001, &ENTRY_ENOLOGICAL_11189078660498192658)],
-        &[(0b00001, &ENTRY_ENOLOGIST_382673391921246993)],
-        &[(0b00001, &ENTRY_ENOLOGISTS_1989647851737964355)],
-        &[(0b11010, &ENTRY_INQUIRE_9931226624157807030)],
-        &[(0b11010, &ENTRY_INQUIRED_859881660768366050)],
-        &[(0b11010, &ENTRY_INQUIRES_15638770793218138085)],
-        &[(0b11010, &ENTRY_INQUIRIES_14785300041968074867)],
-        &[(0b11010, &ENTRY_INQUIRING_8930995414308740890)],
-        &[(0b11010, &ENTRY_INQUIRY_8834861104825329029)],
-        &[(0b11010, &ENTRY_ENROLL_9372041037495900233)],
-        &[(0b11001, &ENTRY_ENROLL_9372041037495900233)],
-        &[(0b11001, &ENTRY_ENROLLMENT_1944796353205798833)],
-        &[(0b11001, &ENTRY_ENROLLMENTS_6330348617051249235)],
-        &[(0b11001, &ENTRY_ENROLLS_11547415760061099613)],
-        &[(0b11010, &ENTRY_ENROLLMENT_1944796353205798833)],
-        &[(0b11010, &ENTRY_ENROLLMENTS_6330348617051249235)],
-        &[(0b11010, &ENTRY_ENROLLS_11547415760061099613)],
-        &[
-            (0b11010, &ENTRY_ENTHRALL_4754864491654938416),
-            (0b11010, &ENTRY_ENTHRALL_5942778214277993445),
-        ],
-        &[
-            (0b01001, &ENTRY_ENTHRALL_4754864491654938416),
-            (0b01001, &ENTRY_ENTHRALL_5942778214277993445),
-        ],
-        &[(0b01001, &ENTRY_ENTHRALLMENT_7453407253455951045)],
-        &[(0b01001, &ENTRY_ENTHRALLMENTS_3346774299329360123)],
-        &[
-            (0b01001, &ENTRY_ENTHRALLS_12657636057000965567),
-            (0b01001, &ENTRY_ENTHRALLS_4931585169072696150),
-        ],
-        &[(0b11010, &ENTRY_ENTHRALLMENT_7453407253455951045)],
-        &[(0b11010, &ENTRY_ENTHRALLMENTS_3346774299329360123)],
-        &[
-            (0b11010, &ENTRY_ENTHRALLS_12657636057000965567),
-            (0b11010, &ENTRY_ENTHRALLS_4931585169072696150),
-        ],
     ],
-    range: 3..=11,
+    range: 3..=8,
 };
 
 static VARS_EM_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -15698,6 +17038,14 @@ pub static VARS_EL_CHILDREN: dictgen::OrderedMap<
     &[(u8, &VariantsMap)],
 > = dictgen::OrderedMap {
     keys: &[
+        dictgen::InsensitiveAscii("asticise"),
+        dictgen::InsensitiveAscii("asticised"),
+        dictgen::InsensitiveAscii("asticises"),
+        dictgen::InsensitiveAscii("asticising"),
+        dictgen::InsensitiveAscii("asticize"),
+        dictgen::InsensitiveAscii("asticized"),
+        dictgen::InsensitiveAscii("asticizes"),
+        dictgen::InsensitiveAscii("asticizing"),
         dictgen::InsensitiveAscii("egise"),
         dictgen::InsensitiveAscii("egised"),
         dictgen::InsensitiveAscii("egises"),
@@ -15708,6 +17056,14 @@ pub static VARS_EL_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("egizing"),
     ],
     values: &[
+        &[(0b10010, &ENTRY_ELASTICIZE_7825987963400402736)],
+        &[(0b10010, &ENTRY_ELASTICIZED_16378886949968944812)],
+        &[(0b10010, &ENTRY_ELASTICIZES_3546799323082756456)],
+        &[(0b10010, &ENTRY_ELASTICIZING_16851673773156446389)],
+        &[(0b01001, &ENTRY_ELASTICIZE_7825987963400402736)],
+        &[(0b01001, &ENTRY_ELASTICIZED_16378886949968944812)],
+        &[(0b01001, &ENTRY_ELASTICIZES_3546799323082756456)],
+        &[(0b01001, &ENTRY_ELASTICIZING_16851673773156446389)],
         &[(0b10010, &ENTRY_ELEGIZE_6148791844217028940)],
         &[(0b10010, &ENTRY_ELEGIZED_16680402250437818257)],
         &[(0b10010, &ENTRY_ELEGIZES_18250546226667841408)],
@@ -15717,7 +17073,7 @@ pub static VARS_EL_CHILDREN: dictgen::OrderedMap<
         &[(0b01001, &ENTRY_ELEGIZES_18250546226667841408)],
         &[(0b01001, &ENTRY_ELEGIZING_9684027986507103857)],
     ],
-    range: 5..=7,
+    range: 5..=10,
 };
 
 static VARS_EG_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -15804,6 +17160,7 @@ pub static VARS_EC_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("onomizers"),
         dictgen::InsensitiveAscii("onomizes"),
         dictgen::InsensitiveAscii("onomizing"),
+        dictgen::InsensitiveAscii("us"),
     ],
     values: &[
         &[(0b10010, &ENTRY_ECONOMIZE_12047501793607810301)],
@@ -15818,8 +17175,9 @@ pub static VARS_EC_CHILDREN: dictgen::OrderedMap<
         &[(0b01001, &ENTRY_ECONOMIZERS_11377293695267374301)],
         &[(0b01001, &ENTRY_ECONOMIZES_15039806622307012464)],
         &[(0b01001, &ENTRY_ECONOMIZING_9258997222217906936)],
+        &[(0b00001, &ENTRY_ECUS_6730015734116715954)],
     ],
-    range: 7..=9,
+    range: 2..=9,
 };
 
 static VARS_D_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -16066,6 +17424,10 @@ pub static VARS_DO_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("lours"),
         dictgen::InsensitiveAscii("nut"),
         dictgen::InsensitiveAscii("nuts"),
+        dictgen::InsensitiveAscii("weled"),
+        dictgen::InsensitiveAscii("weling"),
+        dictgen::InsensitiveAscii("welled"),
+        dictgen::InsensitiveAscii("welling"),
         dictgen::InsensitiveAscii("wndraft"),
         dictgen::InsensitiveAscii("wndraught"),
     ],
@@ -16084,6 +17446,10 @@ pub static VARS_DO_CHILDREN: dictgen::OrderedMap<
         &[(0b11010, &ENTRY_DOLORS_8418108938588101110)],
         &[(0b00001, &ENTRY_DOUGHNUT_18126283850351248332)],
         &[(0b00001, &ENTRY_DOUGHNUTS_10463227561131847319)],
+        &[(0b00001, &ENTRY_DOWELED_16727405833500660020)],
+        &[(0b00001, &ENTRY_DOWELING_1873186122978894197)],
+        &[(0b11010, &ENTRY_DOWELED_16727405833500660020)],
+        &[(0b11010, &ENTRY_DOWELING_1873186122978894197)],
         &[(0b01001, &ENTRY_DOWNDRAFT_672818375102871084)],
         &[(0b10010, &ENTRY_DOWNDRAFT_672818375102871084)],
     ],
@@ -17973,6 +19339,9 @@ pub static VARS_DEF_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("enceless"),
         dictgen::InsensitiveAscii("encelesser"),
         dictgen::InsensitiveAscii("encelessest"),
+        dictgen::InsensitiveAscii("encelesslier"),
+        dictgen::InsensitiveAscii("encelessliest"),
+        dictgen::InsensitiveAscii("encelessly"),
         dictgen::InsensitiveAscii("encelessness"),
         dictgen::InsensitiveAscii("encelessnesses"),
         dictgen::InsensitiveAscii("ences"),
@@ -17982,6 +19351,9 @@ pub static VARS_DEF_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("enseless"),
         dictgen::InsensitiveAscii("enselesser"),
         dictgen::InsensitiveAscii("enselessest"),
+        dictgen::InsensitiveAscii("enselesslier"),
+        dictgen::InsensitiveAscii("enselessliest"),
+        dictgen::InsensitiveAscii("enselessly"),
         dictgen::InsensitiveAscii("enselessness"),
         dictgen::InsensitiveAscii("enselessnesses"),
         dictgen::InsensitiveAscii("enses"),
@@ -17993,6 +19365,9 @@ pub static VARS_DEF_CHILDREN: dictgen::OrderedMap<
         &[(0b11010, &ENTRY_DEFENSELESS_18055933219220277884)],
         &[(0b11010, &ENTRY_DEFENSELESSER_11231098921374350935)],
         &[(0b11010, &ENTRY_DEFENSELESSEST_11877359825751139498)],
+        &[(0b11010, &ENTRY_DEFENSELESSLIER_9226167285723882730)],
+        &[(0b11010, &ENTRY_DEFENSELESSLIEST_9146397922775201714)],
+        &[(0b11010, &ENTRY_DEFENSELESSLY_11336139755398142135)],
         &[(0b11010, &ENTRY_DEFENSELESSNESS_2531659609001850832)],
         &[(0b11010, &ENTRY_DEFENSELESSNESSES_5028704575903983200)],
         &[(0b11010, &ENTRY_DEFENSES_10286318404274050577)],
@@ -18002,6 +19377,9 @@ pub static VARS_DEF_CHILDREN: dictgen::OrderedMap<
         &[(0b00001, &ENTRY_DEFENSELESS_18055933219220277884)],
         &[(0b00001, &ENTRY_DEFENSELESSER_11231098921374350935)],
         &[(0b00001, &ENTRY_DEFENSELESSEST_11877359825751139498)],
+        &[(0b00001, &ENTRY_DEFENSELESSLIER_9226167285723882730)],
+        &[(0b00001, &ENTRY_DEFENSELESSLIEST_9146397922775201714)],
+        &[(0b00001, &ENTRY_DEFENSELESSLY_11336139755398142135)],
         &[(0b00001, &ENTRY_DEFENSELESSNESS_2531659609001850832)],
         &[(0b00001, &ENTRY_DEFENSELESSNESSES_5028704575903983200)],
         &[(0b01001, &ENTRY_DEFENSES_10286318404274050577)],
@@ -18290,9 +19668,33 @@ static VARS_C_CHILDREN: [Option<&dictgen::TrieNode<&[(u8, &VariantsMap)]>>; 26] 
     None,
     None,
     None,
-    None,
+    Some(&VARS_CY_NODE),
     None,
 ];
+
+static VARS_CY_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_CY_CHILDREN),
+    value: None,
+};
+
+pub static VARS_CY_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("pher"),
+        dictgen::InsensitiveAscii("phered"),
+        dictgen::InsensitiveAscii("phering"),
+        dictgen::InsensitiveAscii("phers"),
+    ],
+    values: &[
+        &[(0b11010, &ENTRY_CIPHER_16521802570229937628)],
+        &[(0b11010, &ENTRY_CIPHERED_15203892274342132278)],
+        &[(0b11010, &ENTRY_CIPHERING_14057839138660888428)],
+        &[(0b11010, &ENTRY_CIPHERS_4808512383208465724)],
+    ],
+    range: 4..=7,
+};
 
 static VARS_CU_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
     children: dictgen::TrieChild::Flat(&VARS_CU_CHILDREN),
@@ -18572,6 +19974,8 @@ pub static VARS_CRE_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("nellates"),
         dictgen::InsensitiveAscii("nellatest"),
         dictgen::InsensitiveAscii("nellating"),
+        dictgen::InsensitiveAscii("nellation"),
+        dictgen::InsensitiveAscii("nellations"),
         dictgen::InsensitiveAscii("olisation"),
         dictgen::InsensitiveAscii("olisations"),
         dictgen::InsensitiveAscii("olise"),
@@ -18592,6 +19996,8 @@ pub static VARS_CRE_CHILDREN: dictgen::OrderedMap<
         &[(0b11010, &ENTRY_CRENELATES_10245337469566174666)],
         &[(0b11010, &ENTRY_CRENELATEST_14183406657979002478)],
         &[(0b11010, &ENTRY_CRENELATING_17583663146982717987)],
+        &[(0b11010, &ENTRY_CRENELATION_11524933049185072103)],
+        &[(0b11010, &ENTRY_CRENELATIONS_15328070542518467567)],
         &[(0b10010, &ENTRY_CREOLIZATION_18113727530889902093)],
         &[(0b10010, &ENTRY_CREOLIZATIONS_17009489055568961562)],
         &[(0b10010, &ENTRY_CREOLIZE_146003202220590288)],
@@ -18746,6 +20152,8 @@ pub static VARS_COS_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("mopolitanized"),
         dictgen::InsensitiveAscii("mopolitanizes"),
         dictgen::InsensitiveAscii("mopolitanizing"),
+        dictgen::InsensitiveAscii("tumier"),
+        dictgen::InsensitiveAscii("tumire"),
         dictgen::InsensitiveAscii("y"),
         dictgen::InsensitiveAscii("ying"),
     ],
@@ -18764,6 +20172,8 @@ pub static VARS_COS_CHILDREN: dictgen::OrderedMap<
         &[(0b01001, &ENTRY_COSMOPOLITANIZED_7733201348304626234)],
         &[(0b01001, &ENTRY_COSMOPOLITANIZES_10510882645788399153)],
         &[(0b01001, &ENTRY_COSMOPOLITANIZING_8986323684241042113)],
+        &[(0b00001, &ENTRY_COSTUMIER_9518731460874060467)],
+        &[(0b11010, &ENTRY_COSTUMIER_9518731460874060467)],
         &[(0b11010, &ENTRY_COZY_7236665209258571742)],
         &[(0b11010, &ENTRY_COZYING_15155247936314647373)],
     ],
@@ -18817,109 +20227,117 @@ pub static VARS_COO_CHILDREN: dictgen::OrderedMap<
 };
 
 static VARS_CON_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
-    children: dictgen::TrieChild::Flat(&VARS_CON_CHILDREN),
+    children: dictgen::TrieChild::Nested(&VARS_CON_CHILDREN),
     value: None,
 };
 
-pub static VARS_CON_CHILDREN: dictgen::OrderedMap<
+static VARS_CON_CHILDREN: [Option<&dictgen::TrieNode<&[(u8, &VariantsMap)]>>; 26] = [
+    None,
+    None,
+    Some(&VARS_CONC_NODE),
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    None,
+    Some(&VARS_CONN_NODE),
+    None,
+    None,
+    None,
+    None,
+    None,
+    Some(&VARS_CONT_NODE),
+    None,
+    Some(&VARS_CONV_NODE),
+    None,
+    None,
+    None,
+    None,
+];
+
+static VARS_CONV_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_CONV_CHILDREN),
+    value: None,
+};
+
+pub static VARS_CONV_CHILDREN: dictgen::OrderedMap<
     dictgen::InsensitiveAscii<'static>,
     &[(u8, &VariantsMap)],
 > = dictgen::OrderedMap {
     keys: &[
-        dictgen::InsensitiveAscii("ceptualisation"),
-        dictgen::InsensitiveAscii("ceptualisations"),
-        dictgen::InsensitiveAscii("ceptualise"),
-        dictgen::InsensitiveAscii("ceptualised"),
-        dictgen::InsensitiveAscii("ceptualises"),
-        dictgen::InsensitiveAscii("ceptualising"),
-        dictgen::InsensitiveAscii("ceptualization"),
-        dictgen::InsensitiveAscii("ceptualizations"),
-        dictgen::InsensitiveAscii("ceptualize"),
-        dictgen::InsensitiveAscii("ceptualized"),
-        dictgen::InsensitiveAscii("ceptualizes"),
-        dictgen::InsensitiveAscii("ceptualizing"),
-        dictgen::InsensitiveAscii("cretisation"),
-        dictgen::InsensitiveAscii("cretisations"),
-        dictgen::InsensitiveAscii("cretise"),
-        dictgen::InsensitiveAscii("cretised"),
-        dictgen::InsensitiveAscii("cretises"),
-        dictgen::InsensitiveAscii("cretising"),
-        dictgen::InsensitiveAscii("cretization"),
-        dictgen::InsensitiveAscii("cretizations"),
-        dictgen::InsensitiveAscii("cretize"),
-        dictgen::InsensitiveAscii("cretized"),
-        dictgen::InsensitiveAscii("cretizes"),
-        dictgen::InsensitiveAscii("cretizing"),
-        dictgen::InsensitiveAscii("necter"),
-        dictgen::InsensitiveAscii("necters"),
-        dictgen::InsensitiveAscii("nectible"),
-        dictgen::InsensitiveAscii("nexion"),
-        dictgen::InsensitiveAscii("nexions"),
-        dictgen::InsensitiveAscii("tainerisation"),
-        dictgen::InsensitiveAscii("tainerisations"),
-        dictgen::InsensitiveAscii("tainerise"),
-        dictgen::InsensitiveAscii("tainerised"),
-        dictgen::InsensitiveAscii("tainerises"),
-        dictgen::InsensitiveAscii("tainerising"),
-        dictgen::InsensitiveAscii("tainerization"),
-        dictgen::InsensitiveAscii("tainerizations"),
-        dictgen::InsensitiveAscii("tainerize"),
-        dictgen::InsensitiveAscii("tainerized"),
-        dictgen::InsensitiveAscii("tainerizes"),
-        dictgen::InsensitiveAscii("tainerizing"),
-        dictgen::InsensitiveAscii("textualisation"),
-        dictgen::InsensitiveAscii("textualisations"),
-        dictgen::InsensitiveAscii("textualise"),
-        dictgen::InsensitiveAscii("textualised"),
-        dictgen::InsensitiveAscii("textualises"),
-        dictgen::InsensitiveAscii("textualising"),
-        dictgen::InsensitiveAscii("textualization"),
-        dictgen::InsensitiveAscii("textualizations"),
-        dictgen::InsensitiveAscii("textualize"),
-        dictgen::InsensitiveAscii("textualized"),
-        dictgen::InsensitiveAscii("textualizes"),
-        dictgen::InsensitiveAscii("textualizing"),
-        dictgen::InsensitiveAscii("ventionalise"),
-        dictgen::InsensitiveAscii("ventionalised"),
-        dictgen::InsensitiveAscii("ventionalises"),
-        dictgen::InsensitiveAscii("ventionalising"),
-        dictgen::InsensitiveAscii("ventionalize"),
-        dictgen::InsensitiveAscii("ventionalized"),
-        dictgen::InsensitiveAscii("ventionalizes"),
-        dictgen::InsensitiveAscii("ventionalizing"),
-        dictgen::InsensitiveAscii("vertor"),
-        dictgen::InsensitiveAscii("vertors"),
+        dictgen::InsensitiveAscii("entionalise"),
+        dictgen::InsensitiveAscii("entionalised"),
+        dictgen::InsensitiveAscii("entionalises"),
+        dictgen::InsensitiveAscii("entionalising"),
+        dictgen::InsensitiveAscii("entionalize"),
+        dictgen::InsensitiveAscii("entionalized"),
+        dictgen::InsensitiveAscii("entionalizes"),
+        dictgen::InsensitiveAscii("entionalizing"),
+        dictgen::InsensitiveAscii("ertor"),
+        dictgen::InsensitiveAscii("ertors"),
     ],
     values: &[
-        &[(0b10010, &ENTRY_CONCEPTUALIZATION_1957977035290831317)],
-        &[(0b10010, &ENTRY_CONCEPTUALIZATIONS_1431558151182672246)],
-        &[(0b10010, &ENTRY_CONCEPTUALIZE_14569429550467897306)],
-        &[(0b10010, &ENTRY_CONCEPTUALIZED_16855689032804433939)],
-        &[(0b10010, &ENTRY_CONCEPTUALIZES_3109330931899076925)],
-        &[(0b10010, &ENTRY_CONCEPTUALIZING_3830098906802741483)],
-        &[(0b01001, &ENTRY_CONCEPTUALIZATION_1957977035290831317)],
-        &[(0b01001, &ENTRY_CONCEPTUALIZATIONS_1431558151182672246)],
-        &[(0b01001, &ENTRY_CONCEPTUALIZE_14569429550467897306)],
-        &[(0b01001, &ENTRY_CONCEPTUALIZED_16855689032804433939)],
-        &[(0b01001, &ENTRY_CONCEPTUALIZES_3109330931899076925)],
-        &[(0b01001, &ENTRY_CONCEPTUALIZING_3830098906802741483)],
-        &[(0b10010, &ENTRY_CONCRETIZATION_16748795997403623068)],
-        &[(0b10010, &ENTRY_CONCRETIZATIONS_16577819847117636011)],
-        &[(0b10010, &ENTRY_CONCRETIZE_2393131352307099452)],
-        &[(0b10010, &ENTRY_CONCRETIZED_11886059222443029705)],
-        &[(0b10010, &ENTRY_CONCRETIZES_14708644144755990132)],
-        &[(0b10010, &ENTRY_CONCRETIZING_6612279978454068181)],
-        &[(0b01001, &ENTRY_CONCRETIZATION_16748795997403623068)],
-        &[(0b01001, &ENTRY_CONCRETIZATIONS_16577819847117636011)],
-        &[(0b01001, &ENTRY_CONCRETIZE_2393131352307099452)],
-        &[(0b01001, &ENTRY_CONCRETIZED_11886059222443029705)],
-        &[(0b01001, &ENTRY_CONCRETIZES_14708644144755990132)],
-        &[(0b01001, &ENTRY_CONCRETIZING_6612279978454068181)],
-        &[(0b00001, &ENTRY_CONNECTOR_13923636240148187800)],
-        &[(0b00001, &ENTRY_CONNECTORS_2449191281557186850)],
-        &[(0b00001, &ENTRY_CONNECTABLE_7524650066461359012)],
-        &[(0b10010, &ENTRY_CONNECTION_16157944294383303345)],
-        &[(0b10010, &ENTRY_CONNECTIONS_13854358641231956725)],
+        &[(0b10010, &ENTRY_CONVENTIONALIZE_8965825227981389572)],
+        &[(0b10010, &ENTRY_CONVENTIONALIZED_2515352950983299261)],
+        &[(0b10010, &ENTRY_CONVENTIONALIZES_9956067957387320740)],
+        &[(0b10010, &ENTRY_CONVENTIONALIZING_1207910973175187527)],
+        &[(0b01001, &ENTRY_CONVENTIONALIZE_8965825227981389572)],
+        &[(0b01001, &ENTRY_CONVENTIONALIZED_2515352950983299261)],
+        &[(0b01001, &ENTRY_CONVENTIONALIZES_9956067957387320740)],
+        &[(0b01001, &ENTRY_CONVENTIONALIZING_1207910973175187527)],
+        &[
+            (0b10011, &ENTRY_CONVERTER_11042638331866408272),
+            (0b10010, &ENTRY_CONVERTER_9597145040682608749),
+        ],
+        &[
+            (0b10011, &ENTRY_CONVERTERS_18202666178479349443),
+            (0b10010, &ENTRY_CONVERTERS_2794867188871344776),
+        ],
+    ],
+    range: 5..=13,
+};
+
+static VARS_CONT_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_CONT_CHILDREN),
+    value: None,
+};
+
+pub static VARS_CONT_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("ainerisation"),
+        dictgen::InsensitiveAscii("ainerisations"),
+        dictgen::InsensitiveAscii("ainerise"),
+        dictgen::InsensitiveAscii("ainerised"),
+        dictgen::InsensitiveAscii("ainerises"),
+        dictgen::InsensitiveAscii("ainerising"),
+        dictgen::InsensitiveAscii("ainerization"),
+        dictgen::InsensitiveAscii("ainerizations"),
+        dictgen::InsensitiveAscii("ainerize"),
+        dictgen::InsensitiveAscii("ainerized"),
+        dictgen::InsensitiveAscii("ainerizes"),
+        dictgen::InsensitiveAscii("ainerizing"),
+        dictgen::InsensitiveAscii("extualisation"),
+        dictgen::InsensitiveAscii("extualisations"),
+        dictgen::InsensitiveAscii("extualise"),
+        dictgen::InsensitiveAscii("extualised"),
+        dictgen::InsensitiveAscii("extualises"),
+        dictgen::InsensitiveAscii("extualising"),
+        dictgen::InsensitiveAscii("extualization"),
+        dictgen::InsensitiveAscii("extualizations"),
+        dictgen::InsensitiveAscii("extualize"),
+        dictgen::InsensitiveAscii("extualized"),
+        dictgen::InsensitiveAscii("extualizes"),
+        dictgen::InsensitiveAscii("extualizing"),
+    ],
+    values: &[
         &[(0b10010, &ENTRY_CONTAINERIZATION_357714449239345018)],
         &[(0b10010, &ENTRY_CONTAINERIZATIONS_1825293490197224406)],
         &[(0b10010, &ENTRY_CONTAINERIZE_16524442428649009741)],
@@ -18944,24 +20362,114 @@ pub static VARS_CON_CHILDREN: dictgen::OrderedMap<
         &[(0b01001, &ENTRY_CONTEXTUALIZED_13151283679008083721)],
         &[(0b01001, &ENTRY_CONTEXTUALIZES_9989549820338407239)],
         &[(0b01001, &ENTRY_CONTEXTUALIZING_15565025679692944311)],
-        &[(0b10010, &ENTRY_CONVENTIONALIZE_8965825227981389572)],
-        &[(0b10010, &ENTRY_CONVENTIONALIZED_2515352950983299261)],
-        &[(0b10010, &ENTRY_CONVENTIONALIZES_9956067957387320740)],
-        &[(0b10010, &ENTRY_CONVENTIONALIZING_1207910973175187527)],
-        &[(0b01001, &ENTRY_CONVENTIONALIZE_8965825227981389572)],
-        &[(0b01001, &ENTRY_CONVENTIONALIZED_2515352950983299261)],
-        &[(0b01001, &ENTRY_CONVENTIONALIZES_9956067957387320740)],
-        &[(0b01001, &ENTRY_CONVENTIONALIZING_1207910973175187527)],
-        &[
-            (0b10011, &ENTRY_CONVERTER_11042638331866408272),
-            (0b10010, &ENTRY_CONVERTER_9597145040682608749),
-        ],
-        &[
-            (0b10011, &ENTRY_CONVERTERS_18202666178479349443),
-            (0b10010, &ENTRY_CONVERTERS_2794867188871344776),
-        ],
     ],
-    range: 6..=15,
+    range: 8..=14,
+};
+
+static VARS_CONN_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_CONN_CHILDREN),
+    value: None,
+};
+
+pub static VARS_CONN_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("ecter"),
+        dictgen::InsensitiveAscii("ecters"),
+        dictgen::InsensitiveAscii("ectible"),
+        dictgen::InsensitiveAscii("exion"),
+        dictgen::InsensitiveAscii("exions"),
+    ],
+    values: &[
+        &[(0b00001, &ENTRY_CONNECTOR_13923636240148187800)],
+        &[(0b00001, &ENTRY_CONNECTORS_2449191281557186850)],
+        &[(0b00001, &ENTRY_CONNECTABLE_7524650066461359012)],
+        &[(0b10010, &ENTRY_CONNECTION_16157944294383303345)],
+        &[(0b10010, &ENTRY_CONNECTIONS_13854358641231956725)],
+    ],
+    range: 5..=7,
+};
+
+static VARS_CONC_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_CONC_CHILDREN),
+    value: None,
+};
+
+pub static VARS_CONC_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("eptualisation"),
+        dictgen::InsensitiveAscii("eptualisations"),
+        dictgen::InsensitiveAscii("eptualise"),
+        dictgen::InsensitiveAscii("eptualised"),
+        dictgen::InsensitiveAscii("eptualises"),
+        dictgen::InsensitiveAscii("eptualising"),
+        dictgen::InsensitiveAscii("eptualization"),
+        dictgen::InsensitiveAscii("eptualizations"),
+        dictgen::InsensitiveAscii("eptualize"),
+        dictgen::InsensitiveAscii("eptualized"),
+        dictgen::InsensitiveAscii("eptualizes"),
+        dictgen::InsensitiveAscii("eptualizing"),
+        dictgen::InsensitiveAscii("ertise"),
+        dictgen::InsensitiveAscii("ertised"),
+        dictgen::InsensitiveAscii("ertises"),
+        dictgen::InsensitiveAscii("ertising"),
+        dictgen::InsensitiveAscii("ertize"),
+        dictgen::InsensitiveAscii("ertized"),
+        dictgen::InsensitiveAscii("ertizes"),
+        dictgen::InsensitiveAscii("ertizing"),
+        dictgen::InsensitiveAscii("retisation"),
+        dictgen::InsensitiveAscii("retisations"),
+        dictgen::InsensitiveAscii("retise"),
+        dictgen::InsensitiveAscii("retised"),
+        dictgen::InsensitiveAscii("retises"),
+        dictgen::InsensitiveAscii("retising"),
+        dictgen::InsensitiveAscii("retization"),
+        dictgen::InsensitiveAscii("retizations"),
+        dictgen::InsensitiveAscii("retize"),
+        dictgen::InsensitiveAscii("retized"),
+        dictgen::InsensitiveAscii("retizes"),
+        dictgen::InsensitiveAscii("retizing"),
+    ],
+    values: &[
+        &[(0b10010, &ENTRY_CONCEPTUALIZATION_1957977035290831317)],
+        &[(0b10010, &ENTRY_CONCEPTUALIZATIONS_1431558151182672246)],
+        &[(0b10010, &ENTRY_CONCEPTUALIZE_14569429550467897306)],
+        &[(0b10010, &ENTRY_CONCEPTUALIZED_16855689032804433939)],
+        &[(0b10010, &ENTRY_CONCEPTUALIZES_3109330931899076925)],
+        &[(0b10010, &ENTRY_CONCEPTUALIZING_3830098906802741483)],
+        &[(0b01001, &ENTRY_CONCEPTUALIZATION_1957977035290831317)],
+        &[(0b01001, &ENTRY_CONCEPTUALIZATIONS_1431558151182672246)],
+        &[(0b01001, &ENTRY_CONCEPTUALIZE_14569429550467897306)],
+        &[(0b01001, &ENTRY_CONCEPTUALIZED_16855689032804433939)],
+        &[(0b01001, &ENTRY_CONCEPTUALIZES_3109330931899076925)],
+        &[(0b01001, &ENTRY_CONCEPTUALIZING_3830098906802741483)],
+        &[(0b10010, &ENTRY_CONCERTIZE_6315390562327616511)],
+        &[(0b10010, &ENTRY_CONCERTIZED_8186570394307997010)],
+        &[(0b10010, &ENTRY_CONCERTIZES_16396741238386452819)],
+        &[(0b10010, &ENTRY_CONCERTIZING_8848777050159359780)],
+        &[(0b01001, &ENTRY_CONCERTIZE_6315390562327616511)],
+        &[(0b01001, &ENTRY_CONCERTIZED_8186570394307997010)],
+        &[(0b01001, &ENTRY_CONCERTIZES_16396741238386452819)],
+        &[(0b01001, &ENTRY_CONCERTIZING_8848777050159359780)],
+        &[(0b10010, &ENTRY_CONCRETIZATION_16748795997403623068)],
+        &[(0b10010, &ENTRY_CONCRETIZATIONS_16577819847117636011)],
+        &[(0b10010, &ENTRY_CONCRETIZE_2393131352307099452)],
+        &[(0b10010, &ENTRY_CONCRETIZED_11886059222443029705)],
+        &[(0b10010, &ENTRY_CONCRETIZES_14708644144755990132)],
+        &[(0b10010, &ENTRY_CONCRETIZING_6612279978454068181)],
+        &[(0b01001, &ENTRY_CONCRETIZATION_16748795997403623068)],
+        &[(0b01001, &ENTRY_CONCRETIZATIONS_16577819847117636011)],
+        &[(0b01001, &ENTRY_CONCRETIZE_2393131352307099452)],
+        &[(0b01001, &ENTRY_CONCRETIZED_11886059222443029705)],
+        &[(0b01001, &ENTRY_CONCRETIZES_14708644144755990132)],
+        &[(0b01001, &ENTRY_CONCRETIZING_6612279978454068181)],
+    ],
+    range: 6..=14,
 };
 
 static VARS_COM_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -19139,11 +20647,17 @@ pub static VARS_COLOU_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("rants"),
         dictgen::InsensitiveAscii("ration"),
         dictgen::InsensitiveAscii("rations"),
+        dictgen::InsensitiveAscii("rblind"),
+        dictgen::InsensitiveAscii("rblindness"),
+        dictgen::InsensitiveAscii("rblindnesses"),
         dictgen::InsensitiveAscii("red"),
         dictgen::InsensitiveAscii("reds"),
         dictgen::InsensitiveAscii("rer"),
         dictgen::InsensitiveAscii("rers"),
         dictgen::InsensitiveAscii("rest"),
+        dictgen::InsensitiveAscii("rfast"),
+        dictgen::InsensitiveAscii("rfastness"),
+        dictgen::InsensitiveAscii("rfastnesses"),
         dictgen::InsensitiveAscii("rful"),
         dictgen::InsensitiveAscii("rfuler"),
         dictgen::InsensitiveAscii("rfulest"),
@@ -19160,14 +20674,28 @@ pub static VARS_COLOU_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("rimetry"),
         dictgen::InsensitiveAscii("ring"),
         dictgen::InsensitiveAscii("rings"),
+        dictgen::InsensitiveAscii("risation"),
+        dictgen::InsensitiveAscii("risations"),
+        dictgen::InsensitiveAscii("rise"),
+        dictgen::InsensitiveAscii("rised"),
+        dictgen::InsensitiveAscii("rises"),
+        dictgen::InsensitiveAscii("rising"),
         dictgen::InsensitiveAscii("rist"),
         dictgen::InsensitiveAscii("rists"),
+        dictgen::InsensitiveAscii("rization"),
+        dictgen::InsensitiveAscii("rizations"),
+        dictgen::InsensitiveAscii("rize"),
+        dictgen::InsensitiveAscii("rized"),
+        dictgen::InsensitiveAscii("rizes"),
+        dictgen::InsensitiveAscii("rizing"),
         dictgen::InsensitiveAscii("rless"),
         dictgen::InsensitiveAscii("rlesser"),
         dictgen::InsensitiveAscii("rlessest"),
         dictgen::InsensitiveAscii("rlesslier"),
         dictgen::InsensitiveAscii("rlessliest"),
         dictgen::InsensitiveAscii("rlessly"),
+        dictgen::InsensitiveAscii("rlessness"),
+        dictgen::InsensitiveAscii("rlessnesses"),
         dictgen::InsensitiveAscii("rs"),
         dictgen::InsensitiveAscii("rway"),
         dictgen::InsensitiveAscii("rways"),
@@ -19182,11 +20710,17 @@ pub static VARS_COLOU_CHILDREN: dictgen::OrderedMap<
         &[(0b11010, &ENTRY_COLORANTS_5504580436166605292)],
         &[(0b11010, &ENTRY_COLORATION_16722034247789816535)],
         &[(0b11010, &ENTRY_COLORATIONS_10032620475490215127)],
+        &[(0b11010, &ENTRY_COLORBLIND_16694090854179664434)],
+        &[(0b11010, &ENTRY_COLORBLINDNESS_18174910962271343344)],
+        &[(0b11010, &ENTRY_COLORBLINDNESSES_14269141498431512170)],
         &[(0b11010, &ENTRY_COLORED_16993799574214757686)],
         &[(0b11010, &ENTRY_COLOREDS_3930825355719143828)],
         &[(0b11010, &ENTRY_COLORER_14593090349752845026)],
         &[(0b11010, &ENTRY_COLORERS_13681356278503403951)],
         &[(0b11010, &ENTRY_COLORREST_13441910764710538786)],
+        &[(0b11010, &ENTRY_COLORFAST_6749057993199514856)],
+        &[(0b11010, &ENTRY_COLORFASTNESS_17325104284808699862)],
+        &[(0b11010, &ENTRY_COLORFASTNESSES_10917750449768357558)],
         &[(0b11010, &ENTRY_COLORFUL_4806683583475489506)],
         &[(0b11010, &ENTRY_COLORFULER_4366882207953732907)],
         &[(0b11010, &ENTRY_COLORFULEST_15151264088558637473)],
@@ -19203,19 +20737,33 @@ pub static VARS_COLOU_CHILDREN: dictgen::OrderedMap<
         &[(0b11010, &ENTRY_COLORIMETRY_17653132236103689829)],
         &[(0b11010, &ENTRY_COLORING_1146707622868481032)],
         &[(0b11010, &ENTRY_COLORINGS_7915048393125592470)],
+        &[(0b10010, &ENTRY_COLORIZATION_14308932529511399348)],
+        &[(0b10010, &ENTRY_COLORIZATIONS_18157034030783136605)],
+        &[(0b10010, &ENTRY_COLORIZE_18354734970370761815)],
+        &[(0b10010, &ENTRY_COLORIZED_960777906946234161)],
+        &[(0b10010, &ENTRY_COLORIZES_12131917003294390385)],
+        &[(0b10010, &ENTRY_COLORIZING_2471786832873381659)],
         &[(0b11010, &ENTRY_COLORIST_17294665081422796979)],
         &[(0b11010, &ENTRY_COLORISTS_12579547357893269970)],
+        &[(0b01000, &ENTRY_COLORIZATION_14308932529511399348)],
+        &[(0b01000, &ENTRY_COLORIZATIONS_18157034030783136605)],
+        &[(0b01000, &ENTRY_COLORIZE_18354734970370761815)],
+        &[(0b01000, &ENTRY_COLORIZED_960777906946234161)],
+        &[(0b01000, &ENTRY_COLORIZES_12131917003294390385)],
+        &[(0b01000, &ENTRY_COLORIZING_2471786832873381659)],
         &[(0b11010, &ENTRY_COLORLESS_79666121160281791)],
         &[(0b11010, &ENTRY_COLORLESSER_14130375164463853792)],
         &[(0b11010, &ENTRY_COLORLESSEST_14480954022966990260)],
         &[(0b11010, &ENTRY_COLORLESSLIER_4162646048805483531)],
         &[(0b11010, &ENTRY_COLORLESSLIEST_12869681984000132288)],
         &[(0b11010, &ENTRY_COLORLESSLY_13297396459356641001)],
+        &[(0b11010, &ENTRY_COLORLESSNESS_9336682862246396379)],
+        &[(0b11010, &ENTRY_COLORLESSNESSES_6266382497440905953)],
         &[(0b11010, &ENTRY_COLORS_11482118763257927768)],
         &[(0b11010, &ENTRY_COLORWAY_17470413378276487899)],
         &[(0b11010, &ENTRY_COLORWAYS_4628145222031734139)],
     ],
-    range: 1..=10,
+    range: 1..=12,
 };
 
 static VARS_COLOR_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -19234,10 +20782,16 @@ pub static VARS_COLOR_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("ablest"),
         dictgen::InsensitiveAscii("ant"),
         dictgen::InsensitiveAscii("ants"),
+        dictgen::InsensitiveAscii("blind"),
+        dictgen::InsensitiveAscii("blindness"),
+        dictgen::InsensitiveAscii("blindnesses"),
         dictgen::InsensitiveAscii("ed"),
         dictgen::InsensitiveAscii("eds"),
         dictgen::InsensitiveAscii("er"),
         dictgen::InsensitiveAscii("ers"),
+        dictgen::InsensitiveAscii("fast"),
+        dictgen::InsensitiveAscii("fastness"),
+        dictgen::InsensitiveAscii("fastnesses"),
         dictgen::InsensitiveAscii("ful"),
         dictgen::InsensitiveAscii("fuler"),
         dictgen::InsensitiveAscii("fulest"),
@@ -19250,12 +20804,20 @@ pub static VARS_COLOR_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("ings"),
         dictgen::InsensitiveAscii("ist"),
         dictgen::InsensitiveAscii("ists"),
+        dictgen::InsensitiveAscii("ization"),
+        dictgen::InsensitiveAscii("izations"),
+        dictgen::InsensitiveAscii("ize"),
+        dictgen::InsensitiveAscii("ized"),
+        dictgen::InsensitiveAscii("izes"),
+        dictgen::InsensitiveAscii("izing"),
         dictgen::InsensitiveAscii("less"),
         dictgen::InsensitiveAscii("lesser"),
         dictgen::InsensitiveAscii("lessest"),
         dictgen::InsensitiveAscii("lesslier"),
         dictgen::InsensitiveAscii("lessliest"),
         dictgen::InsensitiveAscii("lessly"),
+        dictgen::InsensitiveAscii("lessness"),
+        dictgen::InsensitiveAscii("lessnesses"),
         dictgen::InsensitiveAscii("rest"),
         dictgen::InsensitiveAscii("s"),
         dictgen::InsensitiveAscii("way"),
@@ -19268,10 +20830,16 @@ pub static VARS_COLOR_CHILDREN: dictgen::OrderedMap<
         &[(0b11001, &ENTRY_COLORABLEST_7942972157513237380)],
         &[(0b11001, &ENTRY_COLORANT_8508078357677443619)],
         &[(0b11001, &ENTRY_COLORANTS_5504580436166605292)],
+        &[(0b11001, &ENTRY_COLORBLIND_16694090854179664434)],
+        &[(0b11001, &ENTRY_COLORBLINDNESS_18174910962271343344)],
+        &[(0b11001, &ENTRY_COLORBLINDNESSES_14269141498431512170)],
         &[(0b11001, &ENTRY_COLORED_16993799574214757686)],
         &[(0b11001, &ENTRY_COLOREDS_3930825355719143828)],
         &[(0b11001, &ENTRY_COLORER_14593090349752845026)],
         &[(0b11001, &ENTRY_COLORERS_13681356278503403951)],
+        &[(0b11001, &ENTRY_COLORFAST_6749057993199514856)],
+        &[(0b11001, &ENTRY_COLORFASTNESS_17325104284808699862)],
+        &[(0b11001, &ENTRY_COLORFASTNESSES_10917750449768357558)],
         &[(0b11001, &ENTRY_COLORFUL_4806683583475489506)],
         &[(0b11001, &ENTRY_COLORFULER_4366882207953732907)],
         &[(0b11001, &ENTRY_COLORFULEST_15151264088558637473)],
@@ -19284,18 +20852,26 @@ pub static VARS_COLOR_CHILDREN: dictgen::OrderedMap<
         &[(0b11001, &ENTRY_COLORINGS_7915048393125592470)],
         &[(0b01001, &ENTRY_COLORIST_17294665081422796979)],
         &[(0b01001, &ENTRY_COLORISTS_12579547357893269970)],
+        &[(0b00001, &ENTRY_COLORIZATION_14308932529511399348)],
+        &[(0b00001, &ENTRY_COLORIZATIONS_18157034030783136605)],
+        &[(0b00001, &ENTRY_COLORIZE_18354734970370761815)],
+        &[(0b00001, &ENTRY_COLORIZED_960777906946234161)],
+        &[(0b00001, &ENTRY_COLORIZES_12131917003294390385)],
+        &[(0b00001, &ENTRY_COLORIZING_2471786832873381659)],
         &[(0b11001, &ENTRY_COLORLESS_79666121160281791)],
         &[(0b11001, &ENTRY_COLORLESSER_14130375164463853792)],
         &[(0b11001, &ENTRY_COLORLESSEST_14480954022966990260)],
         &[(0b11001, &ENTRY_COLORLESSLIER_4162646048805483531)],
         &[(0b11001, &ENTRY_COLORLESSLIEST_12869681984000132288)],
         &[(0b11001, &ENTRY_COLORLESSLY_13297396459356641001)],
+        &[(0b11001, &ENTRY_COLORLESSNESS_9336682862246396379)],
+        &[(0b11001, &ENTRY_COLORLESSNESSES_6266382497440905953)],
         &[(0b11001, &ENTRY_COLORREST_13441910764710538786)],
         &[(0b11001, &ENTRY_COLORS_11482118763257927768)],
         &[(0b11001, &ENTRY_COLORWAY_17470413378276487899)],
         &[(0b11001, &ENTRY_COLORWAYS_4628145222031734139)],
     ],
-    range: 1..=9,
+    range: 1..=11,
 };
 
 static VARS_COLON_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -19356,6 +20932,8 @@ pub static VARS_COLL_CHILDREN: dictgen::OrderedMap<
     &[(u8, &VariantsMap)],
 > = dictgen::OrderedMap {
     keys: &[
+        dictgen::InsensitiveAscii("ateralise"),
+        dictgen::InsensitiveAscii("ateralize"),
         dictgen::InsensitiveAscii("ectable"),
         dictgen::InsensitiveAscii("ectables"),
         dictgen::InsensitiveAscii("ectivisation"),
@@ -19372,6 +20950,8 @@ pub static VARS_COLL_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("ectivizing"),
     ],
     values: &[
+        &[(0b10010, &ENTRY_COLLATERALIZE_8441122820061036167)],
+        &[(0b01001, &ENTRY_COLLATERALIZE_8441122820061036167)],
         &[(0b10011, &ENTRY_COLLECTIBLE_1730285011498072035)],
         &[(0b10011, &ENTRY_COLLECTIBLES_7358720680663200346)],
         &[(0b10010, &ENTRY_COLLECTIVIZATION_1362380877833359975)],
@@ -19565,6 +21145,14 @@ pub static VARS_CI_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("catrizing"),
         dictgen::InsensitiveAscii("garet"),
         dictgen::InsensitiveAscii("garets"),
+        dictgen::InsensitiveAscii("rcularise"),
+        dictgen::InsensitiveAscii("rcularised"),
+        dictgen::InsensitiveAscii("rcularises"),
+        dictgen::InsensitiveAscii("rcularising"),
+        dictgen::InsensitiveAscii("rcularize"),
+        dictgen::InsensitiveAscii("rcularized"),
+        dictgen::InsensitiveAscii("rcularizes"),
+        dictgen::InsensitiveAscii("rcularizing"),
         dictgen::InsensitiveAscii("vilisation"),
         dictgen::InsensitiveAscii("vilisations"),
         dictgen::InsensitiveAscii("vilise"),
@@ -19598,6 +21186,14 @@ pub static VARS_CI_CHILDREN: dictgen::OrderedMap<
         &[(0b01001, &ENTRY_CICATRIZING_2146572731064124559)],
         &[(0b00001, &ENTRY_CIGARETTE_5420991040189256779)],
         &[(0b00001, &ENTRY_CIGARETTES_16419249441518698267)],
+        &[(0b10010, &ENTRY_CIRCULARIZE_17976452635575197775)],
+        &[(0b10010, &ENTRY_CIRCULARIZED_10196681630788896392)],
+        &[(0b10010, &ENTRY_CIRCULARIZES_2687194339579068787)],
+        &[(0b10010, &ENTRY_CIRCULARIZING_5021096955296996517)],
+        &[(0b01001, &ENTRY_CIRCULARIZE_17976452635575197775)],
+        &[(0b01001, &ENTRY_CIRCULARIZED_10196681630788896392)],
+        &[(0b01001, &ENTRY_CIRCULARIZES_2687194339579068787)],
+        &[(0b01001, &ENTRY_CIRCULARIZING_5021096955296996517)],
         &[(0b10010, &ENTRY_CIVILIZATION_15411020791056209676)],
         &[(0b10010, &ENTRY_CIVILIZATIONS_8013365541301592457)],
         &[(0b10010, &ENTRY_CIVILIZE_16590332670644302211)],
@@ -19794,10 +21390,14 @@ pub static VARS_CHA_CHILDREN: dictgen::OrderedMap<
     keys: &[
         dictgen::InsensitiveAscii("nneled"),
         dictgen::InsensitiveAscii("nneling"),
+        dictgen::InsensitiveAscii("nnelisation"),
+        dictgen::InsensitiveAscii("nnelisations"),
         dictgen::InsensitiveAscii("nnelise"),
         dictgen::InsensitiveAscii("nnelised"),
         dictgen::InsensitiveAscii("nnelises"),
         dictgen::InsensitiveAscii("nnelising"),
+        dictgen::InsensitiveAscii("nnelization"),
+        dictgen::InsensitiveAscii("nnelizations"),
         dictgen::InsensitiveAscii("nnelize"),
         dictgen::InsensitiveAscii("nnelized"),
         dictgen::InsensitiveAscii("nnelizes"),
@@ -19820,10 +21420,14 @@ pub static VARS_CHA_CHILDREN: dictgen::OrderedMap<
     values: &[
         &[(0b00001, &ENTRY_CHANNELED_3884192849125819469)],
         &[(0b00001, &ENTRY_CHANNELING_4768505129233237962)],
+        &[(0b10010, &ENTRY_CHANNELIZATION_7847892923196708836)],
+        &[(0b10010, &ENTRY_CHANNELIZATIONS_2195360393747957501)],
         &[(0b10010, &ENTRY_CHANNELIZE_9103946204000221039)],
         &[(0b10010, &ENTRY_CHANNELIZED_5449663681030349216)],
         &[(0b10010, &ENTRY_CHANNELIZES_8130546736139303129)],
         &[(0b10010, &ENTRY_CHANNELIZING_6754708663381850003)],
+        &[(0b01001, &ENTRY_CHANNELIZATION_7847892923196708836)],
+        &[(0b01001, &ENTRY_CHANNELIZATIONS_2195360393747957501)],
         &[(0b01001, &ENTRY_CHANNELIZE_9103946204000221039)],
         &[(0b01001, &ENTRY_CHANNELIZED_5449663681030349216)],
         &[(0b01001, &ENTRY_CHANNELIZES_8130546736139303129)],
@@ -19883,12 +21487,16 @@ pub static VARS_CE_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("ntralisations"),
         dictgen::InsensitiveAscii("ntralise"),
         dictgen::InsensitiveAscii("ntralised"),
+        dictgen::InsensitiveAscii("ntraliser"),
+        dictgen::InsensitiveAscii("ntralisers"),
         dictgen::InsensitiveAscii("ntralises"),
         dictgen::InsensitiveAscii("ntralising"),
         dictgen::InsensitiveAscii("ntralization"),
         dictgen::InsensitiveAscii("ntralizations"),
         dictgen::InsensitiveAscii("ntralize"),
         dictgen::InsensitiveAscii("ntralized"),
+        dictgen::InsensitiveAscii("ntralizer"),
+        dictgen::InsensitiveAscii("ntralizers"),
         dictgen::InsensitiveAscii("ntralizes"),
         dictgen::InsensitiveAscii("ntralizing"),
         dictgen::InsensitiveAscii("ntre"),
@@ -19934,12 +21542,16 @@ pub static VARS_CE_CHILDREN: dictgen::OrderedMap<
         &[(0b10010, &ENTRY_CENTRALIZATIONS_14077284492075609276)],
         &[(0b10010, &ENTRY_CENTRALIZE_3598052449531879733)],
         &[(0b10010, &ENTRY_CENTRALIZED_11571044202801829690)],
+        &[(0b10010, &ENTRY_CENTRALIZER_6120657287536400694)],
+        &[(0b10010, &ENTRY_CENTRALIZERS_17147959706080239831)],
         &[(0b10010, &ENTRY_CENTRALIZES_13364036337997133322)],
         &[(0b10010, &ENTRY_CENTRALIZING_16563092158705447235)],
         &[(0b01001, &ENTRY_CENTRALIZATION_14489606925183485682)],
         &[(0b01001, &ENTRY_CENTRALIZATIONS_14077284492075609276)],
         &[(0b01001, &ENTRY_CENTRALIZE_3598052449531879733)],
         &[(0b01001, &ENTRY_CENTRALIZED_11571044202801829690)],
+        &[(0b01001, &ENTRY_CENTRALIZER_6120657287536400694)],
+        &[(0b01001, &ENTRY_CENTRALIZERS_17147959706080239831)],
         &[(0b01001, &ENTRY_CENTRALIZES_13364036337997133322)],
         &[(0b01001, &ENTRY_CENTRALIZING_16563092158705447235)],
         &[(0b11010, &ENTRY_CENTER_2062827205925125611)],
@@ -20230,6 +21842,14 @@ pub static VARS_CAR_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("bonized"),
         dictgen::InsensitiveAscii("bonizes"),
         dictgen::InsensitiveAscii("bonizing"),
+        dictgen::InsensitiveAscii("buretor"),
+        dictgen::InsensitiveAscii("buretors"),
+        dictgen::InsensitiveAscii("buretter"),
+        dictgen::InsensitiveAscii("buretters"),
+        dictgen::InsensitiveAscii("burettor"),
+        dictgen::InsensitiveAscii("burettors"),
+        dictgen::InsensitiveAscii("diae"),
+        dictgen::InsensitiveAscii("die"),
         dictgen::InsensitiveAscii("oled"),
         dictgen::InsensitiveAscii("oler"),
         dictgen::InsensitiveAscii("olers"),
@@ -20272,6 +21892,14 @@ pub static VARS_CAR_CHILDREN: dictgen::OrderedMap<
         &[(0b01001, &ENTRY_CARBONIZED_14007117269969730084)],
         &[(0b01001, &ENTRY_CARBONIZES_4601016301417314989)],
         &[(0b01001, &ENTRY_CARBONIZING_9584599099267202250)],
+        &[(0b00001, &ENTRY_CARBURETOR_796458217902184728)],
+        &[(0b00001, &ENTRY_CARBURETORS_17976622243676266477)],
+        &[(0b11010, &ENTRY_CARBURETOR_796458217902184728)],
+        &[(0b11010, &ENTRY_CARBURETORS_17976622243676266477)],
+        &[(0b11010, &ENTRY_CARBURETOR_796458217902184728)],
+        &[(0b11010, &ENTRY_CARBURETORS_17976622243676266477)],
+        &[(0b11010, &ENTRY_CARDIE_5254053559491595290)],
+        &[(0b00001, &ENTRY_CARDIE_5254053559491595290)],
         &[(0b00001, &ENTRY_CAROLED_4418735863611872467)],
         &[(0b00001, &ENTRY_CAROLER_4713116399310207395)],
         &[(0b00001, &ENTRY_CAROLERS_5398425405494964276)],
@@ -20289,7 +21917,7 @@ pub static VARS_CAR_CHILDREN: dictgen::OrderedMap<
         &[(0b01001, &ENTRY_CARTELIZES_7591657395331891195)],
         &[(0b01001, &ENTRY_CARTELIZING_11143164166226551666)],
     ],
-    range: 4..=12,
+    range: 3..=12,
 };
 
 static VARS_CAP_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -20494,6 +22122,8 @@ pub static VARS_CAL_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("ibers"),
         dictgen::InsensitiveAscii("ibre"),
         dictgen::InsensitiveAscii("ibres"),
+        dictgen::InsensitiveAscii("isthenic"),
+        dictgen::InsensitiveAscii("isthenics"),
         dictgen::InsensitiveAscii("k"),
         dictgen::InsensitiveAscii("ked"),
         dictgen::InsensitiveAscii("king"),
@@ -20503,6 +22133,8 @@ pub static VARS_CAL_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("lipered"),
         dictgen::InsensitiveAscii("lipering"),
         dictgen::InsensitiveAscii("lipers"),
+        dictgen::InsensitiveAscii("listhenic"),
+        dictgen::InsensitiveAscii("listhenics"),
     ],
     values: &[
         &[(0b10011, &ENTRY_CAULDRON_1773331448073014615)],
@@ -20511,6 +22143,8 @@ pub static VARS_CAL_CHILDREN: dictgen::OrderedMap<
         &[(0b00001, &ENTRY_CALIBERS_12175169505129012964)],
         &[(0b11010, &ENTRY_CALIBER_11979237421213696401)],
         &[(0b11010, &ENTRY_CALIBERS_12175169505129012964)],
+        &[(0b01001, &ENTRY_CALISTHENIC_1074720409180890750)],
+        &[(0b01001, &ENTRY_CALISTHENICS_8747499938229310952)],
         &[
             (0b00001, &ENTRY_CALK_9463720069156928103),
             (0b00001, &ENTRY_CAULK_13405348041672279283),
@@ -20535,8 +22169,10 @@ pub static VARS_CAL_CHILDREN: dictgen::OrderedMap<
         &[(0b11010, &ENTRY_CALIPERED_15148589818375924712)],
         &[(0b11010, &ENTRY_CALIPERING_13878626335317126988)],
         &[(0b11010, &ENTRY_CALIPERS_1796103950790864970)],
+        &[(0b11010, &ENTRY_CALISTHENIC_1074720409180890750)],
+        &[(0b11010, &ENTRY_CALISTHENICS_8747499938229310952)],
     ],
-    range: 1..=8,
+    range: 1..=10,
 };
 
 static VARS_CAE_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -20625,6 +22261,16 @@ pub static VARS_BU_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("rglarized"),
         dictgen::InsensitiveAscii("rglarizes"),
         dictgen::InsensitiveAscii("rglarizing"),
+        dictgen::InsensitiveAscii("rkha"),
+        dictgen::InsensitiveAscii("rkhas"),
+        dictgen::InsensitiveAscii("rqa"),
+        dictgen::InsensitiveAscii("rqas"),
+        dictgen::InsensitiveAscii("sheled"),
+        dictgen::InsensitiveAscii("sheling"),
+        dictgen::InsensitiveAscii("shelings"),
+        dictgen::InsensitiveAscii("shelled"),
+        dictgen::InsensitiveAscii("shelling"),
+        dictgen::InsensitiveAscii("shellings"),
         dictgen::InsensitiveAscii("ssings"),
     ],
     values: &[
@@ -20648,9 +22294,19 @@ pub static VARS_BU_CHILDREN: dictgen::OrderedMap<
         &[(0b01001, &ENTRY_BURGLARIZED_5921030312710381425)],
         &[(0b01001, &ENTRY_BURGLARIZES_13866286421224924410)],
         &[(0b01001, &ENTRY_BURGLARIZING_18147959943236525815)],
+        &[(0b01010, &ENTRY_BURKA_17738439542425653268)],
+        &[(0b01010, &ENTRY_BURKAS_12070614531615578820)],
+        &[(0b11010, &ENTRY_BURKA_17738439542425653268)],
+        &[(0b11010, &ENTRY_BURKAS_12070614531615578820)],
+        &[(0b00001, &ENTRY_BUSHELED_1994274500105410677)],
+        &[(0b00001, &ENTRY_BUSHELING_1847310694202977393)],
+        &[(0b00001, &ENTRY_BUSHELINGS_2758606437123004621)],
+        &[(0b11010, &ENTRY_BUSHELED_1994274500105410677)],
+        &[(0b11010, &ENTRY_BUSHELING_1847310694202977393)],
+        &[(0b11010, &ENTRY_BUSHELINGS_2758606437123004621)],
         &[(0b10011, &ENTRY_BUSINGS_8757237867622763594)],
     ],
-    range: 6..=16,
+    range: 3..=16,
 };
 
 static VARS_BR_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -20842,16 +22498,30 @@ static VARS_BE_CHILDREN: [Option<&dictgen::TrieNode<&[(u8, &VariantsMap)]>>; 26]
     None,
     None,
     None,
-    None,
+    Some(&VARS_BER_NODE),
     None,
     None,
     None,
     Some(&VARS_BEV_NODE),
     None,
     None,
-    None,
+    Some(&VARS_BEY_NODE),
     None,
 ];
+
+static VARS_BEY_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_BEY_CHILDREN),
+    value: None,
+};
+
+pub static VARS_BEY_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[dictgen::InsensitiveAscii("er")],
+    values: &[&[(0b00001, &ENTRY_BEYER_9811279797880466647)]],
+    range: 2..=2,
+};
 
 static VARS_BEV_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
     children: dictgen::TrieChild::Flat(&VARS_BEV_CHILDREN),
@@ -20887,6 +22557,20 @@ pub static VARS_BEV_CHILDREN: dictgen::OrderedMap<
         &[(0b11010, &ENTRY_BEVELINGS_1501034049167710764)],
     ],
     range: 4..=7,
+};
+
+static VARS_BER_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_BER_CHILDREN),
+    value: None,
+};
+
+pub static VARS_BER_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[dictgen::InsensitiveAscii("ia")],
+    values: &[&[(0b00001, &ENTRY_BERIA_819349540939304958)]],
+    range: 2..=2,
 };
 
 static VARS_BEL_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -21071,7 +22755,13 @@ pub static VARS_BA_CHILDREN: dictgen::OrderedMap<
     &[(u8, &VariantsMap)],
 > = dictgen::OrderedMap {
     keys: &[
+        dictgen::InsensitiveAscii("ckpedaled"),
+        dictgen::InsensitiveAscii("ckpedaling"),
+        dictgen::InsensitiveAscii("ckpedalled"),
+        dictgen::InsensitiveAscii("ckpedalling"),
         dictgen::InsensitiveAscii("cterias"),
+        dictgen::InsensitiveAscii("eria"),
+        dictgen::InsensitiveAscii("eyer"),
         dictgen::InsensitiveAscii("lkanisation"),
         dictgen::InsensitiveAscii("lkanisations"),
         dictgen::InsensitiveAscii("lkanise"),
@@ -21129,7 +22819,13 @@ pub static VARS_BA_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("ulks"),
     ],
     values: &[
+        &[(0b00001, &ENTRY_BACKPEDALED_6298147286173253590)],
+        &[(0b00001, &ENTRY_BACKPEDALING_7980264040948743932)],
+        &[(0b11010, &ENTRY_BACKPEDALED_6298147286173253590)],
+        &[(0b11010, &ENTRY_BACKPEDALING_7980264040948743932)],
         &[(0b00001, &ENTRY_BACTERIA_16095578107548828853)],
+        &[(0b11010, &ENTRY_BERIA_819349540939304958)],
+        &[(0b11010, &ENTRY_BEYER_9811279797880466647)],
         &[(0b10010, &ENTRY_BALKANIZATION_9747896824720545908)],
         &[(0b10010, &ENTRY_BALKANIZATIONS_7005506925687374553)],
         &[(0b10010, &ENTRY_BALKANIZE_12204669760694621864)],
@@ -21767,6 +23463,10 @@ pub static VARS_APP_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("etizes"),
         dictgen::InsensitiveAscii("etizing"),
         dictgen::InsensitiveAscii("etizingly"),
+        dictgen::InsensitiveAscii("rize"),
+        dictgen::InsensitiveAscii("rized"),
+        dictgen::InsensitiveAscii("rizes"),
+        dictgen::InsensitiveAscii("rizing"),
     ],
     values: &[
         &[(0b11010, &ENTRY_APPALL_3381232000687374522)],
@@ -21791,6 +23491,10 @@ pub static VARS_APP_CHILDREN: dictgen::OrderedMap<
         &[(0b01001, &ENTRY_APPETIZES_14250778261697102866)],
         &[(0b01001, &ENTRY_APPETIZING_3391416091007273367)],
         &[(0b01001, &ENTRY_APPETIZINGLY_9913312311160671376)],
+        &[(0b01001, &ENTRY_APPRIZE_2772227233704893376)],
+        &[(0b01001, &ENTRY_APPRIZED_15906383243546321609)],
+        &[(0b01001, &ENTRY_APPRIZES_16502352422245789053)],
+        &[(0b01001, &ENTRY_APPRIZING_12688699470215267857)],
     ],
     range: 2..=9,
 };
@@ -21999,6 +23703,10 @@ pub static VARS_ANT_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("hropomorphized"),
         dictgen::InsensitiveAscii("hropomorphizes"),
         dictgen::InsensitiveAscii("hropomorphizing"),
+        dictgen::InsensitiveAscii("ilabor"),
+        dictgen::InsensitiveAscii("ilabors"),
+        dictgen::InsensitiveAscii("ilabour"),
+        dictgen::InsensitiveAscii("ilabours"),
     ],
     values: &[
         &[(0b10010, &ENTRY_ANTAGONIZE_9720477866642638466)],
@@ -22025,8 +23733,12 @@ pub static VARS_ANT_CHILDREN: dictgen::OrderedMap<
         &[(0b01001, &ENTRY_ANTHROPOMORPHIZED_8782099582013525777)],
         &[(0b01001, &ENTRY_ANTHROPOMORPHIZES_11954393995572409567)],
         &[(0b01001, &ENTRY_ANTHROPOMORPHIZING_6013696895454427306)],
+        &[(0b10001, &ENTRY_ANTILABOR_12742385227052815408)],
+        &[(0b10001, &ENTRY_ANTILABORS_10072965400683861214)],
+        &[(0b11010, &ENTRY_ANTILABOR_12742385227052815408)],
+        &[(0b11010, &ENTRY_ANTILABORS_10072965400683861214)],
     ],
-    range: 7..=15,
+    range: 6..=15,
 };
 
 static VARS_ANO_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -22186,6 +23898,7 @@ pub static VARS_ANE_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("mia"),
         dictgen::InsensitiveAscii("mias"),
         dictgen::InsensitiveAscii("mic"),
+        dictgen::InsensitiveAscii("mically"),
         dictgen::InsensitiveAscii("micer"),
         dictgen::InsensitiveAscii("micest"),
         dictgen::InsensitiveAscii("mics"),
@@ -22218,6 +23931,7 @@ pub static VARS_ANE_CHILDREN: dictgen::OrderedMap<
         &[(0b11001, &ENTRY_ANEMIA_17351338060107863650)],
         &[(0b11001, &ENTRY_ANEMIAS_9703736074959593780)],
         &[(0b11001, &ENTRY_ANEMIC_110986479873166850)],
+        &[(0b11001, &ENTRY_ANEMICALLY_1918381762384876054)],
         &[(0b11001, &ENTRY_ANEMICER_10489187624102082516)],
         &[(0b11001, &ENTRY_ANEMICEST_16912294123173826264)],
         &[(0b11001, &ENTRY_ANEMICS_16585338697348245033)],
@@ -22442,6 +24156,7 @@ pub static VARS_ANAE_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("mia"),
         dictgen::InsensitiveAscii("mias"),
         dictgen::InsensitiveAscii("mic"),
+        dictgen::InsensitiveAscii("mically"),
         dictgen::InsensitiveAscii("micer"),
         dictgen::InsensitiveAscii("micest"),
         dictgen::InsensitiveAscii("mics"),
@@ -22474,6 +24189,7 @@ pub static VARS_ANAE_CHILDREN: dictgen::OrderedMap<
         &[(0b10010, &ENTRY_ANEMIA_17351338060107863650)],
         &[(0b10010, &ENTRY_ANEMIAS_9703736074959593780)],
         &[(0b10010, &ENTRY_ANEMIC_110986479873166850)],
+        &[(0b10010, &ENTRY_ANEMICALLY_1918381762384876054)],
         &[(0b10010, &ENTRY_ANEMICER_10489187624102082516)],
         &[(0b10010, &ENTRY_ANEMICEST_16912294123173826264)],
         &[(0b10010, &ENTRY_ANEMICS_16585338697348245033)],
@@ -22536,12 +24252,20 @@ pub static VARS_AM_CHILDREN: dictgen::OrderedMap<
         dictgen::InsensitiveAscii("ericanized"),
         dictgen::InsensitiveAscii("ericanizes"),
         dictgen::InsensitiveAscii("ericanizing"),
+        dictgen::InsensitiveAscii("ortisable"),
+        dictgen::InsensitiveAscii("ortisabler"),
+        dictgen::InsensitiveAscii("ortisables"),
+        dictgen::InsensitiveAscii("ortisablest"),
         dictgen::InsensitiveAscii("ortisation"),
         dictgen::InsensitiveAscii("ortisations"),
         dictgen::InsensitiveAscii("ortise"),
         dictgen::InsensitiveAscii("ortised"),
         dictgen::InsensitiveAscii("ortises"),
         dictgen::InsensitiveAscii("ortising"),
+        dictgen::InsensitiveAscii("ortizable"),
+        dictgen::InsensitiveAscii("ortizabler"),
+        dictgen::InsensitiveAscii("ortizables"),
+        dictgen::InsensitiveAscii("ortizablest"),
         dictgen::InsensitiveAscii("ortization"),
         dictgen::InsensitiveAscii("ortizations"),
         dictgen::InsensitiveAscii("ortize"),
@@ -22575,12 +24299,20 @@ pub static VARS_AM_CHILDREN: dictgen::OrderedMap<
         &[(0b01001, &ENTRY_AMERICANIZED_17030997472393305329)],
         &[(0b01001, &ENTRY_AMERICANIZES_11703695827536694615)],
         &[(0b01001, &ENTRY_AMERICANIZING_2551380555094033314)],
+        &[(0b10010, &ENTRY_AMORTIZABLE_16351054998752239198)],
+        &[(0b10010, &ENTRY_AMORTIZABLER_18082767998983582677)],
+        &[(0b10010, &ENTRY_AMORTIZABLES_9501483392939472572)],
+        &[(0b10010, &ENTRY_AMORTIZABLEST_2213906445519340958)],
         &[(0b10010, &ENTRY_AMORTIZATION_18349471581624055412)],
         &[(0b10010, &ENTRY_AMORTIZATIONS_16886902791141844612)],
         &[(0b10010, &ENTRY_AMORTIZE_11005762606748607646)],
         &[(0b10010, &ENTRY_AMORTIZED_2614639190878550237)],
         &[(0b10010, &ENTRY_AMORTIZES_12419679215195830898)],
         &[(0b10010, &ENTRY_AMORTIZING_18247929480308315117)],
+        &[(0b01001, &ENTRY_AMORTIZABLE_16351054998752239198)],
+        &[(0b01001, &ENTRY_AMORTIZABLER_18082767998983582677)],
+        &[(0b01001, &ENTRY_AMORTIZABLES_9501483392939472572)],
+        &[(0b01001, &ENTRY_AMORTIZABLEST_2213906445519340958)],
         &[(0b01001, &ENTRY_AMORTIZATION_18349471581624055412)],
         &[(0b01001, &ENTRY_AMORTIZATIONS_16886902791141844612)],
         &[(0b01001, &ENTRY_AMORTIZE_11005762606748607646)],
@@ -22596,111 +24328,63 @@ pub static VARS_AM_CHILDREN: dictgen::OrderedMap<
 };
 
 static VARS_AL_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
-    children: dictgen::TrieChild::Flat(&VARS_AL_CHILDREN),
+    children: dictgen::TrieChild::Nested(&VARS_AL_CHILDREN),
     value: None,
 };
 
-pub static VARS_AL_CHILDREN: dictgen::OrderedMap<
+static VARS_AL_CHILDREN: [Option<&dictgen::TrieNode<&[(u8, &VariantsMap)]>>; 26] = [
+    None,
+    None,
+    Some(&VARS_ALC_NODE),
+    None,
+    None,
+    None,
+    None,
+    None,
+    Some(&VARS_ALI_NODE),
+    None,
+    Some(&VARS_ALK_NODE),
+    Some(&VARS_ALL_NODE),
+    Some(&VARS_ALM_NODE),
+    None,
+    None,
+    Some(&VARS_ALP_NODE),
+    None,
+    None,
+    None,
+    Some(&VARS_ALT_NODE),
+    Some(&VARS_ALU_NODE),
+    None,
+    None,
+    None,
+    None,
+    None,
+];
+
+static VARS_ALU_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_ALU_CHILDREN),
+    value: None,
+};
+
+pub static VARS_ALU_CHILDREN: dictgen::OrderedMap<
     dictgen::InsensitiveAscii<'static>,
     &[(u8, &VariantsMap)],
 > = dictgen::OrderedMap {
     keys: &[
-        dictgen::InsensitiveAscii("chemise"),
-        dictgen::InsensitiveAscii("chemised"),
-        dictgen::InsensitiveAscii("chemises"),
-        dictgen::InsensitiveAscii("chemising"),
-        dictgen::InsensitiveAscii("chemize"),
-        dictgen::InsensitiveAscii("chemized"),
-        dictgen::InsensitiveAscii("chemizes"),
-        dictgen::InsensitiveAscii("chemizing"),
-        dictgen::InsensitiveAscii("ine"),
-        dictgen::InsensitiveAscii("ined"),
-        dictgen::InsensitiveAscii("inement"),
-        dictgen::InsensitiveAscii("inements"),
-        dictgen::InsensitiveAscii("ines"),
-        dictgen::InsensitiveAscii("ining"),
-        dictgen::InsensitiveAscii("legorisation"),
-        dictgen::InsensitiveAscii("legorisations"),
-        dictgen::InsensitiveAscii("legorise"),
-        dictgen::InsensitiveAscii("legorised"),
-        dictgen::InsensitiveAscii("legorises"),
-        dictgen::InsensitiveAscii("legorising"),
-        dictgen::InsensitiveAscii("legorization"),
-        dictgen::InsensitiveAscii("legorizations"),
-        dictgen::InsensitiveAscii("legorize"),
-        dictgen::InsensitiveAscii("legorized"),
-        dictgen::InsensitiveAscii("legorizes"),
-        dictgen::InsensitiveAscii("legorizing"),
-        dictgen::InsensitiveAscii("manack"),
-        dictgen::InsensitiveAscii("manacks"),
-        dictgen::InsensitiveAscii("phabetisation"),
-        dictgen::InsensitiveAscii("phabetisations"),
-        dictgen::InsensitiveAscii("phabetise"),
-        dictgen::InsensitiveAscii("phabetised"),
-        dictgen::InsensitiveAscii("phabetises"),
-        dictgen::InsensitiveAscii("phabetising"),
-        dictgen::InsensitiveAscii("phabetization"),
-        dictgen::InsensitiveAscii("phabetizations"),
-        dictgen::InsensitiveAscii("phabetize"),
-        dictgen::InsensitiveAscii("phabetized"),
-        dictgen::InsensitiveAscii("phabetizes"),
-        dictgen::InsensitiveAscii("phabetizing"),
-        dictgen::InsensitiveAscii("tho"),
-        dictgen::InsensitiveAscii("uminise"),
-        dictgen::InsensitiveAscii("uminised"),
-        dictgen::InsensitiveAscii("uminises"),
-        dictgen::InsensitiveAscii("uminising"),
-        dictgen::InsensitiveAscii("uminium"),
-        dictgen::InsensitiveAscii("uminiums"),
-        dictgen::InsensitiveAscii("uminize"),
-        dictgen::InsensitiveAscii("uminized"),
-        dictgen::InsensitiveAscii("uminizes"),
-        dictgen::InsensitiveAscii("uminizing"),
-        dictgen::InsensitiveAscii("uminum"),
-        dictgen::InsensitiveAscii("uminums"),
+        dictgen::InsensitiveAscii("minise"),
+        dictgen::InsensitiveAscii("minised"),
+        dictgen::InsensitiveAscii("minises"),
+        dictgen::InsensitiveAscii("minising"),
+        dictgen::InsensitiveAscii("minium"),
+        dictgen::InsensitiveAscii("miniums"),
+        dictgen::InsensitiveAscii("minize"),
+        dictgen::InsensitiveAscii("minized"),
+        dictgen::InsensitiveAscii("minizes"),
+        dictgen::InsensitiveAscii("minizing"),
+        dictgen::InsensitiveAscii("minum"),
+        dictgen::InsensitiveAscii("minums"),
     ],
     values: &[
-        &[(0b10010, &ENTRY_ALCHEMIZE_4688225926772014989)],
-        &[(0b10010, &ENTRY_ALCHEMIZED_970509173487598237)],
-        &[(0b10010, &ENTRY_ALCHEMIZES_11682546917258585686)],
-        &[(0b10010, &ENTRY_ALCHEMIZING_6827374645777654741)],
-        &[(0b01001, &ENTRY_ALCHEMIZE_4688225926772014989)],
-        &[(0b01001, &ENTRY_ALCHEMIZED_970509173487598237)],
-        &[(0b01001, &ENTRY_ALCHEMIZES_11682546917258585686)],
-        &[(0b01001, &ENTRY_ALCHEMIZING_6827374645777654741)],
-        &[(0b00001, &ENTRY_ALIGN_4971550510086993659)],
-        &[(0b00001, &ENTRY_ALIGNED_8535548357538490917)],
-        &[(0b00001, &ENTRY_ALIGNMENT_16172862810825494574)],
-        &[(0b00001, &ENTRY_ALIGNMENTS_13271850361761755881)],
-        &[(0b00001, &ENTRY_ALIGNS_17212579295098786518)],
-        &[(0b00001, &ENTRY_ALIGNING_11906672542962792842)],
-        &[(0b10010, &ENTRY_ALLEGORIZATION_4541977880287652521)],
-        &[(0b10010, &ENTRY_ALLEGORIZATIONS_8012727316187763644)],
-        &[(0b10010, &ENTRY_ALLEGORIZE_8243818793381064842)],
-        &[(0b10010, &ENTRY_ALLEGORIZED_15639970683830457866)],
-        &[(0b10010, &ENTRY_ALLEGORIZES_264741514106655340)],
-        &[(0b10010, &ENTRY_ALLEGORIZING_6032281381406970489)],
-        &[(0b01001, &ENTRY_ALLEGORIZATION_4541977880287652521)],
-        &[(0b01001, &ENTRY_ALLEGORIZATIONS_8012727316187763644)],
-        &[(0b01001, &ENTRY_ALLEGORIZE_8243818793381064842)],
-        &[(0b01001, &ENTRY_ALLEGORIZED_15639970683830457866)],
-        &[(0b01001, &ENTRY_ALLEGORIZES_264741514106655340)],
-        &[(0b01001, &ENTRY_ALLEGORIZING_6032281381406970489)],
-        &[(0b10010, &ENTRY_ALMANAC_9022062463507112858)],
-        &[(0b10010, &ENTRY_ALMANACS_5174170691068691024)],
-        &[(0b10010, &ENTRY_ALPHABETIZATION_1968434628773617953)],
-        &[(0b10010, &ENTRY_ALPHABETIZATIONS_6211095631410316582)],
-        &[(0b10010, &ENTRY_ALPHABETIZE_17413351134035178681)],
-        &[(0b10010, &ENTRY_ALPHABETIZED_2753693013313167498)],
-        &[(0b10010, &ENTRY_ALPHABETIZES_5626725721294168785)],
-        &[(0b10010, &ENTRY_ALPHABETIZING_3131711685375790300)],
-        &[(0b01001, &ENTRY_ALPHABETIZATION_1968434628773617953)],
-        &[(0b01001, &ENTRY_ALPHABETIZATIONS_6211095631410316582)],
-        &[(0b01001, &ENTRY_ALPHABETIZE_17413351134035178681)],
-        &[(0b01001, &ENTRY_ALPHABETIZED_2753693013313167498)],
-        &[(0b01001, &ENTRY_ALPHABETIZES_5626725721294168785)],
-        &[(0b01001, &ENTRY_ALPHABETIZING_3131711685375790300)],
-        &[(0b00001, &ENTRY_ALTHOUGH_1476504865379962577)],
         &[(0b10010, &ENTRY_ALUMINIZE_9483354617585319049)],
         &[(0b10010, &ENTRY_ALUMINIZED_10511736687970899076)],
         &[(0b10010, &ENTRY_ALUMINIZES_13479682276812698370)],
@@ -22714,7 +24398,221 @@ pub static VARS_AL_CHILDREN: dictgen::OrderedMap<
         &[(0b01001, &ENTRY_ALUMINUM_14009724291836144060)],
         &[(0b01001, &ENTRY_ALUMINUMS_17635872113099894054)],
     ],
-    range: 3..=14,
+    range: 5..=8,
+};
+
+static VARS_ALT_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_ALT_CHILDREN),
+    value: None,
+};
+
+pub static VARS_ALT_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[dictgen::InsensitiveAscii("ho")],
+    values: &[&[(0b00001, &ENTRY_ALTHOUGH_1476504865379962577)]],
+    range: 2..=2,
+};
+
+static VARS_ALP_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_ALP_CHILDREN),
+    value: None,
+};
+
+pub static VARS_ALP_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("habetisation"),
+        dictgen::InsensitiveAscii("habetisations"),
+        dictgen::InsensitiveAscii("habetise"),
+        dictgen::InsensitiveAscii("habetised"),
+        dictgen::InsensitiveAscii("habetiser"),
+        dictgen::InsensitiveAscii("habetisers"),
+        dictgen::InsensitiveAscii("habetises"),
+        dictgen::InsensitiveAscii("habetising"),
+        dictgen::InsensitiveAscii("habetization"),
+        dictgen::InsensitiveAscii("habetizations"),
+        dictgen::InsensitiveAscii("habetize"),
+        dictgen::InsensitiveAscii("habetized"),
+        dictgen::InsensitiveAscii("habetizer"),
+        dictgen::InsensitiveAscii("habetizers"),
+        dictgen::InsensitiveAscii("habetizes"),
+        dictgen::InsensitiveAscii("habetizing"),
+    ],
+    values: &[
+        &[(0b10010, &ENTRY_ALPHABETIZATION_1968434628773617953)],
+        &[(0b10010, &ENTRY_ALPHABETIZATIONS_6211095631410316582)],
+        &[(0b10010, &ENTRY_ALPHABETIZE_17413351134035178681)],
+        &[(0b10010, &ENTRY_ALPHABETIZED_2753693013313167498)],
+        &[(0b10010, &ENTRY_ALPHABETIZER_2275393906060793039)],
+        &[(0b10010, &ENTRY_ALPHABETIZERS_7973238112885182445)],
+        &[(0b10010, &ENTRY_ALPHABETIZES_5626725721294168785)],
+        &[(0b10010, &ENTRY_ALPHABETIZING_3131711685375790300)],
+        &[(0b01001, &ENTRY_ALPHABETIZATION_1968434628773617953)],
+        &[(0b01001, &ENTRY_ALPHABETIZATIONS_6211095631410316582)],
+        &[(0b01001, &ENTRY_ALPHABETIZE_17413351134035178681)],
+        &[(0b01001, &ENTRY_ALPHABETIZED_2753693013313167498)],
+        &[(0b01001, &ENTRY_ALPHABETIZER_2275393906060793039)],
+        &[(0b01001, &ENTRY_ALPHABETIZERS_7973238112885182445)],
+        &[(0b01001, &ENTRY_ALPHABETIZES_5626725721294168785)],
+        &[(0b01001, &ENTRY_ALPHABETIZING_3131711685375790300)],
+    ],
+    range: 8..=13,
+};
+
+static VARS_ALM_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_ALM_CHILDREN),
+    value: None,
+};
+
+pub static VARS_ALM_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("anack"),
+        dictgen::InsensitiveAscii("anacks"),
+    ],
+    values: &[
+        &[(0b10010, &ENTRY_ALMANAC_9022062463507112858)],
+        &[(0b10010, &ENTRY_ALMANACS_5174170691068691024)],
+    ],
+    range: 5..=6,
+};
+
+static VARS_ALL_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_ALL_CHILDREN),
+    value: None,
+};
+
+pub static VARS_ALL_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("egorisation"),
+        dictgen::InsensitiveAscii("egorisations"),
+        dictgen::InsensitiveAscii("egorise"),
+        dictgen::InsensitiveAscii("egorised"),
+        dictgen::InsensitiveAscii("egorises"),
+        dictgen::InsensitiveAscii("egorising"),
+        dictgen::InsensitiveAscii("egorization"),
+        dictgen::InsensitiveAscii("egorizations"),
+        dictgen::InsensitiveAscii("egorize"),
+        dictgen::InsensitiveAscii("egorized"),
+        dictgen::InsensitiveAscii("egorizes"),
+        dictgen::InsensitiveAscii("egorizing"),
+    ],
+    values: &[
+        &[(0b10010, &ENTRY_ALLEGORIZATION_4541977880287652521)],
+        &[(0b10010, &ENTRY_ALLEGORIZATIONS_8012727316187763644)],
+        &[(0b10010, &ENTRY_ALLEGORIZE_8243818793381064842)],
+        &[(0b10010, &ENTRY_ALLEGORIZED_15639970683830457866)],
+        &[(0b10010, &ENTRY_ALLEGORIZES_264741514106655340)],
+        &[(0b10010, &ENTRY_ALLEGORIZING_6032281381406970489)],
+        &[(0b01001, &ENTRY_ALLEGORIZATION_4541977880287652521)],
+        &[(0b01001, &ENTRY_ALLEGORIZATIONS_8012727316187763644)],
+        &[(0b01001, &ENTRY_ALLEGORIZE_8243818793381064842)],
+        &[(0b01001, &ENTRY_ALLEGORIZED_15639970683830457866)],
+        &[(0b01001, &ENTRY_ALLEGORIZES_264741514106655340)],
+        &[(0b01001, &ENTRY_ALLEGORIZING_6032281381406970489)],
+    ],
+    range: 7..=12,
+};
+
+static VARS_ALK_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_ALK_CHILDREN),
+    value: None,
+};
+
+pub static VARS_ALK_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("alise"),
+        dictgen::InsensitiveAscii("alised"),
+        dictgen::InsensitiveAscii("alises"),
+        dictgen::InsensitiveAscii("alising"),
+        dictgen::InsensitiveAscii("alize"),
+        dictgen::InsensitiveAscii("alized"),
+        dictgen::InsensitiveAscii("alizes"),
+        dictgen::InsensitiveAscii("alizing"),
+    ],
+    values: &[
+        &[(0b10010, &ENTRY_ALKALIZE_3601892613281117908)],
+        &[(0b10010, &ENTRY_ALKALIZED_11259806011761795306)],
+        &[(0b10010, &ENTRY_ALKALIZES_17996521291317798431)],
+        &[(0b10010, &ENTRY_ALKALIZING_18021680471530652347)],
+        &[(0b01001, &ENTRY_ALKALIZE_3601892613281117908)],
+        &[(0b01001, &ENTRY_ALKALIZED_11259806011761795306)],
+        &[(0b01001, &ENTRY_ALKALIZES_17996521291317798431)],
+        &[(0b01001, &ENTRY_ALKALIZING_18021680471530652347)],
+    ],
+    range: 5..=7,
+};
+
+static VARS_ALI_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_ALI_CHILDREN),
+    value: None,
+};
+
+pub static VARS_ALI_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("ne"),
+        dictgen::InsensitiveAscii("ned"),
+        dictgen::InsensitiveAscii("nement"),
+        dictgen::InsensitiveAscii("nements"),
+        dictgen::InsensitiveAscii("nes"),
+        dictgen::InsensitiveAscii("ning"),
+    ],
+    values: &[
+        &[(0b00001, &ENTRY_ALIGN_4971550510086993659)],
+        &[(0b00001, &ENTRY_ALIGNED_8535548357538490917)],
+        &[(0b00001, &ENTRY_ALIGNMENT_16172862810825494574)],
+        &[(0b00001, &ENTRY_ALIGNMENTS_13271850361761755881)],
+        &[(0b00001, &ENTRY_ALIGNS_17212579295098786518)],
+        &[(0b00001, &ENTRY_ALIGNING_11906672542962792842)],
+    ],
+    range: 2..=7,
+};
+
+static VARS_ALC_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
+    children: dictgen::TrieChild::Flat(&VARS_ALC_CHILDREN),
+    value: None,
+};
+
+pub static VARS_ALC_CHILDREN: dictgen::OrderedMap<
+    dictgen::InsensitiveAscii<'static>,
+    &[(u8, &VariantsMap)],
+> = dictgen::OrderedMap {
+    keys: &[
+        dictgen::InsensitiveAscii("hemise"),
+        dictgen::InsensitiveAscii("hemised"),
+        dictgen::InsensitiveAscii("hemises"),
+        dictgen::InsensitiveAscii("hemising"),
+        dictgen::InsensitiveAscii("hemize"),
+        dictgen::InsensitiveAscii("hemized"),
+        dictgen::InsensitiveAscii("hemizes"),
+        dictgen::InsensitiveAscii("hemizing"),
+    ],
+    values: &[
+        &[(0b10010, &ENTRY_ALCHEMIZE_4688225926772014989)],
+        &[(0b10010, &ENTRY_ALCHEMIZED_970509173487598237)],
+        &[(0b10010, &ENTRY_ALCHEMIZES_11682546917258585686)],
+        &[(0b10010, &ENTRY_ALCHEMIZING_6827374645777654741)],
+        &[(0b01001, &ENTRY_ALCHEMIZE_4688225926772014989)],
+        &[(0b01001, &ENTRY_ALCHEMIZED_970509173487598237)],
+        &[(0b01001, &ENTRY_ALCHEMIZES_11682546917258585686)],
+        &[(0b01001, &ENTRY_ALCHEMIZING_6827374645777654741)],
+    ],
+    range: 6..=8,
 };
 
 static VARS_AI_NODE: dictgen::TrieNode<&[(u8, &VariantsMap)]> = dictgen::TrieNode {
@@ -23509,6 +25407,30 @@ pub(crate) static ENTRY_ALIGNS_17212579295098786518: VariantsMap =
 pub(crate) static ENTRY_ALIGN_4971550510086993659: VariantsMap =
     [&["align"], &["align"], &["align"], &["align"]];
 
+pub(crate) static ENTRY_ALKALIZED_11259806011761795306: VariantsMap = [
+    &["alkalized"],
+    &["alkalised"],
+    &["alkalized"],
+    &["alkalised"],
+];
+
+pub(crate) static ENTRY_ALKALIZES_17996521291317798431: VariantsMap = [
+    &["alkalizes"],
+    &["alkalises"],
+    &["alkalizes"],
+    &["alkalises"],
+];
+
+pub(crate) static ENTRY_ALKALIZE_3601892613281117908: VariantsMap =
+    [&["alkalize"], &["alkalise"], &["alkalize"], &["alkalise"]];
+
+pub(crate) static ENTRY_ALKALIZING_18021680471530652347: VariantsMap = [
+    &["alkalizing"],
+    &["alkalising"],
+    &["alkalizing"],
+    &["alkalising"],
+];
+
 pub(crate) static ENTRY_ALLEGORIZATIONS_8012727316187763644: VariantsMap = [
     &["allegorizations"],
     &["allegorisations"],
@@ -23576,6 +25498,20 @@ pub(crate) static ENTRY_ALPHABETIZED_2753693013313167498: VariantsMap = [
     &["alphabetised"],
     &["alphabetized"],
     &["alphabetised"],
+];
+
+pub(crate) static ENTRY_ALPHABETIZERS_7973238112885182445: VariantsMap = [
+    &["alphabetizers"],
+    &["alphabetisers"],
+    &["alphabetizers"],
+    &["alphabetisers"],
+];
+
+pub(crate) static ENTRY_ALPHABETIZER_2275393906060793039: VariantsMap = [
+    &["alphabetizer"],
+    &["alphabetiser"],
+    &["alphabetizer"],
+    &["alphabetiser"],
 ];
 
 pub(crate) static ENTRY_ALPHABETIZES_5626725721294168785: VariantsMap = [
@@ -23707,6 +25643,34 @@ pub(crate) static ENTRY_AMOEBIC_11458986316626520792: VariantsMap =
 
 pub(crate) static ENTRY_AMOEBOID_15535671593298564900: VariantsMap =
     [&["amoeboid"], &["amoeboid"], &["amoeboid"], &["amoeboid"]];
+
+pub(crate) static ENTRY_AMORTIZABLER_18082767998983582677: VariantsMap = [
+    &["amortizabler"],
+    &["amortisabler"],
+    &["amortizabler"],
+    &["amortisabler"],
+];
+
+pub(crate) static ENTRY_AMORTIZABLEST_2213906445519340958: VariantsMap = [
+    &["amortizablest"],
+    &["amortisablest"],
+    &["amortizablest"],
+    &["amortisablest"],
+];
+
+pub(crate) static ENTRY_AMORTIZABLES_9501483392939472572: VariantsMap = [
+    &["amortizables"],
+    &["amortisables"],
+    &["amortizables"],
+    &["amortisables"],
+];
+
+pub(crate) static ENTRY_AMORTIZABLE_16351054998752239198: VariantsMap = [
+    &["amortizable"],
+    &["amortisable"],
+    &["amortizable"],
+    &["amortisable"],
+];
 
 pub(crate) static ENTRY_AMORTIZATIONS_16886902791141844612: VariantsMap = [
     &["amortizations"],
@@ -23924,6 +25888,13 @@ pub(crate) static ENTRY_ANEMIAS_9703736074959593780: VariantsMap =
 
 pub(crate) static ENTRY_ANEMIA_17351338060107863650: VariantsMap =
     [&["anemia"], &["anaemia"], &["anemia"], &["anaemia"]];
+
+pub(crate) static ENTRY_ANEMICALLY_1918381762384876054: VariantsMap = [
+    &["anemically"],
+    &["anaemically"],
+    &["anemically"],
+    &["anaemically"],
+];
 
 pub(crate) static ENTRY_ANEMICER_10489187624102082516: VariantsMap =
     [&["anemicer"], &["anaemicer"], &["anemicer"], &["anaemicer"]];
@@ -24279,6 +26250,20 @@ pub(crate) static ENTRY_ANTHROPOMORPHIZING_6013696895454427306: VariantsMap = [
     &["anthropomorphising"],
 ];
 
+pub(crate) static ENTRY_ANTILABORS_10072965400683861214: VariantsMap = [
+    &["antilabors"],
+    &["antilabours"],
+    &["antilabours"],
+    &["antilabours"],
+];
+
+pub(crate) static ENTRY_ANTILABOR_12742385227052815408: VariantsMap = [
+    &["antilabor"],
+    &["antilabour"],
+    &["antilabour"],
+    &["antilabour"],
+];
+
 pub(crate) static ENTRY_APHORIZED_10249942663715046169: VariantsMap = [
     &["aphorized"],
     &["aphorised"],
@@ -24484,6 +26469,22 @@ pub(crate) static ENTRY_APPETIZING_3391416091007273367: VariantsMap = [
     &["appetising"],
     &["appetizing"],
     &["appetising"],
+];
+
+pub(crate) static ENTRY_APPRIZED_15906383243546321609: VariantsMap =
+    [&["apprized"], &["apprised"], &["apprized"], &["apprised"]];
+
+pub(crate) static ENTRY_APPRIZES_16502352422245789053: VariantsMap =
+    [&["apprizes"], &["apprises"], &["apprizes"], &["apprises"]];
+
+pub(crate) static ENTRY_APPRIZE_2772227233704893376: VariantsMap =
+    [&["apprize"], &["apprise"], &["apprize"], &["apprise"]];
+
+pub(crate) static ENTRY_APPRIZING_12688699470215267857: VariantsMap = [
+    &["apprizing"],
+    &["apprising"],
+    &["apprizing"],
+    &["apprising"],
 ];
 
 pub(crate) static ENTRY_ARBORED_9841319088226677951: VariantsMap =
@@ -24920,6 +26921,20 @@ pub(crate) static ENTRY_AUTOMATIZING_1555845313837902984: VariantsMap = [
 pub(crate) static ENTRY_AX_8791902263575839056: VariantsMap =
     [&["ax"], &["axe"], &["axe"], &["axe"]];
 
+pub(crate) static ENTRY_BACKPEDALED_6298147286173253590: VariantsMap = [
+    &["backpedaled"],
+    &["backpedalled"],
+    &["backpedalled"],
+    &["backpedalled"],
+];
+
+pub(crate) static ENTRY_BACKPEDALING_7980264040948743932: VariantsMap = [
+    &["backpedaling"],
+    &["backpedalling"],
+    &["backpedalling"],
+    &["backpedalling"],
+];
+
 pub(crate) static ENTRY_BACTERIA_16095578107548828853: VariantsMap =
     [&["bacteria"], &["bacteria"], &["bacteria"], &["bacteria"]];
 
@@ -25277,6 +27292,9 @@ pub(crate) static ENTRY_BELABORS_9616903556092237149: VariantsMap = [
 pub(crate) static ENTRY_BELABOR_2245031289291089410: VariantsMap =
     [&["belabor"], &["belabour"], &["belabour"], &["belabour"]];
 
+pub(crate) static ENTRY_BERIA_819349540939304958: VariantsMap =
+    [&["beria"], &["baeria"], &["baeria"], &["baeria"]];
+
 pub(crate) static ENTRY_BEVELED_10378533536024013853: VariantsMap =
     [&["beveled"], &["bevelled"], &["bevelled"], &["bevelled"]];
 
@@ -25303,6 +27321,9 @@ pub(crate) static ENTRY_BEVELING_2110798044912558228: VariantsMap = [
     &["bevelling"],
     &["bevelling"],
 ];
+
+pub(crate) static ENTRY_BEYER_9811279797880466647: VariantsMap =
+    [&["beyer"], &["baeyer"], &["baeyer"], &["baeyer"]];
 
 pub(crate) static ENTRY_BIASED_15079696021925521823: VariantsMap =
     [&["biased"], &["biased"], &["biased"], &["biased"]];
@@ -25552,6 +27573,41 @@ pub(crate) static ENTRY_BURGLARIZING_18147959943236525815: VariantsMap = [
     &["burglarising"],
 ];
 
+pub(crate) static ENTRY_BURKAS_12070614531615578820: VariantsMap = [
+    &["burkas"],
+    &["burkas", "burkhas", "burqas"],
+    &["burkas", "burkhas", "burqas"],
+    &["burqas"],
+];
+
+pub(crate) static ENTRY_BURKA_17738439542425653268: VariantsMap = [
+    &["burka"],
+    &["burka", "burkha", "burqa"],
+    &["burka", "burkha", "burqa"],
+    &["burqa"],
+];
+
+pub(crate) static ENTRY_BUSHELED_1994274500105410677: VariantsMap = [
+    &["busheled"],
+    &["bushelled"],
+    &["bushelled"],
+    &["bushelled"],
+];
+
+pub(crate) static ENTRY_BUSHELINGS_2758606437123004621: VariantsMap = [
+    &["bushelings"],
+    &["bushellings"],
+    &["bushellings"],
+    &["bushellings"],
+];
+
+pub(crate) static ENTRY_BUSHELING_1847310694202977393: VariantsMap = [
+    &["busheling"],
+    &["bushelling"],
+    &["bushelling"],
+    &["bushelling"],
+];
+
 pub(crate) static ENTRY_BUSINGS_8757237867622763594: VariantsMap =
     [&["busings"], &["bussings"], &["busings"], &["bussings"]];
 
@@ -25580,6 +27636,20 @@ pub(crate) static ENTRY_CALIPERS_1796103950790864970: VariantsMap =
 
 pub(crate) static ENTRY_CALIPER_11659384912162704496: VariantsMap =
     [&["caliper"], &["caliper"], &["caliper"], &["caliper"]];
+
+pub(crate) static ENTRY_CALISTHENICS_8747499938229310952: VariantsMap = [
+    &["calisthenics"],
+    &["callisthenics"],
+    &["calisthenics"],
+    &["callisthenics"],
+];
+
+pub(crate) static ENTRY_CALISTHENIC_1074720409180890750: VariantsMap = [
+    &["calisthenic"],
+    &["callisthenic"],
+    &["calisthenic"],
+    &["callisthenic"],
+];
 
 pub(crate) static ENTRY_CALKED_17587227683338315155: VariantsMap =
     [&["calked"], &["caulked"], &["caulked"], &["caulked"]];
@@ -25943,6 +28013,23 @@ pub(crate) static ENTRY_CARBONIZING_9584599099267202250: VariantsMap = [
     &["carbonizing"],
     &["carbonising"],
 ];
+
+pub(crate) static ENTRY_CARBURETORS_17976622243676266477: VariantsMap = [
+    &["carburetors"],
+    &["carburettors"],
+    &["carburettors"],
+    &["carburettors"],
+];
+
+pub(crate) static ENTRY_CARBURETOR_796458217902184728: VariantsMap = [
+    &["carburetor"],
+    &["carburettor"],
+    &["carburettor"],
+    &["carburettor"],
+];
+
+pub(crate) static ENTRY_CARDIE_5254053559491595290: VariantsMap =
+    [&["cardie"], &["cardiae"], &["cardiae"], &["cardiae"]];
 
 pub(crate) static ENTRY_CAROLED_4418735863611872467: VariantsMap =
     [&["caroled"], &["carolled"], &["carolled"], &["carolled"]];
@@ -26448,6 +28535,20 @@ pub(crate) static ENTRY_CENTRALIZED_11571044202801829690: VariantsMap = [
     &["centralised"],
 ];
 
+pub(crate) static ENTRY_CENTRALIZERS_17147959706080239831: VariantsMap = [
+    &["centralizers"],
+    &["centralisers"],
+    &["centralizers"],
+    &["centralisers"],
+];
+
+pub(crate) static ENTRY_CENTRALIZER_6120657287536400694: VariantsMap = [
+    &["centralizer"],
+    &["centraliser"],
+    &["centralizer"],
+    &["centraliser"],
+];
+
 pub(crate) static ENTRY_CENTRALIZES_13364036337997133322: VariantsMap = [
     &["centralizes"],
     &["centralises"],
@@ -26490,6 +28591,20 @@ pub(crate) static ENTRY_CHANNELING_4768505129233237962: VariantsMap = [
     &["channelling"],
     &["channelling"],
     &["channelling"],
+];
+
+pub(crate) static ENTRY_CHANNELIZATIONS_2195360393747957501: VariantsMap = [
+    &["channelizations"],
+    &["channelisations"],
+    &["channelizations"],
+    &["channelisations"],
+];
+
+pub(crate) static ENTRY_CHANNELIZATION_7847892923196708836: VariantsMap = [
+    &["channelization"],
+    &["channelisation"],
+    &["channelization"],
+    &["channelisation"],
 ];
 
 pub(crate) static ENTRY_CHANNELIZED_5449663681030349216: VariantsMap = [
@@ -26761,6 +28876,50 @@ pub(crate) static ENTRY_CIGARETTE_5420991040189256779: VariantsMap = [
     &["cigarette"],
 ];
 
+pub(crate) static ENTRY_CIPHERED_15203892274342132278: VariantsMap =
+    [&["ciphered"], &["ciphered"], &["ciphered"], &["ciphered"]];
+
+pub(crate) static ENTRY_CIPHERING_14057839138660888428: VariantsMap = [
+    &["ciphering"],
+    &["ciphering"],
+    &["ciphering"],
+    &["ciphering"],
+];
+
+pub(crate) static ENTRY_CIPHERS_4808512383208465724: VariantsMap =
+    [&["ciphers"], &["ciphers"], &["ciphers"], &["ciphers"]];
+
+pub(crate) static ENTRY_CIPHER_16521802570229937628: VariantsMap =
+    [&["cipher"], &["cipher"], &["cipher"], &["cipher"]];
+
+pub(crate) static ENTRY_CIRCULARIZED_10196681630788896392: VariantsMap = [
+    &["circularized"],
+    &["circularised"],
+    &["circularized"],
+    &["circularised"],
+];
+
+pub(crate) static ENTRY_CIRCULARIZES_2687194339579068787: VariantsMap = [
+    &["circularizes"],
+    &["circularises"],
+    &["circularizes"],
+    &["circularises"],
+];
+
+pub(crate) static ENTRY_CIRCULARIZE_17976452635575197775: VariantsMap = [
+    &["circularize"],
+    &["circularise"],
+    &["circularize"],
+    &["circularise"],
+];
+
+pub(crate) static ENTRY_CIRCULARIZING_5021096955296996517: VariantsMap = [
+    &["circularizing"],
+    &["circularising"],
+    &["circularizing"],
+    &["circularising"],
+];
+
 pub(crate) static ENTRY_CIVILIZATIONS_8013365541301592457: VariantsMap = [
     &["civilizations"],
     &["civilisations"],
@@ -26955,6 +29114,13 @@ pub(crate) static ENTRY_COGNIZANT_8482318087824381990: VariantsMap = [
     &["cognisant"],
 ];
 
+pub(crate) static ENTRY_COLLATERALIZE_8441122820061036167: VariantsMap = [
+    &["collateralize"],
+    &["collateralise"],
+    &["collateralize"],
+    &["collateralise"],
+];
+
 pub(crate) static ENTRY_COLLECTIBLES_7358720680663200346: VariantsMap = [
     &["collectibles"],
     &["collectables"],
@@ -27119,6 +29285,27 @@ pub(crate) static ENTRY_COLORATION_16722034247789816535: VariantsMap = [
     &["coloration", "colouration"],
 ];
 
+pub(crate) static ENTRY_COLORBLINDNESSES_14269141498431512170: VariantsMap = [
+    &["colorblindnesses"],
+    &["colourblindnesses"],
+    &["colourblindnesses"],
+    &["colourblindnesses"],
+];
+
+pub(crate) static ENTRY_COLORBLINDNESS_18174910962271343344: VariantsMap = [
+    &["colorblindness"],
+    &["colourblindness"],
+    &["colourblindness"],
+    &["colourblindness"],
+];
+
+pub(crate) static ENTRY_COLORBLIND_16694090854179664434: VariantsMap = [
+    &["colorblind"],
+    &["colourblind"],
+    &["colourblind"],
+    &["colourblind"],
+];
+
 pub(crate) static ENTRY_COLOREDS_3930825355719143828: VariantsMap = [
     &["coloreds"],
     &["coloureds"],
@@ -27138,6 +29325,27 @@ pub(crate) static ENTRY_COLORERS_13681356278503403951: VariantsMap = [
 
 pub(crate) static ENTRY_COLORER_14593090349752845026: VariantsMap =
     [&["colorer"], &["colourer"], &["colourer"], &["colourer"]];
+
+pub(crate) static ENTRY_COLORFASTNESSES_10917750449768357558: VariantsMap = [
+    &["colorfastnesses"],
+    &["colourfastnesses"],
+    &["colourfastnesses"],
+    &["colourfastnesses"],
+];
+
+pub(crate) static ENTRY_COLORFASTNESS_17325104284808699862: VariantsMap = [
+    &["colorfastness"],
+    &["colourfastness"],
+    &["colourfastness"],
+    &["colourfastness"],
+];
+
+pub(crate) static ENTRY_COLORFAST_6749057993199514856: VariantsMap = [
+    &["colorfast"],
+    &["colourfast"],
+    &["colourfast"],
+    &["colourfast"],
+];
 
 pub(crate) static ENTRY_COLORFULER_4366882207953732907: VariantsMap = [
     &["colorfuler"],
@@ -27265,6 +29473,48 @@ pub(crate) static ENTRY_COLORIST_17294665081422796979: VariantsMap = [
     &["colourist"],
 ];
 
+pub(crate) static ENTRY_COLORIZATIONS_18157034030783136605: VariantsMap = [
+    &["colorizations"],
+    &["colourisations"],
+    &["colourizations"],
+    &["colourisations"],
+];
+
+pub(crate) static ENTRY_COLORIZATION_14308932529511399348: VariantsMap = [
+    &["colorization"],
+    &["colourisation"],
+    &["colourization"],
+    &["colourisation"],
+];
+
+pub(crate) static ENTRY_COLORIZED_960777906946234161: VariantsMap = [
+    &["colorized"],
+    &["colourised"],
+    &["colourized"],
+    &["colourised"],
+];
+
+pub(crate) static ENTRY_COLORIZES_12131917003294390385: VariantsMap = [
+    &["colorizes"],
+    &["colourises"],
+    &["colourizes"],
+    &["colourises"],
+];
+
+pub(crate) static ENTRY_COLORIZE_18354734970370761815: VariantsMap = [
+    &["colorize"],
+    &["colourise"],
+    &["colourize"],
+    &["colourise"],
+];
+
+pub(crate) static ENTRY_COLORIZING_2471786832873381659: VariantsMap = [
+    &["colorizing"],
+    &["colourising"],
+    &["colourizing"],
+    &["colourising"],
+];
+
 pub(crate) static ENTRY_COLORLESSER_14130375164463853792: VariantsMap = [
     &["colorlesser"],
     &["colourlesser"],
@@ -27298,6 +29548,20 @@ pub(crate) static ENTRY_COLORLESSLY_13297396459356641001: VariantsMap = [
     &["colourlessly"],
     &["colourlessly"],
     &["colourlessly"],
+];
+
+pub(crate) static ENTRY_COLORLESSNESSES_6266382497440905953: VariantsMap = [
+    &["colorlessnesses"],
+    &["colourlessnesses"],
+    &["colourlessnesses"],
+    &["colourlessnesses"],
+];
+
+pub(crate) static ENTRY_COLORLESSNESS_9336682862246396379: VariantsMap = [
+    &["colorlessness"],
+    &["colourlessness"],
+    &["colourlessness"],
+    &["colourlessness"],
 ];
 
 pub(crate) static ENTRY_COLORLESS_79666121160281791: VariantsMap = [
@@ -27500,6 +29764,34 @@ pub(crate) static ENTRY_CONCEPTUALIZING_3830098906802741483: VariantsMap = [
     &["conceptualising"],
     &["conceptualizing"],
     &["conceptualising"],
+];
+
+pub(crate) static ENTRY_CONCERTIZED_8186570394307997010: VariantsMap = [
+    &["concertized"],
+    &["concertised"],
+    &["concertized"],
+    &["concertised"],
+];
+
+pub(crate) static ENTRY_CONCERTIZES_16396741238386452819: VariantsMap = [
+    &["concertizes"],
+    &["concertises"],
+    &["concertizes"],
+    &["concertises"],
+];
+
+pub(crate) static ENTRY_CONCERTIZE_6315390562327616511: VariantsMap = [
+    &["concertize"],
+    &["concertise"],
+    &["concertize"],
+    &["concertise"],
+];
+
+pub(crate) static ENTRY_CONCERTIZING_8848777050159359780: VariantsMap = [
+    &["concertizing"],
+    &["concertising"],
+    &["concertizing"],
+    &["concertising"],
 ];
 
 pub(crate) static ENTRY_CONCRETIZATIONS_16577819847117636011: VariantsMap = [
@@ -27778,6 +30070,13 @@ pub(crate) static ENTRY_COSMOPOLITANIZING_8986323684241042113: VariantsMap = [
     &["cosmopolitanising"],
 ];
 
+pub(crate) static ENTRY_COSTUMIER_9518731460874060467: VariantsMap = [
+    &["costumier"],
+    &["costumire"],
+    &["costumire"],
+    &["costumire"],
+];
+
 pub(crate) static ENTRY_COUNCILORSHIPS_3525523011873776596: VariantsMap = [
     &["councilorships"],
     &["councillorships"],
@@ -27898,6 +30197,20 @@ pub(crate) static ENTRY_CRENELATING_17583663146982717987: VariantsMap = [
     &["crenellating"],
     &["crenellating"],
     &["crenellating"],
+];
+
+pub(crate) static ENTRY_CRENELATIONS_15328070542518467567: VariantsMap = [
+    &["crenelations"],
+    &["crenellations"],
+    &["crenellations"],
+    &["crenellations"],
+];
+
+pub(crate) static ENTRY_CRENELATION_11524933049185072103: VariantsMap = [
+    &["crenelation"],
+    &["crenellation"],
+    &["crenellation"],
+    &["crenellation"],
 ];
 
 pub(crate) static ENTRY_CREOLIZATIONS_17009489055568961562: VariantsMap = [
@@ -28157,6 +30470,18 @@ pub(crate) static ENTRY_CUPELATION_6970002014185731346: VariantsMap = [
     &["cupellation"],
     &["cupellation"],
 ];
+
+pub(crate) static ENTRY_CURBED_1749064354422368895: VariantsMap =
+    [&["curbed"], &["kerbed"], &["curbed"], &["kerbed"]];
+
+pub(crate) static ENTRY_CURBING_4261884005739231831: VariantsMap =
+    [&["curbing"], &["kerbing"], &["curbing"], &["kerbing"]];
+
+pub(crate) static ENTRY_CURBS_3570783962680392558: VariantsMap =
+    [&["curbs"], &["kerbs"], &["curbs"], &["kerbs"]];
+
+pub(crate) static ENTRY_CURB_9612809176224939948: VariantsMap =
+    [&["curb"], &["kerb"], &["curb"], &["kerb"]];
 
 pub(crate) static ENTRY_CUSTOMIZABLE_13082591789323327431: VariantsMap = [
     &["customizable"],
@@ -28466,6 +30791,27 @@ pub(crate) static ENTRY_DEFENSELESSEST_11877359825751139498: VariantsMap = [
     &["defencelessest"],
     &["defencelessest"],
     &["defencelessest"],
+];
+
+pub(crate) static ENTRY_DEFENSELESSLIER_9226167285723882730: VariantsMap = [
+    &["defenselesslier"],
+    &["defencelesslier"],
+    &["defencelesslier"],
+    &["defencelesslier"],
+];
+
+pub(crate) static ENTRY_DEFENSELESSLIEST_9146397922775201714: VariantsMap = [
+    &["defenselessliest"],
+    &["defencelessliest"],
+    &["defencelessliest"],
+    &["defencelessliest"],
+];
+
+pub(crate) static ENTRY_DEFENSELESSLY_11336139755398142135: VariantsMap = [
+    &["defenselessly"],
+    &["defencelessly"],
+    &["defencelessly"],
+    &["defencelessly"],
 ];
 
 pub(crate) static ENTRY_DEFENSELESSNESSES_5028704575903983200: VariantsMap = [
@@ -30454,6 +32800,16 @@ pub(crate) static ENTRY_DOUGHNUTS_10463227561131847319: VariantsMap = [
 pub(crate) static ENTRY_DOUGHNUT_18126283850351248332: VariantsMap =
     [&["doughnut"], &["doughnut"], &["doughnut"], &["doughnut"]];
 
+pub(crate) static ENTRY_DOWELED_16727405833500660020: VariantsMap =
+    [&["doweled"], &["dowelled"], &["dowelled"], &["dowelled"]];
+
+pub(crate) static ENTRY_DOWELING_1873186122978894197: VariantsMap = [
+    &["doweling"],
+    &["dowelling"],
+    &["dowelling"],
+    &["dowelling"],
+];
+
 pub(crate) static ENTRY_DOWNDRAFT_672818375102871084: VariantsMap = [
     &["downdraft"],
     &["downdraught"],
@@ -30736,6 +33092,9 @@ pub(crate) static ENTRY_ECUMENISM_1878909652524904058: VariantsMap = [
     &["ecumenism"],
 ];
 
+pub(crate) static ENTRY_ECUS_6730015734116715954: VariantsMap =
+    [&["ecus"], &["oecus"], &["oecus"], &["oecus"]];
+
 pub(crate) static ENTRY_EDEMAS_2647107175205211125: VariantsMap =
     [&["edemas"], &["oedemas"], &["edemas"], &["oedemas"]];
 
@@ -30775,6 +33134,34 @@ pub(crate) static ENTRY_EDITORIALIZING_6393585257106387800: VariantsMap = [
     &["editorialising"],
     &["editorializing"],
     &["editorialising"],
+];
+
+pub(crate) static ENTRY_ELASTICIZED_16378886949968944812: VariantsMap = [
+    &["elasticized"],
+    &["elasticised"],
+    &["elasticized"],
+    &["elasticised"],
+];
+
+pub(crate) static ENTRY_ELASTICIZES_3546799323082756456: VariantsMap = [
+    &["elasticizes"],
+    &["elasticises"],
+    &["elasticizes"],
+    &["elasticises"],
+];
+
+pub(crate) static ENTRY_ELASTICIZE_7825987963400402736: VariantsMap = [
+    &["elasticize"],
+    &["elasticise"],
+    &["elasticize"],
+    &["elasticise"],
+];
+
+pub(crate) static ENTRY_ELASTICIZING_16851673773156446389: VariantsMap = [
+    &["elasticizing"],
+    &["elasticising"],
+    &["elasticizing"],
+    &["elasticising"],
 ];
 
 pub(crate) static ENTRY_ELEGIZED_16680402250437818257: VariantsMap =
@@ -31040,6 +33427,20 @@ pub(crate) static ENTRY_ENERGIZED_8110447848594482786: VariantsMap = [
     &["energised"],
     &["energized"],
     &["energised"],
+];
+
+pub(crate) static ENTRY_ENERGIZERS_15921231264985096207: VariantsMap = [
+    &["energizers"],
+    &["energisers"],
+    &["energizers"],
+    &["energisers"],
+];
+
+pub(crate) static ENTRY_ENERGIZER_12727132395961026060: VariantsMap = [
+    &["energizer"],
+    &["energiser"],
+    &["energizer"],
+    &["energiser"],
 ];
 
 pub(crate) static ENTRY_ENERGIZES_15882306341173011479: VariantsMap = [
@@ -31475,6 +33876,20 @@ pub(crate) static ENTRY_EULOGIZED_8728323980549981685: VariantsMap = [
     &["eulogised"],
     &["eulogized"],
     &["eulogised"],
+];
+
+pub(crate) static ENTRY_EULOGIZERS_10246860860507041023: VariantsMap = [
+    &["eulogizers"],
+    &["eulogisers"],
+    &["eulogizers"],
+    &["eulogisers"],
+];
+
+pub(crate) static ENTRY_EULOGIZER_10010536596440365165: VariantsMap = [
+    &["eulogizer"],
+    &["eulogiser"],
+    &["eulogizer"],
+    &["eulogiser"],
 ];
 
 pub(crate) static ENTRY_EULOGIZES_3835732440821657383: VariantsMap = [
@@ -31927,6 +34342,30 @@ pub(crate) static ENTRY_FANTASIZING_4236358014599476998: VariantsMap = [
     &["fantasising"],
 ];
 
+pub(crate) static ENTRY_FARADIZED_8966502857650295265: VariantsMap = [
+    &["faradized"],
+    &["faradised"],
+    &["faradized"],
+    &["faradised"],
+];
+
+pub(crate) static ENTRY_FARADIZES_15338843475283209863: VariantsMap = [
+    &["faradizes"],
+    &["faradises"],
+    &["faradizes"],
+    &["faradises"],
+];
+
+pub(crate) static ENTRY_FARADIZE_12209808126934904312: VariantsMap =
+    [&["faradize"], &["faradise"], &["faradize"], &["faradise"]];
+
+pub(crate) static ENTRY_FARADIZING_4001083035652834283: VariantsMap = [
+    &["faradizing"],
+    &["faradising"],
+    &["faradizing"],
+    &["faradising"],
+];
+
 pub(crate) static ENTRY_FAVORABLENESSES_11975449432847156038: VariantsMap = [
     &["favorablenesses"],
     &["favourablenesses"],
@@ -32061,6 +34500,9 @@ pub(crate) static ENTRY_FAVORS_3051235537214510517: VariantsMap =
 
 pub(crate) static ENTRY_FAVOR_3275216426677362412: VariantsMap =
     [&["favor"], &["favour"], &["favour"], &["favour"]];
+
+pub(crate) static ENTRY_FAYER_17774491643443055310: VariantsMap =
+    [&["fayer"], &["fayre"], &["fayre"], &["fayre"]];
 
 pub(crate) static ENTRY_FECAL_12589305345141408090: VariantsMap =
     [&["fecal"], &["faecal"], &["fecal"], &["faecal"]];
@@ -32751,6 +35193,20 @@ pub(crate) static ENTRY_FRATERNIZED_40843362060401503: VariantsMap = [
     &["fraternised"],
 ];
 
+pub(crate) static ENTRY_FRATERNIZERS_17211381996632496983: VariantsMap = [
+    &["fraternizers"],
+    &["fraternisers"],
+    &["fraternizers"],
+    &["fraternisers"],
+];
+
+pub(crate) static ENTRY_FRATERNIZER_8545635095936020045: VariantsMap = [
+    &["fraternizer"],
+    &["fraterniser"],
+    &["fraternizer"],
+    &["fraterniser"],
+];
+
 pub(crate) static ENTRY_FRATERNIZES_11999482520269062840: VariantsMap = [
     &["fraternizes"],
     &["fraternises"],
@@ -33136,6 +35592,20 @@ pub(crate) static ENTRY_GIGAGRAMS_13735334786282432453: VariantsMap = [
 pub(crate) static ENTRY_GIGAGRAM_7417691256052791905: VariantsMap =
     [&["gigagram"], &["gigagram"], &["gigagram"], &["gigagram"]];
 
+pub(crate) static ENTRY_GIGAMETERS_17403496110313778840: VariantsMap = [
+    &["gigameters"],
+    &["gigametres"],
+    &["gigametres"],
+    &["gigametres"],
+];
+
+pub(crate) static ENTRY_GIGAMETER_16808372513218698068: VariantsMap = [
+    &["gigameter"],
+    &["gigametre"],
+    &["gigametre"],
+    &["gigametre"],
+];
+
 pub(crate) static ENTRY_GLAMORIZATIONS_11025706385369300820: VariantsMap = [
     &["glamorizations"],
     &["glamorisations"],
@@ -33310,6 +35780,55 @@ pub(crate) static ENTRY_GOODBYES_4328442898272974601: VariantsMap =
 
 pub(crate) static ENTRY_GOODBYE_955015322523257602: VariantsMap =
     [&["goodbye"], &["goodbye"], &["goodbye"], &["goodbye"]];
+
+pub(crate) static ENTRY_GORMANDIZED_18123314320901330563: VariantsMap = [
+    &["gormandized"],
+    &["gormandised"],
+    &["gormandized"],
+    &["gormandised"],
+];
+
+pub(crate) static ENTRY_GORMANDIZERS_9718907960263867951: VariantsMap = [
+    &["gormandizers"],
+    &["gormandisers"],
+    &["gormandizers"],
+    &["gormandisers"],
+];
+
+pub(crate) static ENTRY_GORMANDIZER_7967324301588641636: VariantsMap = [
+    &["gormandizer"],
+    &["gormandiser"],
+    &["gormandizer"],
+    &["gormandiser"],
+];
+
+pub(crate) static ENTRY_GORMANDIZES_2367633408225245450: VariantsMap = [
+    &["gormandizes"],
+    &["gormandises"],
+    &["gormandizes"],
+    &["gormandises"],
+];
+
+pub(crate) static ENTRY_GORMANDIZE_4048474911133469516: VariantsMap = [
+    &["gormandize"],
+    &["gormandise"],
+    &["gormandize"],
+    &["gormandise"],
+];
+
+pub(crate) static ENTRY_GORMANDIZINGS_10351566511774807493: VariantsMap = [
+    &["gormandizings"],
+    &["gormandisings"],
+    &["gormandizings"],
+    &["gormandisings"],
+];
+
+pub(crate) static ENTRY_GORMANDIZING_3190158527790286976: VariantsMap = [
+    &["gormandizing"],
+    &["gormandising"],
+    &["gormandizing"],
+    &["gormandising"],
+];
 
 pub(crate) static ENTRY_GRAMS_7239637483562572698: VariantsMap =
     [&["grams"], &["grams"], &["grams"], &["grams"]];
@@ -33498,6 +36017,34 @@ pub(crate) static ENTRY_GYNECOLOGICAL_10068656459548202370: VariantsMap = [
     &["gynaecological"],
     &["gynecological"],
     &["gynaecological"],
+];
+
+pub(crate) static ENTRY_GYNECOLOGICER_12168946939743180099: VariantsMap = [
+    &["gynecologicer"],
+    &["gynaecologicer"],
+    &["gynaecologicer"],
+    &["gynaecologicer"],
+];
+
+pub(crate) static ENTRY_GYNECOLOGICEST_18236154890722287831: VariantsMap = [
+    &["gynecologicest"],
+    &["gynaecologicest"],
+    &["gynaecologicest"],
+    &["gynaecologicest"],
+];
+
+pub(crate) static ENTRY_GYNECOLOGICS_13595002505435197512: VariantsMap = [
+    &["gynecologics"],
+    &["gynaecologics"],
+    &["gynaecologics"],
+    &["gynaecologics"],
+];
+
+pub(crate) static ENTRY_GYNECOLOGIC_10610170504252042060: VariantsMap = [
+    &["gynecologic"],
+    &["gynaecologic"],
+    &["gynaecologic"],
+    &["gynaecologic"],
 ];
 
 pub(crate) static ENTRY_GYNECOLOGIES_7633791099195262658: VariantsMap = [
@@ -33816,6 +36363,9 @@ pub(crate) static ENTRY_HEMATURIA_2017961132280396424: VariantsMap = [
     &["haematuria"],
 ];
 
+pub(crate) static ENTRY_HEME_10581684147735415352: VariantsMap =
+    [&["heme"], &["haem"], &["haem"], &["haem"]];
+
 pub(crate) static ENTRY_HEMODIALYSES_7416791187084499531: VariantsMap = [
     &["hemodialyses"],
     &["haemodialyses"],
@@ -33971,6 +36521,20 @@ pub(crate) static ENTRY_HOMEOPATH_5229181903591905312: VariantsMap = [
     &["homeopath"],
     &["homeopath"],
     &["homeopath"],
+];
+
+pub(crate) static ENTRY_HOMEOSTASES_16422707729244431228: VariantsMap = [
+    &["homeostases"],
+    &["homeostases"],
+    &["homeostases"],
+    &["homeostases"],
+];
+
+pub(crate) static ENTRY_HOMEOSTASIS_14104730469321046574: VariantsMap = [
+    &["homeostasis"],
+    &["homeostasis"],
+    &["homeostasis"],
+    &["homeostasis"],
 ];
 
 pub(crate) static ENTRY_HOMEOSTATIC_16235185197438287529: VariantsMap = [
@@ -34137,6 +36701,26 @@ pub(crate) static ENTRY_HONORABLY_12699768841379405701: VariantsMap = [
 pub(crate) static ENTRY_HONORED_11309103293723691238: VariantsMap =
     [&["honored"], &["honoured"], &["honoured"], &["honoured"]];
 
+pub(crate) static ENTRY_HONOREES_7470068483735697619: VariantsMap = [
+    &["honorees"],
+    &["honourees"],
+    &["honourees"],
+    &["honourees"],
+];
+
+pub(crate) static ENTRY_HONOREE_17606335168000129607: VariantsMap =
+    [&["honoree"], &["honouree"], &["honouree"], &["honouree"]];
+
+pub(crate) static ENTRY_HONORERS_3170682135201203116: VariantsMap = [
+    &["honorers"],
+    &["honourers"],
+    &["honourers"],
+    &["honourers"],
+];
+
+pub(crate) static ENTRY_HONORER_11221021715751894613: VariantsMap =
+    [&["honorer"], &["honourer"], &["honourer"], &["honourer"]];
+
 pub(crate) static ENTRY_HONORING_8233222848637053479: VariantsMap = [
     &["honoring"],
     &["honouring"],
@@ -34211,6 +36795,20 @@ pub(crate) static ENTRY_HUMANIZED_6176873167717917443: VariantsMap = [
     &["humanised"],
     &["humanized"],
     &["humanised"],
+];
+
+pub(crate) static ENTRY_HUMANIZERS_8923077805056759577: VariantsMap = [
+    &["humanizers"],
+    &["humanisers"],
+    &["humanizers"],
+    &["humanisers"],
+];
+
+pub(crate) static ENTRY_HUMANIZER_13992683254986422169: VariantsMap = [
+    &["humanizer"],
+    &["humaniser"],
+    &["humanizer"],
+    &["humaniser"],
 ];
 
 pub(crate) static ENTRY_HUMANIZES_799641267605433339: VariantsMap = [
@@ -35797,6 +38395,13 @@ pub(crate) static ENTRY_LABORING_3043303013162659642: VariantsMap = [
     &["labouring"],
 ];
 
+pub(crate) static ENTRY_LABORSAVING_1772095626926060960: VariantsMap = [
+    &["laborsaving"],
+    &["laboursaving"],
+    &["laboursaving"],
+    &["laboursaving"],
+];
+
 pub(crate) static ENTRY_LABORS_911770229695768884: VariantsMap =
     [&["labors"], &["labours"], &["labours"], &["labours"]];
 
@@ -35860,6 +38465,12 @@ pub(crate) static ENTRY_LAICIZING_5309366367065705343: VariantsMap = [
     &["laicizing"],
     &["laicising"],
 ];
+
+pub(crate) static ENTRY_LASAGNAS_12563561930970116687: VariantsMap =
+    [&["lasagnas"], &["lasagnes"], &["lasagnes"], &["lasagnes"]];
+
+pub(crate) static ENTRY_LASAGNA_15470141710854379425: VariantsMap =
+    [&["lasagna"], &["lasagne"], &["lasagne"], &["lasagne"]];
 
 pub(crate) static ENTRY_LATINIZATIONS_6858424540483628997: VariantsMap = [
     &["latinizations"],
@@ -35949,6 +38560,34 @@ pub(crate) static ENTRY_LEGGINGS_18074923807625757810: VariantsMap =
 
 pub(crate) static ENTRY_LEGGING_8791551298779124491: VariantsMap =
     [&["legging"], &["legging"], &["legging"], &["legging"]];
+
+pub(crate) static ENTRY_LEGITIMATIZED_15566517598534152764: VariantsMap = [
+    &["legitimatized"],
+    &["legitimatised"],
+    &["legitimatized"],
+    &["legitimatised"],
+];
+
+pub(crate) static ENTRY_LEGITIMATIZES_6190809963882788044: VariantsMap = [
+    &["legitimatizes"],
+    &["legitimatises"],
+    &["legitimatizes"],
+    &["legitimatises"],
+];
+
+pub(crate) static ENTRY_LEGITIMATIZE_8617242106801927773: VariantsMap = [
+    &["legitimatize"],
+    &["legitimatise"],
+    &["legitimatize"],
+    &["legitimatise"],
+];
+
+pub(crate) static ENTRY_LEGITIMATIZING_9528793826013606812: VariantsMap = [
+    &["legitimatizing"],
+    &["legitimatising"],
+    &["legitimatizing"],
+    &["legitimatising"],
+];
 
 pub(crate) static ENTRY_LEGITIMIZATIONS_11689914768775001401: VariantsMap = [
     &["legitimizations"],
@@ -36147,6 +38786,9 @@ pub(crate) static ENTRY_LICENSING_17752252713375594291: VariantsMap = [
     &["licensing"],
     &["licensing"],
 ];
+
+pub(crate) static ENTRY_LICORICE_12446341221870515605: VariantsMap =
+    [&["licorice"], &["liquorice"], &["licorice"], &["licorice"]];
 
 pub(crate) static ENTRY_LIKABILITIES_11415080682327614883: VariantsMap = [
     &["likabilities"],
@@ -36597,6 +39239,34 @@ pub(crate) static ENTRY_LYOPHILIZING_854033355703357663: VariantsMap = [
     &["lyophilising"],
 ];
 
+pub(crate) static ENTRY_MACADAMIZED_13516952754031008572: VariantsMap = [
+    &["macadamized"],
+    &["macadamised"],
+    &["macadamized"],
+    &["macadamised"],
+];
+
+pub(crate) static ENTRY_MACADAMIZES_11934694989490356459: VariantsMap = [
+    &["macadamizes"],
+    &["macadamises"],
+    &["macadamizes"],
+    &["macadamises"],
+];
+
+pub(crate) static ENTRY_MACADAMIZE_1644284481314424821: VariantsMap = [
+    &["macadamize"],
+    &["macadamise"],
+    &["macadamize"],
+    &["macadamise"],
+];
+
+pub(crate) static ENTRY_MACADAMIZING_8185181599575595730: VariantsMap = [
+    &["macadamizing"],
+    &["macadamising"],
+    &["macadamizing"],
+    &["macadamising"],
+];
+
 pub(crate) static ENTRY_MAENADIC_10391457552203438714: VariantsMap =
     [&["maenadic"], &["maenadic"], &["maenadic"], &["maenadic"]];
 
@@ -36605,6 +39275,20 @@ pub(crate) static ENTRY_MAENADS_16301310937820360625: VariantsMap =
 
 pub(crate) static ENTRY_MAENAD_17014549470545688439: VariantsMap =
     [&["maenad"], &["maenad"], &["maenad"], &["maenad"]];
+
+pub(crate) static ENTRY_MAGNETIZABLES_5771377044771033482: VariantsMap = [
+    &["magnetizables"],
+    &["magnetisables"],
+    &["magnetizables"],
+    &["magnetisables"],
+];
+
+pub(crate) static ENTRY_MAGNETIZABLE_7101166656275427306: VariantsMap = [
+    &["magnetizable"],
+    &["magnetisable"],
+    &["magnetizable"],
+    &["magnetisable"],
+];
 
 pub(crate) static ENTRY_MAGNETIZATIONS_4200667569204648331: VariantsMap = [
     &["magnetizations"],
@@ -36755,6 +39439,9 @@ pub(crate) static ENTRY_MANICHEISM_13987531657185741850: VariantsMap = [
     &["manichaeism"],
     &["manichaeism"],
 ];
+
+pub(crate) static ENTRY_MANTES_7948491308942840471: VariantsMap =
+    [&["mantes"], &["mantoes"], &["mantoes"], &["mantoes"]];
 
 pub(crate) static ENTRY_MARBLEIZED_9909511827189901753: VariantsMap = [
     &["marbleized"],
@@ -36945,6 +39632,12 @@ pub(crate) static ENTRY_MATERIALIZING_12202103934838377179: VariantsMap = [
     &["materialising"],
 ];
 
+pub(crate) static ENTRY_MATERS_6749099045482027726: VariantsMap =
+    [&["maters"], &["matres"], &["matres"], &["matres"]];
+
+pub(crate) static ENTRY_MATH_3909695083920851313: VariantsMap =
+    [&["math"], &["maths"], &["math"], &["maths"]];
+
 pub(crate) static ENTRY_MATS_9238000290813577978: VariantsMap = [
     &["mats", "mattes", "matts"],
     &["matts"],
@@ -37002,6 +39695,23 @@ pub(crate) static ENTRY_MAXIMIZING_944961283075648715: VariantsMap = [
     &["maximising"],
     &["maximizing"],
     &["maximising"],
+];
+
+pub(crate) static ENTRY_MEAGERLY_2869873257215414407: VariantsMap =
+    [&["meagerly"], &["meagrely"], &["meagrely"], &["meagrely"]];
+
+pub(crate) static ENTRY_MEAGERNESSES_3102048822221539405: VariantsMap = [
+    &["meagernesses"],
+    &["meagrenesses"],
+    &["meagrenesses"],
+    &["meagrenesses"],
+];
+
+pub(crate) static ENTRY_MEAGERNESS_12236245874669728945: VariantsMap = [
+    &["meagerness"],
+    &["meagreness"],
+    &["meagreness"],
+    &["meagreness"],
 ];
 
 pub(crate) static ENTRY_MEAGERRER_16342562731232285770: VariantsMap =
@@ -37282,6 +39992,20 @@ pub(crate) static ENTRY_MESMERIZED_16433180714453641642: VariantsMap = [
     &["mesmerised"],
 ];
 
+pub(crate) static ENTRY_MESMERIZERS_17679840299174687341: VariantsMap = [
+    &["mesmerizers"],
+    &["mesmerisers"],
+    &["mesmerizers"],
+    &["mesmerisers"],
+];
+
+pub(crate) static ENTRY_MESMERIZER_14781508848355925919: VariantsMap = [
+    &["mesmerizer"],
+    &["mesmeriser"],
+    &["mesmerizer"],
+    &["mesmeriser"],
+];
+
 pub(crate) static ENTRY_MESMERIZES_16069764006210185557: VariantsMap = [
     &["mesmerizes"],
     &["mesmerises"],
@@ -37439,11 +40163,81 @@ pub(crate) static ENTRY_METASTASIZING_6012917817918288983: VariantsMap = [
     &["metastasising"],
 ];
 
+pub(crate) static ENTRY_METATHESIZED_17698511522871311822: VariantsMap = [
+    &["metathesized"],
+    &["metathesised"],
+    &["metathesized"],
+    &["metathesised"],
+];
+
+pub(crate) static ENTRY_METATHESIZES_3250355132971623620: VariantsMap = [
+    &["metathesizes"],
+    &["metathesises"],
+    &["metathesizes"],
+    &["metathesises"],
+];
+
+pub(crate) static ENTRY_METATHESIZE_8317290549404760172: VariantsMap = [
+    &["metathesize"],
+    &["metathesise"],
+    &["metathesize"],
+    &["metathesise"],
+];
+
+pub(crate) static ENTRY_METATHESIZING_13420103038593666525: VariantsMap = [
+    &["metathesizing"],
+    &["metathesising"],
+    &["metathesizing"],
+    &["metathesising"],
+];
+
 pub(crate) static ENTRY_METERS_1321374795298554236: VariantsMap =
     [&["meters"], &["metres"], &["metres"], &["metres"]];
 
 pub(crate) static ENTRY_METER_3080570475644919217: VariantsMap =
     [&["meter"], &["metre"], &["metre"], &["metre"]];
+
+pub(crate) static ENTRY_METRICIZED_13837683027917960528: VariantsMap = [
+    &["metricized"],
+    &["metricised"],
+    &["metricized"],
+    &["metricised"],
+];
+
+pub(crate) static ENTRY_METRICIZES_6116919209404015068: VariantsMap = [
+    &["metricizes"],
+    &["metricises"],
+    &["metricizes"],
+    &["metricises"],
+];
+
+pub(crate) static ENTRY_METRICIZE_12712778788179541034: VariantsMap = [
+    &["metricize"],
+    &["metricise"],
+    &["metricize"],
+    &["metricise"],
+];
+
+pub(crate) static ENTRY_METRICIZING_8349643762624940557: VariantsMap = [
+    &["metricizing"],
+    &["metricising"],
+    &["metricizing"],
+    &["metricising"],
+];
+
+pub(crate) static ENTRY_MICROGRAMS_8250624480840600961: VariantsMap = [
+    &["micrograms"],
+    &["micrograms"],
+    &["micrograms"],
+    &["micrograms"],
+];
+
+pub(crate) static ENTRY_MICROGRAM_5550826611173391714: VariantsMap = [
+    &["microgram"],
+    &["microgram"],
+    &["microgram"],
+    &["microgram"],
+];
 
 pub(crate) static ENTRY_MICROMETERS_17594798746021449366: VariantsMap = [
     &["micrometers"],
@@ -37740,6 +40534,20 @@ pub(crate) static ENTRY_MISJUDGMENT_17843686745476490529: VariantsMap = [
     &["misjudgement"],
     &["misjudgment"],
     &["misjudgement"],
+];
+
+pub(crate) static ENTRY_MISLABELED_7926653334976693959: VariantsMap = [
+    &["mislabeled"],
+    &["mislabelled"],
+    &["mislabelled"],
+    &["mislabelled"],
+];
+
+pub(crate) static ENTRY_MISLABELING_368815218416940620: VariantsMap = [
+    &["mislabeling"],
+    &["mislabelling"],
+    &["mislabelling"],
+    &["mislabelling"],
 ];
 
 pub(crate) static ENTRY_MISPRIZED_15910979320445924885: VariantsMap = [
@@ -38063,6 +40871,12 @@ pub(crate) static ENTRY_MOLTS_9899279585297366446: VariantsMap =
 pub(crate) static ENTRY_MOLT_17322314851966354350: VariantsMap =
     [&["molt"], &["moult"], &["moult"], &["moult"]];
 
+pub(crate) static ENTRY_MOMS_12551587271348147263: VariantsMap =
+    [&["moms"], &["mums"], &["moms"], &["mums"]];
+
+pub(crate) static ENTRY_MOM_5106551349804515206: VariantsMap =
+    [&["mom"], &["mum"], &["mom"], &["mum"]];
+
 pub(crate) static ENTRY_MONETIZATIONS_14358715948666978904: VariantsMap = [
     &["monetizations"],
     &["monetisations"],
@@ -38075,6 +40889,30 @@ pub(crate) static ENTRY_MONETIZATION_13483845355572497348: VariantsMap = [
     &["monetisation"],
     &["monetization"],
     &["monetisation"],
+];
+
+pub(crate) static ENTRY_MONETIZED_9484572886023410910: VariantsMap = [
+    &["monetized"],
+    &["monetised"],
+    &["monetized"],
+    &["monetised"],
+];
+
+pub(crate) static ENTRY_MONETIZES_5492661646680399709: VariantsMap = [
+    &["monetizes"],
+    &["monetises"],
+    &["monetizes"],
+    &["monetises"],
+];
+
+pub(crate) static ENTRY_MONETIZE_8502079722472007377: VariantsMap =
+    [&["monetize"], &["monetise"], &["monetize"], &["monetise"]];
+
+pub(crate) static ENTRY_MONETIZING_3083227925499032589: VariantsMap = [
+    &["monetizing"],
+    &["monetising"],
+    &["monetizing"],
+    &["monetising"],
 ];
 
 pub(crate) static ENTRY_MONGRELIZATIONS_2436371981269651275: VariantsMap = [
@@ -38335,6 +41173,27 @@ pub(crate) static ENTRY_MOVABILITY_2120736134131484989: VariantsMap = [
     &["movability"],
 ];
 
+pub(crate) static ENTRY_MULTICOLOREDDER_1814659508380879098: VariantsMap = [
+    &["multicoloredder"],
+    &["multicolouredder"],
+    &["multicolouredder"],
+    &["multicolouredder"],
+];
+
+pub(crate) static ENTRY_MULTICOLOREDDEST_12879211592969011974: VariantsMap = [
+    &["multicoloreddest"],
+    &["multicoloureddest"],
+    &["multicoloureddest"],
+    &["multicoloureddest"],
+];
+
+pub(crate) static ENTRY_MULTICOLORED_12103500635627536666: VariantsMap = [
+    &["multicolored"],
+    &["multicoloured"],
+    &["multicoloured"],
+    &["multicoloured"],
+];
+
 pub(crate) static ENTRY_MUSTACHED_2746912378249692800: VariantsMap = [
     &["mustached"],
     &["moustached"],
@@ -38455,6 +41314,20 @@ pub(crate) static ENTRY_NANOMETER_15050479722914391248: VariantsMap = [
     &["nanometre"],
     &["nanometre"],
     &["nanometre"],
+];
+
+pub(crate) static ENTRY_NARCOTIZATIONS_8442277263581755114: VariantsMap = [
+    &["narcotizations"],
+    &["narcotisations"],
+    &["narcotizations"],
+    &["narcotisations"],
+];
+
+pub(crate) static ENTRY_NARCOTIZATION_12066717855128327454: VariantsMap = [
+    &["narcotization"],
+    &["narcotisation"],
+    &["narcotization"],
+    &["narcotisation"],
 ];
 
 pub(crate) static ENTRY_NARCOTIZED_16901265805353552450: VariantsMap = [
@@ -38855,6 +41728,20 @@ pub(crate) static ENTRY_NITROGLYCERIN_14614401800457155758: VariantsMap = [
     &["nitroglycerine"],
 ];
 
+pub(crate) static ENTRY_NONSYMPATHIZERS_10490688261674736888: VariantsMap = [
+    &["nonsympathizers"],
+    &["nonsympathisers"],
+    &["nonsympathizers"],
+    &["nonsympathisers"],
+];
+
+pub(crate) static ENTRY_NONSYMPATHIZER_4965121140144675590: VariantsMap = [
+    &["nonsympathizer"],
+    &["nonsympathiser"],
+    &["nonsympathizer"],
+    &["nonsympathiser"],
+];
+
 pub(crate) static ENTRY_NORMALIZATIONS_6086334685841165071: VariantsMap = [
     &["normalizations"],
     &["normalisations"],
@@ -38917,6 +41804,20 @@ pub(crate) static ENTRY_NOSIES_15482746754024260075: VariantsMap =
 pub(crate) static ENTRY_NOSY_1009929718367174024: VariantsMap =
     [&["nosy"], &["nosy"], &["nosy"], &["nosy"]];
 
+pub(crate) static ENTRY_NOTARIZATIONS_16318755198604086001: VariantsMap = [
+    &["notarizations"],
+    &["notarisations"],
+    &["notarizations"],
+    &["notarisations"],
+];
+
+pub(crate) static ENTRY_NOTARIZATION_8951353232118053302: VariantsMap = [
+    &["notarization"],
+    &["notarisation"],
+    &["notarization"],
+    &["notarisation"],
+];
+
 pub(crate) static ENTRY_NOTARIZED_5329696136884282809: VariantsMap = [
     &["notarized"],
     &["notarised"],
@@ -38978,6 +41879,9 @@ pub(crate) static ENTRY_NOVELIZING_8236112411426222682: VariantsMap = [
     &["novelizing"],
     &["novelising"],
 ];
+
+pub(crate) static ENTRY_NOVENE_8369049316963603721: VariantsMap =
+    [&["novene"], &["novenae"], &["novenae"], &["novenae"]];
 
 pub(crate) static ENTRY_OBJECTIVIZED_15413360897315336968: VariantsMap = [
     &["objectivized"],
@@ -39042,6 +41946,9 @@ pub(crate) static ENTRY_OCHERS_4760067737965399289: VariantsMap =
 pub(crate) static ENTRY_OCHER_17256686823220191412: VariantsMap =
     [&["ocher"], &["ochre"], &["ochre"], &["ochre"]];
 
+pub(crate) static ENTRY_ODORED_16591159416202204717: VariantsMap =
+    [&["odored"], &["odoured"], &["odoured"], &["odoured"]];
+
 pub(crate) static ENTRY_ODORLESSER_9186460254240088489: VariantsMap = [
     &["odorlesser"],
     &["odourlesser"],
@@ -39080,6 +41987,9 @@ pub(crate) static ENTRY_OMELETS_3609558159591624407: VariantsMap =
 
 pub(crate) static ENTRY_OMELET_764513264155611675: VariantsMap =
     [&["omelet"], &["omelette"], &["omelette"], &["omelette"]];
+
+pub(crate) static ENTRY_ONWARD_5633188724180907694: VariantsMap =
+    [&["onward"], &["onwards"], &["onward"], &["onwards"]];
 
 pub(crate) static ENTRY_OPTIMIZATIONS_5853505921922952795: VariantsMap = [
     &["optimizations"],
@@ -39785,6 +42695,20 @@ pub(crate) static ENTRY_PARALYZES_2906384954321317007: VariantsMap = [
 pub(crate) static ENTRY_PARALYZE_5616245633076129426: VariantsMap =
     [&["paralyze"], &["paralyse"], &["paralyze"], &["paralyse"]];
 
+pub(crate) static ENTRY_PARALYZINGLIES_11000762994581262667: VariantsMap = [
+    &["paralyzinglies"],
+    &["paralysinglies"],
+    &["paralysinglies"],
+    &["paralysinglies"],
+];
+
+pub(crate) static ENTRY_PARALYZINGLY_2254446540316450510: VariantsMap = [
+    &["paralyzingly"],
+    &["paralysingly"],
+    &["paralysingly"],
+    &["paralysingly"],
+];
+
 pub(crate) static ENTRY_PARALYZING_3887960173123159019: VariantsMap = [
     &["paralyzing"],
     &["paralysing"],
@@ -40000,6 +42924,12 @@ pub(crate) static ENTRY_PASTEURIZING_15425456478399382152: VariantsMap = [
     &["pasteurizing"],
     &["pasteurising"],
 ];
+
+pub(crate) static ENTRY_PATINED_17741036475179872327: VariantsMap =
+    [&["patined"], &["patinaed"], &["patinaed"], &["patinaed"]];
+
+pub(crate) static ENTRY_PATINE_2383187798704264861: VariantsMap =
+    [&["patine"], &["patinae"], &["patinae"], &["patinae"]];
 
 pub(crate) static ENTRY_PATRONIZED_11064398139600850345: VariantsMap = [
     &["patronized"],
@@ -40385,6 +43315,9 @@ pub(crate) static ENTRY_PERSONALIZING_5672131506914446806: VariantsMap = [
     &["personalizing"],
     &["personalising"],
 ];
+
+pub(crate) static ENTRY_PETALED_7430352286411012981: VariantsMap =
+    [&["petaled"], &["petalled"], &["petalled"], &["petalled"]];
 
 pub(crate) static ENTRY_PHILOSOPHIZED_2316681608168076190: VariantsMap = [
     &["philosophized"],
@@ -41151,6 +44084,20 @@ pub(crate) static ENTRY_PRESSURIZED_13396852261615154911: VariantsMap = [
     &["pressurised"],
     &["pressurized"],
     &["pressurised"],
+];
+
+pub(crate) static ENTRY_PRESSURIZERS_3559116169299219184: VariantsMap = [
+    &["pressurizers"],
+    &["pressurisers"],
+    &["pressurizers"],
+    &["pressurisers"],
+];
+
+pub(crate) static ENTRY_PRESSURIZER_4292185580180276393: VariantsMap = [
+    &["pressurizer"],
+    &["pressuriser"],
+    &["pressurizer"],
+    &["pressuriser"],
 ];
 
 pub(crate) static ENTRY_PRESSURIZES_12650153372563760390: VariantsMap = [
@@ -42083,6 +45030,20 @@ pub(crate) static ENTRY_REANALYZING_10344228664173305161: VariantsMap = [
     &["reanalysing"],
 ];
 
+pub(crate) static ENTRY_REAUTHORIZES_7279740540043941481: VariantsMap = [
+    &["reauthorizes"],
+    &["reauthorises"],
+    &["reauthorizes"],
+    &["reauthorises"],
+];
+
+pub(crate) static ENTRY_REAUTHORIZE_1656466035075118852: VariantsMap = [
+    &["reauthorize"],
+    &["reauthorise"],
+    &["reauthorize"],
+    &["reauthorise"],
+];
+
 pub(crate) static ENTRY_RECAPITALIZATIONS_4437798653748561592: VariantsMap = [
     &["recapitalizations"],
     &["recapitalisations"],
@@ -42258,6 +45219,30 @@ pub(crate) static ENTRY_RECOLONIZING_4581044221369467580: VariantsMap = [
     &["recolonising"],
 ];
 
+pub(crate) static ENTRY_RECOLORED_15377054535466872394: VariantsMap = [
+    &["recolored"],
+    &["recoloured"],
+    &["recoloured"],
+    &["recoloured"],
+];
+
+pub(crate) static ENTRY_RECOLORING_2640269906145220161: VariantsMap = [
+    &["recoloring"],
+    &["recolouring"],
+    &["recolouring"],
+    &["recolouring"],
+];
+
+pub(crate) static ENTRY_RECOLORS_12626939234404298398: VariantsMap = [
+    &["recolors"],
+    &["recolours"],
+    &["recolours"],
+    &["recolours"],
+];
+
+pub(crate) static ENTRY_RECOLOR_618293369258486297: VariantsMap =
+    [&["recolor"], &["recolour"], &["recolour"], &["recolour"]];
+
 pub(crate) static ENTRY_RECONNOITERED_2213490465207030464: VariantsMap = [
     &["reconnoitered"],
     &["reconnoitred"],
@@ -42286,6 +45271,34 @@ pub(crate) static ENTRY_RECONNOITER_5276997216676634421: VariantsMap = [
     &["reconnoitre"],
 ];
 
+pub(crate) static ENTRY_RECRYSTALLIZED_3447073258705239305: VariantsMap = [
+    &["recrystallized"],
+    &["recrystallised"],
+    &["recrystallized"],
+    &["recrystallised"],
+];
+
+pub(crate) static ENTRY_RECRYSTALLIZES_17463114497549275489: VariantsMap = [
+    &["recrystallizes"],
+    &["recrystallises"],
+    &["recrystallizes"],
+    &["recrystallises"],
+];
+
+pub(crate) static ENTRY_RECRYSTALLIZE_5091534275098388159: VariantsMap = [
+    &["recrystallize"],
+    &["recrystallise"],
+    &["recrystallize"],
+    &["recrystallise"],
+];
+
+pub(crate) static ENTRY_RECRYSTALLIZING_9560544457842789721: VariantsMap = [
+    &["recrystallizing"],
+    &["recrystallising"],
+    &["recrystallizing"],
+    &["recrystallising"],
+];
+
 pub(crate) static ENTRY_REDIALED_11643369836594380113: VariantsMap =
     [&["redialed"], &["redialled"], &["redialed"], &["redialled"]];
 
@@ -42294,6 +45307,34 @@ pub(crate) static ENTRY_REDIALING_15990642980268023127: VariantsMap = [
     &["redialling"],
     &["redialing"],
     &["redialling"],
+];
+
+pub(crate) static ENTRY_REEMPHASIZED_11315249846841914363: VariantsMap = [
+    &["reemphasized"],
+    &["reemphasised"],
+    &["reemphasized"],
+    &["reemphasised"],
+];
+
+pub(crate) static ENTRY_REEMPHASIZES_16400475206506338440: VariantsMap = [
+    &["reemphasizes"],
+    &["reemphasises"],
+    &["reemphasizes"],
+    &["reemphasises"],
+];
+
+pub(crate) static ENTRY_REEMPHASIZE_2517327899033107994: VariantsMap = [
+    &["reemphasize"],
+    &["reemphasise"],
+    &["reemphasize"],
+    &["reemphasise"],
+];
+
+pub(crate) static ENTRY_REEMPHASIZING_14767153264578218470: VariantsMap = [
+    &["reemphasizing"],
+    &["reemphasising"],
+    &["reemphasizing"],
+    &["reemphasising"],
 ];
 
 pub(crate) static ENTRY_REFUELED_4168397973029836713: VariantsMap = [
@@ -42378,6 +45419,48 @@ pub(crate) static ENTRY_REINFORCING_895373427829466869: VariantsMap = [
     &["reinforcing"],
     &["reinforcing"],
     &["reinforcing"],
+];
+
+pub(crate) static ENTRY_REINITIALIZED_15858716417914176338: VariantsMap = [
+    &["reinitialized"],
+    &["reinitialised"],
+    &["reinitialized"],
+    &["reinitialised"],
+];
+
+pub(crate) static ENTRY_REINITIALIZES_2046725879231214867: VariantsMap = [
+    &["reinitializes"],
+    &["reinitialises"],
+    &["reinitializes"],
+    &["reinitialises"],
+];
+
+pub(crate) static ENTRY_REINITIALIZE_8538870993340819866: VariantsMap = [
+    &["reinitialize"],
+    &["reinitialise"],
+    &["reinitialize"],
+    &["reinitialise"],
+];
+
+pub(crate) static ENTRY_REINITIALIZING_15549187143453765429: VariantsMap = [
+    &["reinitializing"],
+    &["reinitialising"],
+    &["reinitializing"],
+    &["reinitialising"],
+];
+
+pub(crate) static ENTRY_RELABELED_2578292475214170813: VariantsMap = [
+    &["relabeled"],
+    &["relabelled"],
+    &["relabelled"],
+    &["relabelled"],
+];
+
+pub(crate) static ENTRY_RELABELING_5038377902363081991: VariantsMap = [
+    &["relabeling"],
+    &["relabelling"],
+    &["relabelling"],
+    &["relabelling"],
 ];
 
 pub(crate) static ENTRY_RELATIVIZATIONS_5362517281385024225: VariantsMap = [
@@ -42511,6 +45594,9 @@ pub(crate) static ENTRY_REORGANIZING_12928416874346171218: VariantsMap = [
     &["reorganizing"],
     &["reorganising"],
 ];
+
+pub(crate) static ENTRY_REPRIZED_9731045061331574876: VariantsMap =
+    [&["reprized"], &["reprised"], &["reprized"], &["reprised"]];
 
 pub(crate) static ENTRY_REPROGRAMS_17888173972796244259: VariantsMap = [
     &["reprograms"],
@@ -42747,6 +45833,16 @@ pub(crate) static ENTRY_ROBOTIZING_16303228955863605624: VariantsMap = [
     &["robotising"],
 ];
 
+pub(crate) static ENTRY_ROMANIAS_12237588174128982109: VariantsMap = [
+    &["romanias"],
+    &["roumanias"],
+    &["roumanias"],
+    &["roumanias"],
+];
+
+pub(crate) static ENTRY_ROMANIA_4320567788734412103: VariantsMap =
+    [&["romania"], &["roumania"], &["roumania"], &["roumania"]];
+
 pub(crate) static ENTRY_ROMANIZED_11325302352054785292: VariantsMap = [
     &["romanized"],
     &["romanised"],
@@ -42893,6 +45989,12 @@ pub(crate) static ENTRY_RUBBERIZING_11711303490733810019: VariantsMap = [
     &["rubberising"],
 ];
 
+pub(crate) static ENTRY_RUBLES_7609381998397963857: VariantsMap =
+    [&["rubles"], &["roubles"], &["roubles"], &["roubles"]];
+
+pub(crate) static ENTRY_RUBLE_8353986414758489699: VariantsMap =
+    [&["ruble"], &["rouble"], &["rouble"], &["rouble"]];
+
 pub(crate) static ENTRY_RUMORED_440192285504422993: VariantsMap =
     [&["rumored"], &["rumoured"], &["rumoured"], &["rumoured"]];
 
@@ -42901,6 +46003,20 @@ pub(crate) static ENTRY_RUMORING_6988773240152687435: VariantsMap = [
     &["rumouring"],
     &["rumouring"],
     &["rumouring"],
+];
+
+pub(crate) static ENTRY_RUMORMONGERS_3640300238053765249: VariantsMap = [
+    &["rumormongers"],
+    &["rumourmongers"],
+    &["rumourmongers"],
+    &["rumourmongers"],
+];
+
+pub(crate) static ENTRY_RUMORMONGER_16571412941503356230: VariantsMap = [
+    &["rumormonger"],
+    &["rumourmonger"],
+    &["rumourmonger"],
+    &["rumourmonger"],
 ];
 
 pub(crate) static ENTRY_RUMORS_12062925234185208276: VariantsMap =
@@ -43777,6 +46893,44 @@ pub(crate) static ENTRY_SIGNALING_10001000836087480137: VariantsMap = [
     &["signalling"],
 ];
 
+pub(crate) static ENTRY_SIGNALIZATION_13938195653404510955: VariantsMap = [
+    &["signalization"],
+    &["signalisation"],
+    &["signalization"],
+    &["signalisation"],
+];
+
+pub(crate) static ENTRY_SIGNALIZED_5398549010551729806: VariantsMap = [
+    &["signalized"],
+    &["signalised"],
+    &["signalized"],
+    &["signalised"],
+];
+
+pub(crate) static ENTRY_SIGNALIZES_1856971438891156446: VariantsMap = [
+    &["signalizes"],
+    &["signalises"],
+    &["signalizes"],
+    &["signalises"],
+];
+
+pub(crate) static ENTRY_SIGNALIZE_12255243066024468014: VariantsMap = [
+    &["signalize"],
+    &["signalise"],
+    &["signalize"],
+    &["signalise"],
+];
+
+pub(crate) static ENTRY_SIGNALIZING_2418286646902711346: VariantsMap = [
+    &["signalizing"],
+    &["signalising"],
+    &["signalizing"],
+    &["signalising"],
+];
+
+pub(crate) static ENTRY_SIMONIZE_16191243326536881919: VariantsMap =
+    [&["simonize"], &["simonise"], &["simonize"], &["simonise"]];
+
 pub(crate) static ENTRY_SINGULARIZATIONS_13878245436318237762: VariantsMap = [
     &["singularizations"],
     &["singularisations"],
@@ -43899,6 +47053,23 @@ pub(crate) static ENTRY_SKEPTICS_10828965990171531904: VariantsMap =
 
 pub(crate) static ENTRY_SKEPTIC_9815313097030140436: VariantsMap =
     [&["skeptic"], &["sceptic"], &["skeptic"], &["sceptic"]];
+
+pub(crate) static ENTRY_SKILLFULLY_1794448316056971900: VariantsMap = [
+    &["skillfully"],
+    &["skilfully"],
+    &["skilfully"],
+    &["skilfully"],
+];
+
+pub(crate) static ENTRY_SKILLFULNESS_6885795773212202933: VariantsMap = [
+    &["skillfulness"],
+    &["skilfulness"],
+    &["skilfulness"],
+    &["skilfulness"],
+];
+
+pub(crate) static ENTRY_SKILLFUL_2422177896744237002: VariantsMap =
+    [&["skillful"], &["skilful"], &["skilful"], &["skilful"]];
 
 pub(crate) static ENTRY_SLENDERIZED_12017380378072055827: VariantsMap = [
     &["slenderized"],
@@ -44028,6 +47199,13 @@ pub(crate) static ENTRY_SNOWPLOW_2634183079313653004: VariantsMap = [
     &["snowplough"],
     &["snowplow"],
     &["snowplough"],
+];
+
+pub(crate) static ENTRY_SNOWSHED_5252480350190238030: VariantsMap = [
+    &["snowshed"],
+    &["snowshoed"],
+    &["snowshoed"],
+    &["snowshoed"],
 ];
 
 pub(crate) static ENTRY_SOCIALIZATIONS_2850800344346221828: VariantsMap = [
@@ -44804,6 +47982,20 @@ pub(crate) static ENTRY_SUBSIDIZED_12233822221943616893: VariantsMap = [
     &["subsidised"],
 ];
 
+pub(crate) static ENTRY_SUBSIDIZERS_16869546055076390406: VariantsMap = [
+    &["subsidizers"],
+    &["subsidisers"],
+    &["subsidizers"],
+    &["subsidisers"],
+];
+
+pub(crate) static ENTRY_SUBSIDIZER_1594720106549650311: VariantsMap = [
+    &["subsidizer"],
+    &["subsidiser"],
+    &["subsidizer"],
+    &["subsidiser"],
+];
+
 pub(crate) static ENTRY_SUBSIDIZES_12108807615198513181: VariantsMap = [
     &["subsidizes"],
     &["subsidises"],
@@ -44823,6 +48015,20 @@ pub(crate) static ENTRY_SUBSIDIZING_2003367098489373574: VariantsMap = [
     &["subsidising"],
     &["subsidizing"],
     &["subsidising"],
+];
+
+pub(crate) static ENTRY_SUBTOTALED_2297106669732865188: VariantsMap = [
+    &["subtotaled"],
+    &["subtotalled"],
+    &["subtotalled"],
+    &["subtotalled"],
+];
+
+pub(crate) static ENTRY_SUBTOTALING_6150888332120898834: VariantsMap = [
+    &["subtotaling"],
+    &["subtotalling"],
+    &["subtotalling"],
+    &["subtotalling"],
 ];
 
 pub(crate) static ENTRY_SUBURBANIZATIONS_11288460981948975469: VariantsMap = [
@@ -45929,6 +49135,9 @@ pub(crate) static ENTRY_TIDBITS_16344615149357827521: VariantsMap =
 pub(crate) static ENTRY_TIDBIT_7805000089381014190: VariantsMap =
     [&["tidbit"], &["titbit"], &["tidbit"], &["titbit"]];
 
+pub(crate) static ENTRY_TIMOR_2690216955682569292: VariantsMap =
+    [&["timor"], &["timour"], &["timour"], &["timour"]];
+
 pub(crate) static ENTRY_TINSELED_3866509100193036989: VariantsMap = [
     &["tinseled"],
     &["tinselled"],
@@ -45977,6 +49186,20 @@ pub(crate) static ENTRY_TOTALIZATION_677434854617719224: VariantsMap = [
     &["totalisation"],
     &["totalization"],
     &["totalisation"],
+];
+
+pub(crate) static ENTRY_TOTALIZATORS_1298582278316075613: VariantsMap = [
+    &["totalizators"],
+    &["totalisators"],
+    &["totalisators"],
+    &["totalisators"],
+];
+
+pub(crate) static ENTRY_TOTALIZATOR_4519528537104362408: VariantsMap = [
+    &["totalizator"],
+    &["totalisator"],
+    &["totalisator"],
+    &["totalisator"],
 ];
 
 pub(crate) static ENTRY_TOTALIZED_5947312301455804043: VariantsMap = [
@@ -46235,6 +49458,20 @@ pub(crate) static ENTRY_TRIALING_1943354202061564251: VariantsMap = [
     &["trialling"],
 ];
 
+pub(crate) static ENTRY_TRICOLORS_317578575228167243: VariantsMap = [
+    &["tricolors"],
+    &["tricolours"],
+    &["tricolours"],
+    &["tricolours"],
+];
+
+pub(crate) static ENTRY_TRICOLOR_6878353089897790870: VariantsMap = [
+    &["tricolor"],
+    &["tricolour"],
+    &["tricolour"],
+    &["tricolour"],
+];
+
 pub(crate) static ENTRY_TRIVIALIZATIONS_17093718113863109033: VariantsMap = [
     &["trivializations"],
     &["trivialisations"],
@@ -46401,6 +49638,12 @@ pub(crate) static ENTRY_TYRANNIZING_1392868749194607551: VariantsMap = [
     &["tyrannising"],
 ];
 
+pub(crate) static ENTRY_TYROS_10684341243330634223: VariantsMap =
+    [&["tyros"], &["tyros"], &["tyros"], &["tyros"]];
+
+pub(crate) static ENTRY_TYRO_1794051950789040929: VariantsMap =
+    [&["tyro"], &["tyro"], &["tyro"], &["tyro"]];
+
 pub(crate) static ENTRY_UNAPPETIZINGER_8263527658294102086: VariantsMap = [
     &["unappetizinger"],
     &["unappetisinger"],
@@ -46443,6 +49686,27 @@ pub(crate) static ENTRY_UNAPPETIZING_17929454627207091337: VariantsMap = [
     &["unappetising"],
 ];
 
+pub(crate) static ENTRY_UNARMOREDDER_4492879592434092039: VariantsMap = [
+    &["unarmoredder"],
+    &["unarmouredder"],
+    &["unarmouredder"],
+    &["unarmouredder"],
+];
+
+pub(crate) static ENTRY_UNARMOREDDEST_5729736686969793724: VariantsMap = [
+    &["unarmoreddest"],
+    &["unarmoureddest"],
+    &["unarmoureddest"],
+    &["unarmoureddest"],
+];
+
+pub(crate) static ENTRY_UNARMORED_2648707804512127765: VariantsMap = [
+    &["unarmored"],
+    &["unarmoured"],
+    &["unarmoured"],
+    &["unarmoured"],
+];
+
 pub(crate) static ENTRY_UNAUTHORIZEDDER_6601639422567613002: VariantsMap = [
     &["unauthorizedder"],
     &["unauthorisedder"],
@@ -46462,6 +49726,34 @@ pub(crate) static ENTRY_UNAUTHORIZED_1030895852257832941: VariantsMap = [
     &["unauthorised"],
     &["unauthorized"],
     &["unauthorised"],
+];
+
+pub(crate) static ENTRY_UNBAPTIZED_7114930556734248374: VariantsMap = [
+    &["unbaptized"],
+    &["unbaptised"],
+    &["unbaptized"],
+    &["unbaptised"],
+];
+
+pub(crate) static ENTRY_UNBAPTIZES_10354617340461951966: VariantsMap = [
+    &["unbaptizes"],
+    &["unbaptises"],
+    &["unbaptizes"],
+    &["unbaptises"],
+];
+
+pub(crate) static ENTRY_UNBAPTIZE_2007112232120526430: VariantsMap = [
+    &["unbaptize"],
+    &["unbaptise"],
+    &["unbaptize"],
+    &["unbaptise"],
+];
+
+pub(crate) static ENTRY_UNBAPTIZING_8254180624736921315: VariantsMap = [
+    &["unbaptizing"],
+    &["unbaptising"],
+    &["unbaptizing"],
+    &["unbaptising"],
 ];
 
 pub(crate) static ENTRY_UNCIVILIZED_11842993558173640265: VariantsMap = [
@@ -46688,6 +49980,13 @@ pub(crate) static ENTRY_UNGLAMOROUS_17159152581421977091: VariantsMap = [
     &["unglamorous"],
 ];
 
+pub(crate) static ENTRY_UNINITIALIZED_13632684259926269346: VariantsMap = [
+    &["uninitialized"],
+    &["uninitialised"],
+    &["uninitialized"],
+    &["uninitialised"],
+];
+
 pub(crate) static ENTRY_UNIONIZATIONS_8188645564688971694: VariantsMap = [
     &["unionizations"],
     &["unionisations"],
@@ -46724,6 +50023,22 @@ pub(crate) static ENTRY_UNIONIZING_7690467481138958046: VariantsMap = [
     &["unionising"],
     &["unionizing"],
     &["unionising"],
+];
+
+pub(crate) static ENTRY_UNITIZED_10679179499203160842: VariantsMap =
+    [&["unitized"], &["unitised"], &["unitized"], &["unitised"]];
+
+pub(crate) static ENTRY_UNITIZES_13809626517201188910: VariantsMap =
+    [&["unitizes"], &["unitises"], &["unitizes"], &["unitises"]];
+
+pub(crate) static ENTRY_UNITIZE_3757352850523028761: VariantsMap =
+    [&["unitize"], &["unitise"], &["unitize"], &["unitise"]];
+
+pub(crate) static ENTRY_UNITIZING_5223811169788144692: VariantsMap = [
+    &["unitizing"],
+    &["unitising"],
+    &["unitizing"],
+    &["unitising"],
 ];
 
 pub(crate) static ENTRY_UNIVERSALIZATIONS_13530116854029584990: VariantsMap = [
@@ -47231,6 +50546,20 @@ pub(crate) static ENTRY_VANDALIZING_2999607049988004510: VariantsMap = [
 pub(crate) static ENTRY_VAPORED_8090866757673721955: VariantsMap =
     [&["vapored"], &["vapoured"], &["vapoured"], &["vapoured"]];
 
+pub(crate) static ENTRY_VAPORIER_10870396883532803185: VariantsMap = [
+    &["vaporier"],
+    &["vapourier"],
+    &["vapourier"],
+    &["vapourier"],
+];
+
+pub(crate) static ENTRY_VAPORIEST_14983690178384093877: VariantsMap = [
+    &["vaporiest"],
+    &["vapouriest"],
+    &["vapouriest"],
+    &["vapouriest"],
+];
+
 pub(crate) static ENTRY_VAPORINGS_1485515244068360371: VariantsMap = [
     &["vaporings"],
     &["vapourings"],
@@ -47306,6 +50635,9 @@ pub(crate) static ENTRY_VAPORWARE_9698524933063954413: VariantsMap = [
     &["vapourware"],
     &["vapourware"],
 ];
+
+pub(crate) static ENTRY_VAPORY_2699803825003632190: VariantsMap =
+    [&["vapory"], &["vapoury"], &["vapoury"], &["vapoury"]];
 
 pub(crate) static ENTRY_VAPOR_2186715544993402811: VariantsMap =
     [&["vapor"], &["vapour"], &["vapour"], &["vapour"]];
@@ -47553,6 +50885,13 @@ pub(crate) static ENTRY_VIGORS_2946830186019355206: VariantsMap =
 pub(crate) static ENTRY_VIGOR_15557932597045951621: VariantsMap =
     [&["vigor"], &["vigour"], &["vigour"], &["vigour"]];
 
+pub(crate) static ENTRY_VIRTUALIZATION_12995073314893119762: VariantsMap = [
+    &["virtualization"],
+    &["virtualisation"],
+    &["virtualisation"],
+    &["virtualisation"],
+];
+
 pub(crate) static ENTRY_VIRTUOSI_16194921273122969553: VariantsMap =
     [&["virtuosi"], &["virtuosi"], &["virtuosi"], &["virtuosi"]];
 
@@ -47588,6 +50927,20 @@ pub(crate) static ENTRY_VISUALIZED_4674981066915252884: VariantsMap = [
     &["visualised"],
     &["visualized"],
     &["visualised"],
+];
+
+pub(crate) static ENTRY_VISUALIZERS_17582533695928893219: VariantsMap = [
+    &["visualizers"],
+    &["visualisers"],
+    &["visualizers"],
+    &["visualisers"],
+];
+
+pub(crate) static ENTRY_VISUALIZER_2048106900160833279: VariantsMap = [
+    &["visualizer"],
+    &["visualiser"],
+    &["visualizer"],
+    &["visualiser"],
 ];
 
 pub(crate) static ENTRY_VISUALIZES_127948688781322581: VariantsMap = [
@@ -47813,6 +51166,20 @@ pub(crate) static ENTRY_VULGARIZED_8073979986420271297: VariantsMap = [
     &["vulgarised"],
 ];
 
+pub(crate) static ENTRY_VULGARIZERS_15985805307582944778: VariantsMap = [
+    &["vulgarizers"],
+    &["vulgarisers"],
+    &["vulgarizers"],
+    &["vulgarisers"],
+];
+
+pub(crate) static ENTRY_VULGARIZER_9773650239919878284: VariantsMap = [
+    &["vulgarizer"],
+    &["vulgariser"],
+    &["vulgarizer"],
+    &["vulgariser"],
+];
+
 pub(crate) static ENTRY_VULGARIZES_645579138050710392: VariantsMap = [
     &["vulgarizes"],
     &["vulgarises"],
@@ -47833,6 +51200,9 @@ pub(crate) static ENTRY_VULGARIZING_6396108281264937628: VariantsMap = [
     &["vulgarizing"],
     &["vulgarising"],
 ];
+
+pub(crate) static ENTRY_WACKES_510047826766852133: VariantsMap =
+    [&["wackes"], &["wackoes"], &["wackoes"], &["wackoes"]];
 
 pub(crate) static ENTRY_WAGONED_18404896035191047132: VariantsMap =
     [&["wagoned"], &["wagoned"], &["wagoned"], &["wagoned"]];
@@ -47918,6 +51288,34 @@ pub(crate) static ENTRY_WEASELING_2632216130329270938: VariantsMap = [
     &["weaselling"],
 ];
 
+pub(crate) static ENTRY_WEATHERIZED_18030948967314137256: VariantsMap = [
+    &["weatherized"],
+    &["weatherised"],
+    &["weatherized"],
+    &["weatherised"],
+];
+
+pub(crate) static ENTRY_WEATHERIZES_761792162885352580: VariantsMap = [
+    &["weatherizes"],
+    &["weatherises"],
+    &["weatherizes"],
+    &["weatherises"],
+];
+
+pub(crate) static ENTRY_WEATHERIZE_4961563587908804252: VariantsMap = [
+    &["weatherize"],
+    &["weatherise"],
+    &["weatherize"],
+    &["weatherise"],
+];
+
+pub(crate) static ENTRY_WEATHERIZING_10998488814413655578: VariantsMap = [
+    &["weatherizing"],
+    &["weatherising"],
+    &["weatherizing"],
+    &["weatherising"],
+];
+
 pub(crate) static ENTRY_WESTERNIZATIONS_17887310843739967172: VariantsMap = [
     &["westernizations"],
     &["westernisations"],
@@ -47930,6 +51328,34 @@ pub(crate) static ENTRY_WESTERNIZATION_10693435618580655065: VariantsMap = [
     &["westernisation"],
     &["westernization"],
     &["westernisation"],
+];
+
+pub(crate) static ENTRY_WESTERNIZED_17634020200167691104: VariantsMap = [
+    &["westernized"],
+    &["westernised"],
+    &["westernized"],
+    &["westernised"],
+];
+
+pub(crate) static ENTRY_WESTERNIZES_4968126506243709279: VariantsMap = [
+    &["westernizes"],
+    &["westernises"],
+    &["westernizes"],
+    &["westernises"],
+];
+
+pub(crate) static ENTRY_WESTERNIZE_11346667543067253389: VariantsMap = [
+    &["westernize"],
+    &["westernise"],
+    &["westernize"],
+    &["westernise"],
+];
+
+pub(crate) static ENTRY_WESTERNIZING_14820707154271141813: VariantsMap = [
+    &["westernizing"],
+    &["westernising"],
+    &["westernizing"],
+    &["westernising"],
 ];
 
 pub(crate) static ENTRY_WHISKEYS_7436468433370877238: VariantsMap =

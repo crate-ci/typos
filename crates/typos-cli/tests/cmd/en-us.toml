@@ -1,4 +1,21 @@
 bin.name = "typos"
 stdin = ""
-stdout = ""
+stdout = """
+error: `mislabelled` should be `mislabeled`
+  ╭▸ ./README.md:9:3
+  │
+9 │ - mislabelled
+  ╰╴  ━━━━━━━━━━━
+error: `relabelled` should be `relabeled`
+   ╭▸ ./README.md:10:3
+   │
+10 │ - relabelled
+   ╰╴  ━━━━━━━━━━
+error: `labelled` should be `labeled`
+   ╭▸ ./README.md:11:3
+   │
+11 │ - labelled
+   ╰╴  ━━━━━━━━
+"""
 stderr = ""
+status.code = 2
