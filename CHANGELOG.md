@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 <!-- next-header -->
 ## [Unreleased] - ReleaseDate
 
+### Features
+
+- Updated the dictionary with the [December 2026](https://github.com/crate-ci/typos/issues/1658) changes
+
 ## [1.53.0] - 2026-12-01
 
 ### Features
