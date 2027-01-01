@@ -3821,6 +3821,8 @@ allo,allow
 alloacate,allocate
 alloacation,allocation
 alloacte,allocate
+alloaction,allocation
+alloactions,allocations
 alloactor,allocator
 alloate,allocate,allotted,allot
 alloated,allocated,allotted
@@ -4617,6 +4619,7 @@ analyed,analysed,analyzed
 analyer,analyser,analyzer
 analyers,analysers,analyzers
 analyes,analyse,analyses,analyzes,analyze
+analyic,analytic
 analying,analysing,analyzing
 analyis,analysis
 analyise,analyse
@@ -11001,6 +11004,7 @@ beond,beyond
 beoynce,beyonce
 beraded,bearded
 berekley,berkeley
+berevity,brevity
 berfore,before
 berform,perform
 berforming,performing
@@ -21552,6 +21556,7 @@ containor,container
 containors,containers
 containr,container
 containrs,containers
+containsers,containers
 containst,contains
 containt,contain,content
 containted,contained
@@ -24148,6 +24153,7 @@ creeative,creative
 creeator,creator
 creeators,creators
 creedence,credence
+creemary,creamery
 creen,screen,green,creep,careen
 creens,screens,greens,creeps,careens
 creenshot,screenshot
@@ -29147,6 +29153,7 @@ differentiatiations,differentiations
 differentiatin,differentiating,differentiation
 differentiatiors,differentiation
 differentiaton,differentiation
+differenting,differentiating
 differentitation,differentiation
 differentl,differential,differently
 differents,different,difference
@@ -30094,6 +30101,7 @@ discreprancy,discrepancy
 discreprencies,discrepancies
 discreprency,discrepancy
 discresion,discretion
+discression,discretion
 discret,discrete,discreet
 discretation,discretization
 discretiation,discretization
@@ -33404,6 +33412,7 @@ enableing,enabling
 enablen,enabled
 enablig,enabling
 enablin,enabling
+enabnle,enable
 enagement,engagement
 enahance,enhance
 enahanced,enhanced
@@ -34303,6 +34312,7 @@ entusiastically,enthusiastically
 enty,entry,entity
 entyr,entry,enter
 enuf,enough
+enugh,enough
 enulation,emulation
 enumable,enumerable
 enumarable,enumerable
@@ -46870,6 +46880,7 @@ ingerit,inherit
 ingess,ingress
 ingession,ingression
 ingestigator,investigator
+ingestionss,ingestions
 ingeunity,ingenuity
 ingition,ignition
 ingnorar,ignore,ignorant
@@ -51985,6 +51996,7 @@ lazer,laser
 laziliy,lazily
 lazyily,lazily
 lazyness,laziness
+lbirary,library
 lcarify,clarify
 lcation,location
 lcoal,local,coal
@@ -71656,6 +71668,7 @@ reconciliates,reconciles
 reconcilin,reconciling
 reconcille,reconcile
 reconcilled,reconcile
+recondier,reconsider
 recondifure,reconfigure
 reconecct,reconnect
 reconeccted,reconnected
@@ -79581,6 +79594,8 @@ signifigance,significance
 signifigant,significant
 signifigantly,significantly
 signifikant,significant
+signifincat,significant
+signifincatly,significantly
 signifitant,significant
 signifiy,signify
 signifiying,signifying
@@ -79923,6 +79938,7 @@ simplistisch,simplistic
 simplities,simplicities
 simplivity,simplicity
 simpliy,simplify,simply
+simpllifying,simplifying
 simplly,simply
 simplyfication,simplification
 simplyfications,simplifications
@@ -83904,6 +83920,7 @@ subsidizng,subsidizing
 subsiduary,subsidiary
 subsiquent,subsequent
 subsiquently,subsequently
+subsistuted,substituted,subsisted
 subsititing,substituting
 subsitition,substitution
 subsititions,substitutions
@@ -91231,6 +91248,7 @@ uninstallimg,uninstalling
 uninstallled,uninstalled
 uninstallling,uninstalling
 uninstallng,uninstalling
+uninstanciated,uninstantiated
 uninstatiated,uninstantiated
 uninstlal,uninstall
 uninstlalation,uninstallation
@@ -93478,6 +93496,7 @@ vershin,version
 vershined,versioned
 vershining,versioning
 vershins,versions
+versiion,version
 versin,version
 versined,versioned
 versining,versioning
