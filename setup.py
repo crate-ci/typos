@@ -3,7 +3,7 @@ from __future__ import annotations
 from setuptools import setup
 
 
-TYPOS_VERSION = '1.53.0'
+TYPOS_VERSION = '1.54.0'
 
 
 setup(
