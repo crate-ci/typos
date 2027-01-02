@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 <!-- next-header -->
 ## [Unreleased] - ReleaseDate
 
+### Fixes
+
+- Dnn't correct `quartically`
+
 ## [1.54.0] - 2027-01-01
 
 ### Features
